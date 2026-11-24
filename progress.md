@@ -1,6 +1,6 @@
 # How Life Works — Progress Log
 
-Last updated: 2026-11-19
+Last updated: 2026-11-24
 
 **How to use:** Start any session with "where were we?" Claude reads this log, gives one recall question from the last unit, and picks up at **Next up**. Sessions are short, one unit each; stopping mid-unit is fine. **End every session with a session-notes markdown file** (`sessions/YYYY-MM-DD-<unit>-<topic>.md`): content taught, diagrams as ASCII, checks with Fog's answers and feedback, terms introduced, next recall prompt with the answer in a collapsible `<details>` block. Quizzes are also delivered as saveable markdown, answers in `<details>`.
 
@@ -10,10 +10,10 @@ Last updated: 2026-11-19
 
 * **Current theme:** Theme 0 — The standard picture
 * **Order for Blocks B/C (chosen 2026-11-16):** interleave — C1 → C2 → B1 → B2, then alternate through the rest of B and C.
-* **Next up:** C2 chunk 2 — diffusion equation and Fick's law; diffusion-limited reaction rates; lac repressor's facilitated search (sliding along DNA) \[research].
-* **Recall prompts to use next session:** two, both in `sessions/2026-11-18-C2-chunk1-diffusion-random-walks.md`: (1) C2 chunk 1 — the squaring step (1,000× the distance → \~1,000,000× the time); (2) Block A quiz Q4 — K_d, k_on vs. k_off, occupancy curve shift.
-* **Block A quiz:** skipped by Fog's choice 2026-11-16; stays saved. Questions folded into recalls, one per session. **Q1 re-tested ✓ 2026-11-18** (after correction). Remaining key chains: Q4 (next), Q5, Q8, Q9.
-* **Glossary:** C2 terms pending — add when C2 is complete (list in the 2026-11-18 session notes).
+* **Next up:** C2 chunk 2, part 2 — the lac repressor puzzle (binding faster than the naive Smoluchowski estimate, Riggs 1970); facilitated diffusion (1D sliding + 3D hops; Berg–Winter–von Hippel 1981); single-molecule tests (Hammar 2012) \[research]; Ball on protein search.
+* **Recall prompts to use next session:** two: (1) C2 chunk 2 part 1 — viscosity → D → diffusion-limited rate (in `sessions/2026-11-24-C2-chunk2-part1-fick-smoluchowski.md`); (2) Block A quiz Q5 (pull from the quiz file).
+* **Block A quiz:** skipped by Fog's choice 2026-11-16; stays saved. Questions folded into recalls, one per session. **Q1 re-tested ✓ 2026-11-18** (after correction). **Q4 re-tested ✓ 2026-11-24** (after correction). Remaining key chains: Q5 (next), Q8, Q9.
+* **Glossary:** C2 terms pending — add when C2 is complete (lists in the 2026-11-18 and 2026-11-24 session notes).
 
 ## Theme 0 units
 
@@ -40,7 +40,7 @@ Status: ☐ not started · ◐ in progress / partly covered · ☑ done · ⊘ s
 ### Block C — Cells as physical objects
 
 * ☑ C1. Scale and numbers (sizes, counts, timescales). Completed 2026-11-17: chunk 1 (sizes, counts, 1 molecule ≈ 1 nanomolar, surface-to-volume 3/r) — check answered after the question's hidden count→concentration step was made explicit; chunk 2 (timescales, degradation vs. dilution ODE) — check answered correctly unaided, in requested shape.
-* ◐ C2. Diffusion and random walks. Chunk 1 done 2026-11-18/19: random walk, ⟨x²⟩ = 2Dt derivation, Stokes–Einstein, D values, t ≈ L²/(6D), axon vs. bacterium, motor crossover. Check passed with correction (squaring step). Chunk 2 next.
+* ◐ C2. Diffusion and random walks. Chunk 1 done 2026-11-18/19: random walk, ⟨x²⟩ = 2Dt derivation, Stokes–Einstein, D values, t ≈ L²/(6D), axon vs. bacterium, motor crossover. Check passed with correction (squaring step); squaring re-tested ✓ unaided 2026-11-24. Chunk 2 part 1 done 2026-11-24: flux, Fick's first law, diffusion equation, Smoluchowski k_on,max = 4πDR; check ✓ with wording refinement. Chunk 2 part 2 (lac repressor search) next.
 * ☐ C3. Crowding: what the inside of a cell is really like
 * ◐ C4. Membranes and transport (bilayers, channels, pumps). Bilayer impermeability now correct (desolvation, Born energy); channels and pumps not yet covered.
 * ☐ C5. Compartments and the cytoskeleton (prokaryote vs eukaryote)
@@ -68,16 +68,17 @@ Status: ☐ not started · ◐ in progress / partly covered · ☑ done · ⊘ s
 * Standard biology sometimes attributed to Ball.
 * Mechanistic, physical reasoning is a strength.
 * Spatial questions posed only in words don't land. Draw first, then ask. Fog can say "draw it" at any time.
-* When stuck on a "why," smaller checks (yes/no, one-step) work better than open "explain in a sentence" prompts. Confirmed 2026-11-06, 11-07, 11-08, 11-12, 11-17, 11-18. Current approach: ask for the first clause unaided, then fall back to one-step checks and a fill-in-the-blank.
+* When stuck on a "why," smaller checks (yes/no, one-step) work better than open "explain in a sentence" prompts. Confirmed 2026-11-06, 11-07, 11-08, 11-12, 11-17, 11-18, 11-24. Current approach: ask for the first clause unaided, then fall back to one-step checks and a fill-in-the-blank.
+* **One-step checks must be one question each (2026-11-24).** A check bundling two sub-questions under one number got both halves wrong; split into two separate one-word steps, both were answered correctly at once.
 * Direction words ("in the 3′ direction") get used loosely when two antiparallel molecules are involved. Ask which molecule. **Recurred 2026-11-18** (template vs. new strand) — though the quiz key itself had the same error, which may have reinforced it.
-* A remembered fact ("small K_d = tight binding") doesn't automatically connect to a formula. Point to the defining property (K_d _is_ the half-occupancy concentration) before asking.
-* New (2026-11-08): abbreviations and symbols introduced once (Pol II, ψ) don't carry over. Re-define at the point of use, especially inside a check question. **Recurred 2026-11-12:** RT used without definition. **Recurred 2026-11-17:** units (nm, µm, fL, pL, nM, mM) used unexpanded; Fog asked for all to be spelled out and glossaried. **Rule now: spell out every unit and symbol at its first appearance in each session**, including standard SI units; give a unit key at the top of a chunk when several appear.
+* A remembered fact ("small K_d = tight binding") doesn't automatically connect to a formula. Point to the defining property (K_d _is_ the half-occupancy concentration) before asking. **Recurred 2026-11-24:** "tenfold lower K_d" → "curve shifted right," probably reading "lower K_d" as "X ranks higher." Fixed by translating K_d into "half-occupied at a lower concentration" first, then placing it on the axis.
+* New (2026-11-08): abbreviations and symbols introduced once (Pol II, ψ) don't carry over. Re-define at the point of use, especially inside a check question. **Recurred 2026-11-12:** RT used without definition. **Recurred 2026-11-17:** units (nm, µm, fL, pL, nM, mM) used unexpanded; Fog asked for all to be spelled out and glossaried. **Rule now: spell out every unit and symbol at its first appearance in each session**, including standard SI units; give a unit key at the top of a chunk when several appear. **Related (2026-11-24):** Fog asked for "flux" to be elaborated before answering — physics terms used in a new biological setting need a concrete picture, not just a definition.
 * **Important (2026-11-09):** Fog often can't parse what an open check question wants (true with people too). Every check question now states the _shape_ of answer wanted. **Working (2026-11-10).** **Caution (2026-11-12):** a stated shape isn't enough if a key phrase is loose. **Recurred constructively (2026-11-13):** Fog flagged a genuinely ambiguous check question himself. **New failure mode (2026-11-17):** a check question that silently required an unstated conversion (10 molecules → 10 nanomolar) left Fog unable to see where the second quantity came from. **Rule: every quantity the answer uses must be stated in the question in the form it's compared in, or the conversion step must be named explicitly** ("first convert the count using the 1-molecule ≈ 1-nanomolar rule").
-* New (2026-11-08): word precision — "replaced," "visible," "external" used where the mechanism needs "competitor appears," "unchallenged," "additional context." Mechanism right, wording loose. (Minor recurrences 2026-11-17: "dilution removes X from the cell"; 2026-11-18: "cell division sets the response time" where growth rate is the precise driver for concentration.)
+* New (2026-11-08): word precision — "replaced," "visible," "external" used where the mechanism needs "competitor appears," "unchallenged," "additional context." Mechanism right, wording loose. (Minor recurrences 2026-11-17: "dilution removes X from the cell"; 2026-11-18: "cell division sets the response time" where growth rate is the precise driver for concentration; 2026-11-24: "related to the square" for "proportional to"; "how fast the molecules flow" for "how fast diffusion brings them together.")
 * New (2026-11-10): when asked why X _can't_ be the cause, tends to say what X does do rather than what it fails to do. Minor; the logic is there.
 * New (2026-11-11): a mechanism step gets stated without the property that makes it work ("forces a second check" without "independent"). Same family as "skips the why"; the fill-in fixed it at once.
 * New (2026-11-12): "where is the information" answered one level too far upstream (nucleotide rather than amino acid sequence). Ask what is physically present at the step in question.
-* **New (2026-11-18/19): states a scaling rule correctly but doesn't apply it.** "Time grows as the square of distance" stated ✓; next link gave only the distance ratio; then, after correctly choosing "much more than a million," the fill-in (written the next morning) reverted to "million-times-longer time" (linear). The rule and its application aren't yet joined. Re-test the application step (squaring the factor) directly, not just the rule's name.
+* **New (2026-11-18/19): states a scaling rule correctly but doesn't apply it.** "Time grows as the square of distance" stated ✓; next link gave only the distance ratio; then the fill-in reverted to linear. **Re-tested 2026-11-24: applied correctly unaided (1,000× distance → 1,000,000× time).** Keep an eye on it in new scaling contexts.
 
 ## Open questions
 
@@ -93,6 +94,7 @@ Status: ☐ not started · ◐ in progress / partly covered · ☑ done · ⊘ s
 * Lane's surface-to-volume argument for why bacteria stay small — flagged in C1; test in B6.
 * Why cytoplasm slows protein diffusion 4–13× relative to water — flagged in C2; C3 (crowding).
 * Motor-vs-diffusion crossover L\* ≈ 6D/v (Claude's rough argument, not textbook) — revisit in C5.
+* Why real k_on values sit 2–4 orders below the Smoluchowski ceiling (orientation, reactive patches, electrostatic steering) — touched 2026-11-24; could return in B2 (enzymes) or C3.
 
 ## Session log
 
@@ -109,6 +111,7 @@ Status: ☐ not started · ◐ in progress / partly covered · ☑ done · ⊘ s
 * **2026-11-13** — Recall ✓ unaided. A5 chunk 2: chaperones, misfolding, amyloid, prions, IDPs + Ball. Check: Fog flagged question ambiguity, both readings correct. A5 ☑ — **Block A complete.** Glossary v6. Session notes: `sessions/2026-11-13-A5-chunk2-chaperones-disorder.md`. Block A quiz delivered.
 * **2026-11-16 to 11-17** — Fog chose to skip the Block A quiz and interleave Blocks B/C (C1 → C2 → B1 → B2 …). **C1 chunk 1:** log ruler of sizes; protein vs. cell ≈ 4,000× (diagnostic Q8 gap); counts table (E. coli vs. human cell); N = c·V·N_A and the 1 molecule ≈ 1 nanomolar rule; noise at low copy number \[→ T3]; S/V = 3/r and Lane's argument flagged \[research, → B6]. Fog asked for all units to be spelled out → unit key given, glossary v7 with a Units and prefixes section. Check (lac repressor occupancy): Fog couldn't see where the second concentration came from — question hid a count→concentration conversion (question flaw); one-step checks "10" ✓, "more" ✓; θ = 10/11 ≈ 0.91 shown; fill-in ✓. Choi et al. 2008 bursts \[research]. **C1 chunk 2:** log ruler of timescales; enzyme turnover, transcription/translation speeds, mRNA/protein lifetimes \[Schwanhäusser 2011, research]; dp/dt = k − (α_deg + α_dil)p, steady state and response time; stable bacterial proteins respond in \~one cell cycle (Alon ch. 2); C2 diffusion preview (t ∝ L²). Check (stable protein, production stopped): "dilution; one cell cycle" ✓ unaided, in requested shape; wording refinement (copies shared between daughters, not removed). **C1 ☑.** Glossary v8 (time units, turnover number, half-life, dilution, degradation rate, response time). Session notes: `sessions/2026-11-16-C1-scale-and-numbers.md`.
 * **2026-11-18 to 11-19** — Recall 1 (C1 response time) ✓; refinement: growth rate, not division as an event, dilutes concentration. Recall 2 (Block A Q1): template vs. new strand confused and polymerase rule missing; fork diagram; one-step "3′" ✓, "away" ✓; full four-link fill-in ✓. Quiz Q1 key found to carry the same template-strand error → corrected. **C2 chunk 1:** Brownian motion and random walk; ⟨x²⟩ = 2Dt derivation (cross terms vanish), 3D 6Dt; interactive 500-walker simulation; Stokes–Einstein; D table (Milo & Phillips; Elowitz 1999); t ≈ L²/(6D): E. coli \~0.02 s, human cell \~3 s (corrects C1 preview's \~20 s), 1-meter axon \~200 years vs. motors \~10 days; crossover L\* ≈ 6D/v (Claude's rough argument). Check: "square" ✓; second link incomplete; one-step "much more than a million" ✓; fill-in ✗ ("million" for "trillion") → corrected, passed with correction. C2 ◐. Session notes: `sessions/2026-11-18-C2-chunk1-diffusion-random-walks.md`.
+* **2026-11-24** — Recall 1 (squaring step) ✓ unaided; wording "related to" → "proportional to." Recall 2 (Block A Q4): first answer ✗ on both parts (k_on/faster; shifted right). One-step "k_off smaller" ✓; bundled two-part check ✗ ✗ (question flaw: two questions under one number); split into "lower" ✓ and "left" ✓; fill-in ✓. Q4 passed with correction. **C2 chunk 2 part 1:** Fick's first law derived from the two-slab random walk (same D = a²/2τ); diffusion equation via continuity (heat equation; point-source Gaussian = chunk 1's walkers); flux elaborated at Fog's request (window picture, per-area normalization, vector field, continuity equation); Smoluchowski c(r) = c∞(1 − R/r), k_on,max = 4πDR ≈ 10⁹ M⁻¹s⁻¹; real k_on 10⁵–10⁷ vs. k_off spanning \~10 orders → closes Q4(a). Check ✓ ("every encounter … how fast the molecules flow"), refinement: "diffusion brings them together," not "flow." Session notes: `sessions/2026-11-24-C2-chunk2-part1-fick-smoluchowski.md`.
 
 ## Files
 
@@ -126,3 +129,4 @@ Status: ☐ not started · ◐ in progress / partly covered · ☑ done · ⊘ s
 * `sessions/2026-11-13-A5-chunk2-chaperones-disorder.md` — A5 chunk 2, 2026-11-13
 * `sessions/2026-11-16-C1-scale-and-numbers.md` — C1 (both chunks), 2026-11-16/17
 * `sessions/2026-11-18-C2-chunk1-diffusion-random-walks.md` — recalls + C2 chunk 1, 2026-11-18/19
+* `sessions/2026-11-24-C2-chunk2-part1-fick-smoluchowski.md` — recalls + C2 chunk 2 part 1, 2026-11-24
