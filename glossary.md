@@ -1,6 +1,6 @@
 # How Life Works — Glossary
 
-Last updated: 2026-11-27 · v9 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), units and prefixes
+Last updated: 2026-11-29 · v10 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 chunk 1 (free energy, equilibrium), units and prefixes
 
 Tags: **[consensus]** textbook view · **[research]** active, unsettled · **[Ball]** Ball's interpretive position · *(Tn)* theme where the term matters most
 
@@ -41,7 +41,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Energy, temperature, voltage**
 - **J — joule;** **kJ — kilojoule** = 1,000 J. **kJ/mol — kilojoules per mole:** energy per mole of molecules (divide by N_A for energy per molecule).
-- **K — kelvin.** Absolute temperature; 0 K is absolute zero. 310 K = 37 °C, body temperature.
+- **K — kelvin.** Absolute temperature; 0 K is absolute zero. 310 K = 37 °C, body temperature. (Not to be confused with K, the equilibrium constant.)
 - **k_BT** — Boltzmann's constant × absolute temperature: thermal energy per molecule. (RT is the same thing per mole; see RT.)
 - **mV — millivolt** = 10⁻³ volt. Membrane voltages are ~100–200 mV.
 
@@ -153,11 +153,13 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Degradation rate (α_deg)** — The rate constant at which a cell actively destroys a molecule (proteins by proteases, mRNAs by nucleases); units of 1/time. One of two removal routes in dp/dt = k − (α_deg + α_dil)p; see dilution, response time. Most bacterial proteins have α_deg ≈ 0 (stable); actively degraded ones are used where fast responses are needed. [consensus] *(T0, T3)*
 
-**Denaturation** — Loss of a protein's native fold, by heat, chemical disruption (e.g. urea) or breaking stabilizing bonds (e.g. reducing disulfides). Anfinsen's ribonuclease experiment denatured, then spontaneously re-folded, the protein. *(T2)*
+**Denaturation** — Loss of a protein's native fold, by heat, chemical disruption (e.g. urea) or breaking stabilizing bonds (e.g. reducing disulfides). Anfinsen's ribonuclease experiment denatured, then spontaneously re-folded, the protein. **Heat denaturation** in free-energy terms: folding lowers energy (ΔH < 0) but costs the chain entropy (ΔS < 0); since ΔG = ΔH − TΔS, the penalty −TΔS grows with temperature until ΔG for folding turns positive and the unfolded state wins (why egg white sets when cooked; unfolded chains then often aggregate). [consensus] *(T2)*
 
 **Depletion zone** — The region around an absorbing target where partner molecules are scarcer than in the bulk, because those that came near have already been captured. In Smoluchowski's solution, c(r) = c∞(1 − R/r): zero at the target surface (radius R), rising to the bulk value c∞ far away. [consensus] *(T0)*
 
 **Desolvation** — Stripping an ion's shell of oriented water molecules. The main reason ions can't cross a lipid bilayer: nothing in the oily core can replace the shell's stabilization (see Born energy, hydration shell). *(T0)*
+
+**Detailed balance** — The defining property of equilibrium: for **every individual step** of a reaction network, the forward rate equals the reverse rate, so there is no net flow around any loop. Molecules keep converting; only the net change is zero. A living cell can have unchanging concentrations (a steady state) without detailed balance, because matter and energy flow through it — the subject of B1 chunk 2. [consensus] *(T0, T3)*
 
 **Dielectric constant (ε)** — How strongly a medium screens electric charge. Water ≈ 80 (screens strongly); hydrocarbon ≈ 2 (barely screens). *(T0)*
 
@@ -171,7 +173,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Dilution (growth dilution, α_dil)** — Loss of concentration because a growing cell spreads the same molecules through more volume; at division, existing copies are shared between the two daughters, so nothing is destroyed. Rate α_dil = ln 2 / T_div (T_div = doubling time; ln 2 ≈ 0.69). In fast-growing bacteria it is the main way stable proteins are "removed," so their response time ≈ one cell cycle (Alon, ch. 2). The precise driver is volume growth, not division as an event. Zero in cells that never divide (e.g. neurons). [consensus] *(T0, T3)*
 
-**Dissociation constant (K_d)** — For T + site ⇌ T·site: K_d = [T][site]/[T·site] = k_off/k_on. It is a concentration: the one at which the site is half occupied. Small K_d = tight binding, mainly because the bound molecule falls off slowly (k_off small; k_on is boxed in by diffusion), so fewer molecules are needed to keep the site covered. Lower K_d → half-occupied at a lower concentration → occupancy curve shifted left. [consensus] *(T0, T3)*
+**Dissociation constant (K_d)** — For T + site ⇌ T·site: K_d = [T][site]/[T·site] = k_off/k_on. It is a concentration: the one at which the site is half occupied. Small K_d = tight binding, mainly because the bound molecule falls off slowly (k_off small; k_on is boxed in by diffusion), so fewer molecules are needed to keep the site covered. Lower K_d → half-occupied at a lower concentration → occupancy curve shifted left. **As a free energy:** K_d is the equilibrium constant for unbinding, so the standard binding free energy is ΔG°_bind = RT ln(K_d / 1 M); a 1 nM binder ≈ −53 kJ/mol (9 factors of 10 × ~6 kJ/mol). The log relation is why K_d values span many orders of magnitude while binding energies stay at tens of kJ/mol. [consensus] *(T0, T3)*
 
 **Disulfide bond (S–S)** — A covalent cross-link between two cysteine side chains, stabilizing a folded shape from outside the backbone. Anfinsen's ribonuclease has four; breaking and re-forming them (with a reducing agent) was key to his refolding experiment and its scrambled control. *(T2)*
 
@@ -191,7 +193,15 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Enhancer** — In eukaryotes, a DNA region bound by activators that can lie thousands of base pairs from the gene it controls; the DNA loops so the bound activators reach the promoter. [consensus] Not the same as a *splicing* enhancer (see splicing enhancer / silencer). *(T0, T1)*
 
+**Enthalpy (H)** — Basically energy: H = E + PV (internal energy plus pressure × volume). At constant pressure, the change ΔH is the heat a process gives off or takes in; ΔH < 0 means heat is released to the surroundings. In water the PV part is tiny, so ΔH ≈ the change in bond and interaction energy. One of the two terms in G = H − TS. [consensus] *(T0)*
+
+**Entropy (S)** — A count of arrangements: S = k_B ln W, where W is the number of microscopic arrangements consistent with what is observed (a floppy chain has more than a folded one; a free molecule more than a bound one). Each extra factor of e in W adds k_B. Heat q added to a bath at temperature T raises the bath's entropy by q/T (Clausius). The second law: total entropy (system + surroundings) never decreases. [consensus] *(T0)*
+
 **Enzyme** — A biological catalyst, usually a protein (sometimes RNA — see ribozyme). Rate enhancements ~10⁶ to ~10¹⁷. *(T0)*
+
+**Equilibrium** — The state where a reaction (or every reaction in a network) has no net tendency to change: ΔG = 0, Q = K, and detailed balance holds — every step runs forward and backward at equal rates. Not "nothing happening": molecules keep converting, with no net change. Contrast a steady state, where concentrations are constant only because flows in and out balance (B1 chunk 2). [consensus] *(T0)*
+
+**Equilibrium constant (K)** — The value of the mass-action ratio Q at equilibrium; for A ⇌ B, K = [B]/[A] at equilibrium. Set by the standard free energy change: K = e^(−ΔG°/RT) (the Boltzmann factor per mole; a ratio of the two states' total probabilities). Examples already met: K_d (unbinding), two-state folding K = [U]/[N]. (Not to be confused with K, kelvin.) [consensus] *(T0)*
 
 **Eukaryote** — Cell with a nucleus and internal membrane compartments (animals, plants, fungi, protists). Typically 10–30 µm (micrometers). *(T0)*
 
@@ -217,11 +227,15 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **GFP (green fluorescent protein)** — A jellyfish protein that glows green; fused to other proteins as a visible tag. About typical protein size, so its D is the standard reference for protein diffusion in cells (~7 µm²/s in E. coli). Fluorescent tags like it make single-molecule tracking possible. [consensus] *(T0)*
 
+**Gibbs free energy (G)** — G = H − TS. The second law rewritten for a system sitting in a heat bath at fixed temperature and pressure: total entropy change = ΔS − ΔH/T = −ΔG/T, so **"G of the system goes down" ⇔ "total entropy goes up,"** and a process runs spontaneously only if ΔG < 0. A bookkeeping device that folds the bath's entropy into terms computed from the system alone. Two ways to be favorable: lower energy (ΔH < 0) or more arrangements (ΔS > 0); temperature sets the exchange rate (high T favors the entropy term). Statistical meaning: a group of W microstates of energy E has total probability ∝ W e^(−E/k_BT) = e^(−G/k_BT), so G is what goes in the Boltzmann factor for a whole group of states. Depends on concentrations: ΔG = ΔG° + RT ln Q = RT ln(Q/K). [consensus] *(T0, all)*
+
 **Glycolysis** — First stage of breaking down glucose, in the cytoplasm; yields a little ATP without oxygen. *(T0)*
 
 **GTP (guanosine triphosphate)** — ATP's close chemical relative. Used by translation factors; on the ribosome its hydrolysis is the irreversible step that separates the two accuracy checks (see kinetic proofreading). *(T0)*
 
 **Half-life (t½)** — Time for a quantity decaying exponentially at rate α to fall to half: t½ = ln 2 / α (ln 2 ≈ 0.69). E. coli mRNAs: mostly a few minutes [consensus]. Mouse cells: median ~9 h for mRNA, ~46 h for protein (Schwanhäusser et al. 2011) [research; method-dependent, later studies often find shorter mRNA lifetimes]. *(T0, T3)*
+
+**Heat bath** — Surroundings large enough that adding or removing heat doesn't change their temperature (for a cell: the surrounding water). Only exchanges heat with the system; its entropy changes by q/T. Folding the bath's entropy change into the system's terms is what gives G = H − TS. [consensus] *(T0)*
 
 **Helicase** — Enzyme that unzips the DNA double helix ahead of copying, opening the replication fork. *(T0)*
 
@@ -255,7 +269,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Kinetic coupling ("window of opportunity" model)** — Because splicing happens during transcription, an exon with a weak site gets a window τ = d/v (distance to the competing site ÷ Pol II speed) to be recognized unchallenged. With recognition rate k: P(recognized) = 1 − e^(−kd/v). Slower Pol II → longer window → higher ψ. Supported for many exons; generality debated [research]. *(T1, T3)*
 
-**Kinetic proofreading** — Hopfield (1974). Copying machinery spends energy to recheck and reject errors, reaching accuracy beyond what binding energies allow. Equilibrium error f₀ ≈ e^(−ΔΔG/k_BT); n energy-consuming discrimination steps give roughly f₀ⁿ. Accuracy beyond the equilibrium limit costs energy. Examples: DNA copying (~1 error per 10⁹ bp with all layers), synthetase editing, and the ribosome's two-stage tRNA selection separated by irreversible GTP hydrolysis (f ≈ f₀², f₀ ~ 10⁻² → ~10⁻⁴). *(T0, T3)*
+**Kinetic proofreading** — Hopfield (1974). Copying machinery spends energy to recheck and reject errors, reaching accuracy beyond what binding energies allow. Equilibrium error f₀ ≈ e^(−ΔΔG/k_BT); n energy-consuming discrimination steps give roughly f₀ⁿ. Accuracy beyond the equilibrium limit costs energy. Examples: DNA copying (~1 error per 10⁹ bp with all layers), synthetase editing, and the ribosome's two-stage tRNA selection separated by irreversible GTP hydrolysis (f ≈ f₀², f₀ ~ 10⁻² → ~10⁻⁴). After a wrong amino acid does get in, later decoding becomes sloppier and the chain tends to be released early (Zaher & Green 2009) [research] — the ribosome abandons rather than repairs. *(T0, T3)*
 
 **Kinetic trap** — A local, non-global free-energy minimum where a folding (or search) process can get stuck; shown as a side pocket on a folding-funnel diagram. *(T2)*
 
@@ -276,6 +290,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Macromolecular crowding** — Large molecules occupy ~20–30% of cytoplasm volume. Raises the effective concentration of partly-folded chains, making wrong-molecule contacts (misfolding, aggregation) more likely than in a dilute test tube; also slows diffusion and obstructs sliding along DNA (C3). *(T0, T2)*
 
 **Marginal stability** — ΔG(unfold) for most proteins is typically only ~20–60 kJ/mol, roughly a few hydrogen bonds — a small difference between two large opposing terms (the chain's lost entropy vs. the gains from burial and bonding). A mutation costing 10–20 kJ/mol can tip the balance toward unfolding. *(T2)*
+
+**Mass-action ratio (Q)** — The current ratio of product to reactant concentrations, written like an equilibrium constant but using whatever concentrations are present now; for A ⇌ B, Q = [B]/[A]. Enters ΔG = ΔG° + RT ln Q = **RT ln(Q/K)**: Q < K → ΔG < 0, runs forward; Q = K → equilibrium; Q > K → runs backward. ΔG is thus distance from equilibrium on a log scale, ~6 kJ/mol per factor of 10 at body temperature. A cell that keeps supplying reactant and removing product holds Q away from K, so the reaction never stops running (B1 chunk 2). [consensus] *(T0, T3)*
 
 **Mean-square displacement (⟨x²⟩)** — The average of the squared distance a random walker has moved from its start. For independent steps of size a, the cross terms ⟨sᵢsⱼ⟩ (i ≠ j) average to zero, leaving ⟨x²⟩ = Na² = 2Dt (3D: 6Dt). So typical distance √⟨x²⟩ grows as √t, not t. [consensus] *(T0)*
 
@@ -377,9 +393,11 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **RNA world hypothesis** — Early life used RNA for both information and catalysis before DNA and proteins. [research] — widely favored, unproven. *(T0)*
 
-**RT** — Gas constant × absolute temperature (R·T); thermal energy per mole, the Boltzmann factor k_BT written per mole (R = N_A·k_B). At 310 K (kelvin), RT ≈ 2.6 kJ/mol (kilojoules per mole). Appears in two-state folding (K = e^(−ΔG/RT)) and elsewhere any Boltzmann-type ratio is written per mole instead of per molecule. *(T2)*
+**RT** — Gas constant × absolute temperature (R·T); thermal energy per mole, the Boltzmann factor k_BT written per mole (R = N_A·k_B). At 310 K (kelvin), RT ≈ 2.6 kJ/mol (kilojoules per mole). Handy conversion: one factor of 10 in an equilibrium constant or ratio is RT ln 10 ≈ 6 kJ/mol at body temperature. Appears in two-state folding (K = e^(−ΔG/RT)), in K = e^(−ΔG°/RT), and anywhere a Boltzmann-type ratio is written per mole instead of per molecule. *(T0, T2)*
 
 **Salt screening** — Dissolved ions cluster around charged molecules and weaken the electrical attraction or repulsion between them. Low salt strengthens nonspecific protein–DNA attraction; this salt dependence was the clue (Riggs et al. 1970) that the lac repressor uses nonspecific DNA binding in its search. [consensus] *(T0)*
+
+**Second law of thermodynamics** — The total entropy of an isolated system (for a cell: cell + surroundings) never decreases. For a system in a heat bath at fixed temperature and pressure it is equivalent to "ΔG < 0 for any spontaneous process" (see Gibbs free energy). [consensus] *(T0)*
 
 **Self-splicing intron** — An intron (in some bacteria and organelles) that cuts itself out using the same two-step chemistry as the spliceosome. Probably the spliceosome's ancestor [widely favored; inferred]. *(T0)*
 
@@ -408,6 +426,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Splicing enhancer / silencer** — Short sequences in exons or introns that, when bound by proteins (SR proteins, hnRNPs), promote or block use of nearby splice sites. Supply information the splice sites lack. [consensus] *(T0, T1)*
 
 **SR proteins** — RNA-binding proteins (serine/arginine-rich) that typically bind splicing enhancers and promote exon inclusion. Compete with hnRNPs. [consensus] *(T1)*
+
+**Standard free energy change (ΔG°)** — ΔG for a reaction when every species is at the standard reference concentration (1 M). A fixed property of the reaction, unlike ΔG, which depends on current concentrations: ΔG = ΔG° + RT ln Q. Sets the equilibrium constant: K = e^(−ΔG°/RT), equivalently ΔG° = −RT ln K. (Biochemists often use ΔG°′, the same with pH fixed at 7.) [consensus] *(T0)*
 
 **Start codon** — AUG (methionine); marks where translation begins and sets the reading frame. [consensus] *(T0)*
 
