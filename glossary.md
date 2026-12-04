@@ -1,8 +1,10 @@
 # How Life Works — Glossary
 
-Last updated: 2026-11-30 · v11 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), units and prefixes
+Last updated: 2026-12-04 · v12 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 so far (barriers, rate laws, catalysts, transition-state binding), units and prefixes
 
 Tags: **[consensus]** textbook view · **[research]** active, unsettled · **[Ball]** Ball's interpretive position · *(Tn)* theme where the term matters most
+
+**v12 changes:** new — Aperiodic crystal, Arrhenius law, Chemotaxis, Electrostatic preorganization, Eyring equation, Free-energy principle, Ground-state trap, Integrated information theory, Intentional stance, Kramers rate, Landauer's principle, Maxwell's demon, Mutual information, Rate enhancement, Semantic information, Szilárd engine, Teleonomy, Thermodynamics of prediction, Transition-state analog, Transition-state binding; units — h, ‡, bit/nat. Updated — Activation barrier, Agency, Catalyst, Dissipation-driven adaptation, Transition state, Turnover number.
 
 ---
 
@@ -43,14 +45,19 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 - **J — joule;** **kJ — kilojoule** = 1,000 J. **kJ/mol — kilojoules per mole:** energy per mole of molecules (divide by N_A for energy per molecule).
 - **K — kelvin.** Absolute temperature; 0 K is absolute zero. 310 K = 37 °C, body temperature. (Not to be confused with K, the equilibrium constant.)
 - **k_BT** — Boltzmann's constant × absolute temperature: thermal energy per molecule. (RT is the same thing per mole; see RT.)
+- **h — Planck's constant** ≈ 6.6 × 10⁻³⁴ J·s. Enters the Eyring equation: k_BT/h ≈ 6 × 10¹² per second at room temperature, the "attempts per second" at a barrier.
+- **‡ — double dagger.** Marks the transition state (ΔG‡ = barrier height).
 - **mV — millivolt** = 10⁻³ volt. Membrane voltages are ~100–200 mV.
+
+**Information**
+- **bit** — information measured with log base 2 (one yes/no answer). **nat** — measured with the natural log. 1 bit = ln 2 ≈ 0.69 nat. Thermodynamic formulas (kT · I, kT ln 2) use nats.
 
 **Sequence length**
 - **bp — base pair.** One rung of the DNA ladder (about 0.34 nm along the helix); the unit of DNA length. **Mbp** = million base pairs (E. coli genome 4.6 Mbp); **Gbp** = billion base pairs (human genome 3.1 Gbp per copy).
 - **nt — nucleotide.** Unit of length for single-stranded RNA or DNA. **kb — kilobase** = 1,000 bases (or base pairs).
 
 **Time and rate**
-- **s — second.** **min — minute.** **h — hour.**
+- **s — second.** **min — minute.** **h — hour.** (Context distinguishes h = hour from h = Planck's constant.)
 - **ms — millisecond** = 10⁻³ s. **µs — microsecond** = 10⁻⁶ s. **ns — nanosecond** = 10⁻⁹ s. **ps — picosecond** = 10⁻¹² s. **fs — femtosecond** = 10⁻¹⁵ s.
 - Rough cell timescales: bond vibration ~10 fs; side-chain flips ~ns; protein folding µs to s; enzyme turnover ~0.1 s (median); E. coli division ~20 min; human cell division ~24 h.
 - **/s or s⁻¹ — per second** (a rate, e.g. amino acids added per second).
@@ -67,13 +74,13 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **A, P and E sites** — The three tRNA slots in the ribosome. **A** (aminoacyl): where the incoming loaded tRNA binds over the current codon. **P** (peptidyl): holds the tRNA carrying the growing chain. **E** (exit): where the emptied tRNA leaves. Each cycle the tRNAs shift A → P → E. [consensus] *(T0)*
 
-**Activation barrier (activation energy, ΔG‡)** — The energy hump a reaction must get over between starting molecules and products. Rate depends on it exponentially: k ∝ e^(−ΔG‡/k_BT). Enzymes lower it. *(T0)*
+**Activation barrier (activation energy, ΔG‡, E_a)** — The free-energy height of the transition state above the starting state: the hump a reaction must get over. Rate falls exponentially with it, k ∝ e^(−ΔG‡/RT): **~5.7 kJ/mol of barrier per factor of 10 in rate** at room temperature — the same exchange rate as ~6 kJ/mol per factor of 10 for equilibrium ratios, because both come from the Boltzmann factor. Forward and backward reactions cross the same peak; if the product sits lower, the backward climb is taller by |ΔG|. What sets the rate is the **absolute** height of the climb, not the fractional change in it. Enzymes lower it. [consensus] *(T0)*
 
 **Activator** — A regulatory transcription factor that increases how often transcription starts, mainly by helping RNA polymerase land and stay on the promoter. [consensus] *(T0, T1)*
 
-**Active site** — The pocket in a folded enzyme whose shape and chemistry fit a particular substrate; where catalysis happens. *(T0, T2)*
+**Active site** — The pocket in a folded enzyme whose shape and chemistry fit a particular substrate; where catalysis happens. Its fit is tightest to the transition state, not the substrate (see transition-state binding). *(T0, T2)*
 
-**Agency** — Ball's definition: the capacity to make goal-directed changes to oneself and one's environment; he argues it is a real, general property of living organisms [Ball]. Being held far from equilibrium is its physical precondition — an agent needs free energy on hand to spend [consensus that this is necessary]. Claude's assessment: it is only a necessary condition (a candle flame is also far from equilibrium), so what distinguishes an agent must be something extra, such as using information to steer where free energy goes; that has to rest on later biology (signaling networks, Theme 3). Whether "agency" is the right word for what organisms do is itself disputed. *(T0, later agency theme)*
+**Agency** — Ball's definition: the capacity to make goal-directed changes to oneself and one's environment; he argues it is a real, general property of living organisms [Ball]. Being held far from equilibrium is its physical precondition — an agent needs free energy on hand to spend [consensus that this is necessary]. Claude's assessment: it is only a necessary condition (a candle flame is also far from equilibrium), so what distinguishes an agent must be something extra, such as using information to steer where free energy goes; that has to rest on later biology (signaling networks, Theme 3). Whether "agency" is the right word for what organisms do is itself disputed. **Ch. 9 (pp. 334–376):** Ball adopts Potter & Mitchell's criteria — (1) thermodynamically distinct, with a boundary; (2) persists over time; (3) endogenous activity, not purely stimulus → response; (4) holistic integration; (5) acts for reasons, attending selectively to what matters for its goals, with history mattering. His Maxwell's-demon version: an agent has a goal, collects goal-relevant information, stores it, and acts on it. He holds that agency "fires up" at the cellular level, and that viruses acquire it only inside a cell [Ball]. Best formal candidate for the "something extra" so far: semantic information (Kolchinsky & Wolpert) [research]. *(T0, later agency theme)*
 
 **Aggregation (protein)** — Misfolded or partly-folded proteins sticking together via hydrophobic surface that correct folding would have buried. If the resulting assembly's shape can convert correctly-folded copies into the same sticky form, the misfold propagates (see amyloid, prion). The same hydrophobic chemistry that drives correct folding, finding the wrong partner — not a separate failure mode. [consensus mechanism] *(T2)*
 
@@ -93,7 +100,11 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Antiparallel** — The two strands of DNA run in opposite chemical directions (labeled 5′→3′ and 3′→5′). Combined with polymerase's one-direction rule, this is what forces a lagging strand. *(T0)*
 
+**Aperiodic crystal / code-script** — Schrödinger's 1944 prediction (*What Is Life?*): hereditary information sits in a molecule that is ordered but not repetitive, so it can carry a "code-script." DNA fit the description; Crick wrote to him in 1953. [consensus history] Ball: Schrödinger posed the right puzzle (how reliable organism-scale order survives molecular noise) but gave the wrong answer (genes rigidly imposing order) [Ball]; most molecular biologists would say the code-script was largely right about heredity. *(T0, agency theme)*
+
 **Archaea** — One of the two groups of prokaryotes (the other is bacteria). Look like bacteria but are a distinct lineage; eukaryotes likely arose from an archaeal host. *(T0)*
+
+**Arrhenius law** — The empirical rate law k = A e^(−E_a/RT): rate falls exponentially with an activation energy E_a, with a prefactor A fitted to data. The Eyring equation is its theoretical version. [consensus] *(T0)*
 
 **Association rate constant (k_on)** — Rate constant for binding: binding events per second = k_on × [partner]. Units M⁻¹s⁻¹. Capped by diffusion at roughly 10⁹ M⁻¹s⁻¹ for proteins (see diffusion-limited rate); real protein–protein values are typically 10⁵–10⁷, spanning only a few orders of magnitude, while the unbinding rate k_off spans ~10. So differences in K_d = k_off/k_on are mostly differences in k_off. [consensus] *(T0, T3)*
 
@@ -121,13 +132,15 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Cassette exon** — An exon that is either included or skipped, giving two isoforms. The simplest pattern of alternative splicing. [consensus] *(T1)*
 
-**Catalyst** — Something that speeds a reaction without being used up. Speeds forward and reverse equally, so it changes rate, not the final equilibrium. *(T0)*
+**Catalyst** — Something that speeds a reaction without being used up, by lowering the activation barrier while leaving the start and end states where they are. Both directions cross the same single peak, so both climbs shrink by the same absolute amount and forward and backward rates rise by the **same factor**: K = k_forward/k_backward, ΔG and the direction of net change are all unchanged. "ΔG sets the direction; the enzyme sets the speed." Keep separate: a faster *reverse rate* is not the reaction *running backward*. [consensus] *(T0)*
 
 **Chaperone** — A protein that helps other proteins fold correctly or prevents misfolding/aggregation. Adds no shape information (Anfinsen's principle still holds) — changes the *kinetics* of the search: raises success rate and speed, mainly by shielding exposed hydrophobic surface from the crowded cytoplasm until the chain folds. [consensus] *(T0, T2)*
 
 **Chaperonin** — A barrel-shaped chaperone (e.g. bacterial GroEL/GroES) that encloses a single unfolded chain in an isolated internal chamber, shielding it from the rest of the crowded cytoplasm; cycles via ATP-driven binding and release. [consensus] *(T2)*
 
 **Chemiosmosis** — Making ATP using a proton gradient across a membrane. Mitchell, 1961; ridiculed, then Nobel 1978. [consensus] Used by essentially all life. *(T0)*
+
+**Chemotaxis (run and tumble)** — How bacteria such as *E. coli* move toward food: straight runs broken by random tumbles that pick a new direction; tumbling less often while concentration is rising (compared over ~1 s) biases the random walk up the gradient. Too small to sense a direction across its body, so it compares *over time*, not space. [consensus; Berg] Ball's free-energy-principle example (Ch. 9) describes it as following the steepest gradient, which is not how *E. coli* does it. Planned worked example for Theme 3 and the agency theme. *(T3, agency theme)*
 
 **Coding strand** — The DNA strand *not* read during transcription. Its sequence matches the RNA's (with T in place of U), which is why gene sequences are conventionally written as the coding strand. [consensus] *(T0)*
 
@@ -175,7 +188,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Dilution (growth dilution, α_dil)** — Loss of concentration because a growing cell spreads the same molecules through more volume; at division, existing copies are shared between the two daughters, so nothing is destroyed. Rate α_dil = ln 2 / T_div (T_div = doubling time; ln 2 ≈ 0.69). In fast-growing bacteria it is the main way stable proteins are "removed," so their response time ≈ one cell cycle (Alon, ch. 2). The precise driver is volume growth, not division as an event. Zero in cells that never divide (e.g. neurons). [consensus] *(T0, T3)*
 
-**Dissipation-driven adaptation** — Jeremy England's proposal (from ~2013) that systems driven by an external energy source tend to organize into structures that absorb and dissipate that energy well, so lifelike organization might follow from thermodynamics rather than from evolutionary contingency. Discussed in Ball's 2017 *Quanta* article on the thermodynamics-of-life debate. [research, disputed]: critics argue that high dissipation is generic (flames, convection) and doesn't single out biology's specific organized structures. *(T0, agency theme)*
+**Dissipation-driven adaptation (dissipative adaptation)** — Jeremy England's proposal (from ~2013) that systems driven by an external energy source tend to organize into structures that absorb and dissipate that energy well (e.g. shaken grains settling into arrangements that resonate with the drive), so lifelike organization might follow from thermodynamics rather than from evolutionary contingency, with Darwinian adaptation as a special case. Discussed in Ball's 2017 *Quanta* article and in *How Life Works* Ch. 9 (pp. 372–375), where Ball quotes England that adapted-looking structures need not "have had parents" (p. 373), and cites Smith & Morowitz's argument that life is thermodynamically likely. [research, disputed]: critics argue that high dissipation is generic (flames, convection) and doesn't single out biology's specific organized structures. Claude's assessment: true for "looks tuned to absorb energy from a drive," but biological adaptation (specific function, heritable, improving over generations) still needs replication + selection; England's own 2013 result bounds the heat a *self-replicator* must dissipate. *(T0, agency theme)*
 
 **Dissociation constant (K_d)** — For T + site ⇌ T·site: K_d = [T][site]/[T·site] = k_off/k_on. It is a concentration: the one at which the site is half occupied. Small K_d = tight binding, mainly because the bound molecule falls off slowly (k_off small; k_on is boxed in by diffusion), so fewer molecules are needed to keep the site covered. Lower K_d → half-occupied at a lower concentration → occupancy curve shifted left. **As a free energy:** K_d is the equilibrium constant for unbinding, so the standard binding free energy is ΔG°_bind = RT ln(K_d / 1 M); a 1 nM binder ≈ −53 kJ/mol (9 factors of 10 × ~6 kJ/mol). The log relation is why K_d values span many orders of magnitude while binding energies stay at tens of kJ/mol. [consensus] *(T0, T3)*
 
@@ -188,6 +201,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **DNA polymerase** — Enzyme that builds a new DNA strand complementary to a template. Can only add to an existing 3′ end, so it needs a primer to start and builds only 5′ → 3′. Most also proofread. *(T0)*
 
 **Electron transport chain** — Membrane proteins in mitochondria that pass electrons from food molecules to oxygen, using the energy to pump protons across the membrane. *(T0)*
+
+**Electrostatic preorganization** — Warshel's account of how enzymes stabilize the transition state: the active site's charges and dipoles are already arranged to match the transition state's charge pattern, so, unlike in water, no solvent has to reorganize around it as it forms. Argued by Warshel to be the main source of catalytic power. [research]: competing proposals, especially that protein motions ("dynamics") actively drive barrier crossing, are disputed. *(T0, T2)*
 
 **Elongation (translation)** — The repeated cycle that adds one amino acid per codon: (1) a loaded tRNA is delivered to the A site; (2) the peptide bond forms, moving the whole chain onto the A-site tRNA; (3) translocation moves the ribosome one codon along. ~10–20 amino acids/s in bacteria, ~5/s in human cells. [consensus] *(T0)*
 
@@ -205,13 +220,15 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Equilibrium** — The state where a reaction (or every reaction in a network) has no net tendency to change: ΔG = 0, Q = K, and detailed balance holds — every step runs forward and backward at equal rates. Not "nothing happening": molecules keep converting, with no net change. No work can be extracted. Contrast a steady state, where concentrations are constant only because flows in and out balance (see steady state). [consensus] *(T0)*
 
-**Equilibrium constant (K)** — The value of the mass-action ratio Q at equilibrium; for A ⇌ B, K = [B]/[A] at equilibrium. Set by the standard free energy change: K = e^(−ΔG°/RT) (the Boltzmann factor per mole; a ratio of the two states' total probabilities). Examples already met: K_d (unbinding), two-state folding K = [U]/[N], ATP hydrolysis K ≈ 10⁵. (Not to be confused with K, kelvin.) [consensus] *(T0)*
+**Equilibrium constant (K)** — The value of the mass-action ratio Q at equilibrium; for A ⇌ B, K = [B]/[A] at equilibrium. Set by the standard free energy change: K = e^(−ΔG°/RT) (the Boltzmann factor per mole; a ratio of the two states' total probabilities). Examples already met: K_d (unbinding), two-state folding K = [U]/[N], ATP hydrolysis K ≈ 10⁵. Also equals k_forward/k_backward, which is why a catalyst, speeding both equally, leaves it unchanged. (Not to be confused with K, kelvin.) [consensus] *(T0)*
 
 **Eukaryote** — Cell with a nucleus and internal membrane compartments (animals, plants, fungi, protists). Typically 10–30 µm (micrometers). *(T0)*
 
 **Exon** — Part of a gene's RNA that is kept after splicing. Usually short (~150 letters on average in humans). *(T0, T1)*
 
 **Exon definition** — Because exons are short (~150 bases) and introns long (often thousands), the splicing machinery first recognizes an exon by pairing the splice sites on either side of it. A real site therefore needs a partner ~150 bases away; a look-alike deep in a long intron has none. One source of information beyond the splice sites themselves. [consensus] *(T0)*
+
+**Eyring equation** — The transition-state-theory rate (Eyring, 1935): **k = (k_BT/h) · e^(−ΔG‡/RT)**. Read as rate = (attempts per second) × (fraction of attempts reaching the top): the prefactor k_BT/h ≈ 6 × 10¹² per second at room temperature, and the Boltzmann factor gives the fraction at the transition state. Arrhenius is the empirical form; Kramers adds solvent friction. [consensus] *(T0)*
 
 **Facilitated diffusion** — How DNA-binding proteins find their sites faster than 3D diffusion alone allows (Berg, Winter & von Hippel 1981): alternating **3D excursions** (off the DNA, diffusing freely, landing somewhere essentially random; average time τ₃) with **1D sliding** along the DNA (loosely bound, random-walking and checking sites; average time τ₁, covering ℓ ≈ √(2D₁τ₁) bp). Sliding gives the antenna effect; 3D jumps avoid the x²-scaling of pure sliding by landing on fresh DNA. Search time T ≈ (L/ℓ)(τ₁ + τ₃) (L = genome length) is minimized at **τ₁ = τ₃**, giving a speed-up of ~ℓ/2 over pure 3D search (Slutsky & Mirny 2004; Halford & Marko 2004). [consensus mechanism and theory] In living E. coli it is confirmed for the lac repressor, but with ~90% of time on DNA rather than the optimal 50% (Elf 2007; Hammar 2012) [research]; see speed–stability paradox. Ball doesn't appear to discuss it in *How Life Works*. *(T0, T3)*
 
@@ -222,6 +239,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Folding funnel / energy landscape** — The resolution [consensus on the picture, active research on details] to Levinthal's paradox: the space of conformations isn't searched blindly but is shaped like a funnel, with most native-like contacts lowering free energy, biasing the search downhill. Sequences selected for **minimal frustration** (favorable interactions mostly agree) have the steepest, cleanest funnels. Ball uses this picture, framing folding as a search problem steered into the right neighborhood (*How Life Works*, p. 147) — consensus physics, not an interpretive claim. The same smooth-vs-rough landscape logic recurs in DNA target search (see speed–stability paradox). *(T2)*
 
 **Frameshift** — An insertion or deletion of a number of letters that isn't a multiple of 3, shifting the reading frame so every codon downstream is misread (usually hitting a stop soon). Crick–Brenner (1961) used frameshifts to show the code is read in triplets. [consensus] *(T0)*
+
+**Free-energy principle** — Friston's proposal that agents (from cells to brains) act to minimize variational free energy, an upper bound on "surprise" about their sensory states. Not the same "free energy" as Gibbs free energy. Ball cites it in Ch. 9; his sketch is loose, and his chemotaxis example is inaccurate (see chemotaxis). [research; broad and contested] *(agency theme)*
 
 **Gene** — No single agreed definition. Molecular sense: a stretch of DNA that is transcribed into a functional product. Evolutionary sense: a unit inherited and selected over generations (Dawkins' usage). "A sequence that codes for a protein" is inaccurate: misses non-coding genes, alternative splicing, and regulatory DNA. [consensus that the simple definition fails] *(T1)*
 
@@ -234,6 +253,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Gibbs free energy (G)** — G = H − TS. The second law rewritten for a system sitting in a heat bath at fixed temperature and pressure: total entropy change = ΔS − ΔH/T = −ΔG/T, so **"G of the system goes down" ⇔ "total entropy goes up,"** and a process runs spontaneously only if ΔG < 0. A bookkeeping device that folds the bath's entropy into terms computed from the system alone. Two ways to be favorable: lower energy (ΔH < 0) or more arrangements (ΔS > 0); temperature sets the exchange rate (high T favors the entropy term). Statistical meaning: a group of W microstates of energy E has total probability ∝ W e^(−E/k_BT) = e^(−G/k_BT), so G is what goes in the Boltzmann factor for a whole group of states. Depends on concentrations: ΔG = ΔG° + RT ln Q = RT ln(Q/K). A positive ΔG for A → B means A → B does *not* run on its own; the reverse does. Keep the roles separate: ΔH = heat; ΔS = count of arrangements; Q, K = concentration ratios; ΔG = where they are converted into one energy number. [consensus] *(T0, all)*
 
 **Glycolysis** — First stage of breaking down glucose, in the cytoplasm; yields a little ATP without oxygen. *(T0)*
+
+**Ground-state trap** — If an enzyme binds its substrate more tightly than the transition state, the bottom of the climb (ES) drops further than the top (E‡), so the climb gets *longer* and the reaction slows — possibly below the uncatalyzed rate. Example: substrate bound by 30 kJ/mol, transition state by 20 → climb grows by 10 (~6× slower). One reason enzymes aren't selected for maximal substrate affinity. [consensus] *(T0)*
 
 **GTP (guanosine triphosphate)** — ATP's close chemical relative, held far from equilibrium in the same way. Used by translation factors; on the ribosome its hydrolysis is the irreversible step that separates the two accuracy checks (see kinetic proofreading). *(T0)*
 
@@ -265,6 +286,10 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Initiator tRNA** — Special tRNA carrying methionine that begins every protein; it starts in the P site rather than entering at A. [consensus] *(T0)*
 
+**Integrated information theory (IIT)** — Tononi's theory of consciousness: a system's consciousness is measured by Φ, how much information its interaction network integrates beyond its parts. Ball mentions it in Ch. 9 without noting the controversy. [research; heavily disputed — a 2023 open letter by over a hundred researchers called it pseudoscience] *(agency theme)*
+
+**Intentional stance** — Dennett: predicting a system's behavior by treating it *as if* it were a rational agent with beliefs and desires. Ball calls biology's version the "purposive stance" and wants more than "as if": purpose as a real evolutionary invention [Ball]. *(agency theme)*
+
 **Intrinsically disordered protein / region (IDP / IDR)** — A protein, or a region of one, with no single fixed fold under physiological conditions — it samples a broad conformational ensemble as its *native* state (not "unfolded" in the denaturation sense). Common in eukaryotic proteomes, especially in transcription factors. Functionally useful for promiscuous, reversible binding to multiple partners, sometimes folding transiently only on binding a specific partner (see coupled folding and binding). [consensus that the phenomenon is real and widespread; active research on how far "no fixed structure" generalizes — many IDRs retain strong sequence-level constraints (motifs, charge patterning)] Ball reads IDPs as evidence that "sequence → structure → function" isn't the whole story, since there is often no single structure to determine [Ball]. *(T2)*
 
 **Intron** — Part of a gene's RNA that is cut out during splicing. Often thousands of letters; makes up most of a typical human gene's length. Starts with GU, ends with AG. *(T0, T1)*
@@ -273,13 +298,17 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Kinetic coupling ("window of opportunity" model)** — Because splicing happens during transcription, an exon with a weak site gets a window τ = d/v (distance to the competing site ÷ Pol II speed) to be recognized unchallenged. With recognition rate k: P(recognized) = 1 − e^(−kd/v). Slower Pol II → longer window → higher ψ. Supported for many exons; generality debated [research]. *(T1, T3)*
 
-**Kinetic proofreading** — Hopfield (1974). Copying machinery spends energy to recheck and reject errors, reaching accuracy beyond what binding energies allow. Equilibrium error f₀ ≈ e^(−ΔΔG/k_BT) (ΔΔG = right-vs-wrong binding-energy difference). **At equilibrium, adding more check steps cannot beat f₀**, because detailed balance makes every extra step balanced forward and backward, adding no new discrimination. Beating it requires an **irreversible** step between checks, which works only because the cell holds the fuel (GTP, ATP) far from equilibrium: accuracy is paid for in dissipated free energy. n energy-consuming discrimination steps give roughly f₀ⁿ. Examples: DNA copying (~1 error per 10⁹ bp with all layers), synthetase editing, and the ribosome's two-stage tRNA selection separated by irreversible GTP hydrolysis (f ≈ f₀², f₀ ~ 10⁻² → ~10⁻⁴). After a wrong amino acid does get in, later decoding becomes sloppier and the chain tends to be released early (Zaher & Green 2009) [research] — the ribosome abandons rather than repairs. *(T0, T3)*
+**Kinetic proofreading** — Hopfield (1974). Copying machinery spends energy to recheck and reject errors, reaching accuracy beyond what binding energies allow. Equilibrium error f₀ ≈ e^(−ΔΔG/k_BT) (ΔΔG = right-vs-wrong binding-energy difference). **At equilibrium, adding more check steps cannot beat f₀**, because detailed balance makes every extra step balanced forward and backward, adding no new discrimination. Beating it requires an **irreversible** step between checks, which works only because the cell holds the fuel (GTP, ATP) far from equilibrium: accuracy is paid for in dissipated free energy. n energy-consuming discrimination steps give roughly f₀ⁿ. Examples: DNA copying (~1 error per 10⁹ bp with all layers), synthetase editing, and the ribosome's two-stage tRNA selection separated by irreversible GTP hydrolysis (f ≈ f₀², f₀ ~ 10⁻² → ~10⁻⁴). After a wrong amino acid does get in, later decoding becomes sloppier and the chain tends to be released early (Zaher & Green 2009) [research] — the ribosome abandons rather than repairs. Planned link: error correction as information erasure (see Landauer's principle). *(T0, T3)*
 
 **Kinetic trap** — A local, non-global free-energy minimum where a folding (or search) process can get stuck; shown as a side pocket on a folding-funnel diagram. *(T2)*
+
+**Kramers rate** — Barrier-crossing rate for a particle jostled by a viscous medium (Kramers, 1940): solvent friction lowers the prefactor, but the exponential e^(−ΔG‡/RT) is unchanged. The more realistic picture for reactions in water and inside proteins. [consensus] *(T0)*
 
 **Lac repressor** — The bacterial transcription factor (made by the *lacI* gene — capital letter I, for "inducibility") that shuts off the lactose-digesting genes of the *lac* operon (lacZ, lacY, lacA) when no lactose is present, by binding the operator (Jacob & Monod, ~1961). Classic repressor; only ~10 copies per E. coli cell (≈ 10 nM). Binds its site far more tightly than 1 nM, so the genes are off almost all the time [consensus]; rare single unbinding events let through bursts of expression (Choi et al. 2008) [research]. **Search:** binds its operator ~100× faster than plain 3D diffusion allows (k_on ≈ 10¹⁰ M⁻¹s⁻¹ in vitro, Riggs et al. 1970), via facilitated diffusion [consensus]. In living cells it spends ~90% of search time nonspecifically on DNA in stints under 5 ms (Elf, Li & Xie 2007), slides 45 ± 10 bp per landing, usually passes over the operator several times before binding, and one repressor takes ~3–5 min to find one operator (Hammar et al. 2012) [research-grade measurements, broadly accepted]. *(T0, T1, T3)*
 
 **Lagging strand** — The new DNA strand whose growing 3′ end points away from the replication fork. It can't follow the fork, so it is made in backward pieces (Okazaki fragments). Cause: polymerase's 5′ → 3′ rule plus antiparallel strands — not "waiting for exposed template," which both strands do. [consensus] *(T0)*
+
+**Landauer's principle (Landauer limit)** — Erasing one bit of information dissipates at least k_BT ln 2 of heat (~3 × 10⁻²¹ J at body temperature) (Landauer 1961). Measurement and logically reversible computation can in principle be free (Bennett 1982) — Ball (p. 353) misattributes the reversible-measurement result to Landauer. Erasure cost measured experimentally (Bérut et al. 2012). Ball cites an estimate that cells compute at ~10× the Landauer limit; the estimate Claude knows (Kempes, Wolpert et al. 2017) concerns protein synthesis specifically — check his endnote. [consensus for the principle] *(agency theme)*
 
 **Lariat** — The loop-with-a-tail shape an intron takes during splicing, after the branch-point A bonds to the intron's first letter. Released and degraded after the exons are joined. [consensus] *(T0)*
 
@@ -289,13 +318,15 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Lipid bilayer** — Two sheets of phospholipids, tails inward, heads facing water on both sides. Self-assembles. Nearly impermeable to ions because they'd have to lose their hydration shell to enter the nonpolar core (see Born energy). *(T0)*
 
-**Lock and key** — Fischer's picture of enzyme specificity: rigid complementary shapes. Superseded in part by induced fit; Ball argues recognition is looser still [Ball]. *(T0, T2)*
+**Lock and key** — Fischer's picture of enzyme specificity: rigid complementary shapes. Superseded in part by induced fit; Ball argues recognition is looser still [Ball]. Pauling's refinement: the best fit is to the transition state, not the substrate (see transition-state binding). *(T0, T2)*
 
 **Macromolecular crowding** — Large molecules occupy ~20–30% of cytoplasm volume. Raises the effective concentration of partly-folded chains, making wrong-molecule contacts (misfolding, aggregation) more likely than in a dilute test tube; also slows diffusion and obstructs sliding along DNA (C3). *(T0, T2)*
 
 **Marginal stability** — ΔG(unfold) for most proteins is typically only ~20–60 kJ/mol, roughly a few hydrogen bonds — a small difference between two large opposing terms (the chain's lost entropy vs. the gains from burial and bonding). A mutation costing 10–20 kJ/mol can tip the balance toward unfolding. *(T2)*
 
 **Mass-action ratio (Q)** — The current ratio of product to reactant concentrations, written like an equilibrium constant but using whatever concentrations are present now; for A ⇌ B, Q = [B]/[A]. General rule: **products multiplied on top, reactants on the bottom**, each relative to 1 M (so Q is a pure number); e.g. ATP + water ⇌ ADP + Pi gives Q = [ADP]·[Pi]/[ATP] (water left out, as its concentration barely changes). A concentration ratio, not an energy. Enters ΔG = ΔG° + RT ln Q = **RT ln(Q/K)**: Q < K (too little product) → ΔG < 0, runs forward; Q = K → equilibrium; Q > K (too much product) → runs backward. ΔG is thus distance from equilibrium on a log scale, ~6 kJ/mol per factor of 10 at body temperature. A cell that keeps supplying reactant and removing product holds Q away from K, so the reaction never stops running (see steady state). [consensus] *(T0, T3)*
+
+**Maxwell's demon** — Maxwell's 1867 thought experiment: a "finite being" operating a trapdoor sorts fast from slow molecules, apparently beating the second law by creating a temperature difference without work. Named "demon" by Thomson (1874); Maxwell preferred "valve." Resolved by Landauer + Bennett: the demon must eventually erase its memory, which costs at least k_BT ln 2 per bit. General form: the Sagawa–Ueda bound for feedback control, W_extracted ≤ −ΔF + k_BT · I (I = mutual information, in nats, between system and the controller's record); information-to-work conversion shown experimentally (Toyabe et al. 2010). [consensus] Biology: ion pumps and motor proteins are demon-like but pay in ATP, so the entropy accounting is visible [consensus]. Ball uses the demon as the archetypal agent: goal, goal-relevant information, memory, action [Ball]. *(agency theme)*
 
 **Mean-square displacement (⟨x²⟩)** — The average of the squared distance a random walker has moved from its start. For independent steps of size a, the cross terms ⟨sᵢsⱼ⟩ (i ≠ j) average to zero, leaving ⟨x²⟩ = Na² = 2Dt (3D: 6Dt). So typical distance √⟨x²⟩ grows as √t, not t. [consensus] *(T0)*
 
@@ -305,7 +336,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Metastable state** — A folded (or other) state that is stable and kinetically trapped but is not the global free-energy minimum. Exceptions to "sequence determines the one native shape," either by design (serpins) or by accident (prions). *(T2)*
 
-**Michaelis–Menten kinetics** — Standard model of enzyme rate: v = V_max[S] / (K_M + [S]). Rises with substrate, then saturates. Same functional form as single-site occupancy. *(T0, T3)*
+**Michaelis–Menten kinetics** — Standard model of enzyme rate: v = V_max[S] / (K_M + [S]). Rises with substrate, then saturates. Same functional form as single-site occupancy. *(T0, T3)* (Full treatment in B2 chunk 2 part 2.)
 
 **Minimal frustration** — The evolutionary principle that a protein's favorable interactions mostly agree with each other, so folding doesn't have to fight itself; gives the folding funnel its clean downhill bias. Formalized (Zwanzig 1992): a bias of a few RT per residue against incorrect local conformations cuts search time from astronomical to milliseconds — the same mathematics as a biased vs. unbiased random walk. *(T2)*
 
@@ -315,7 +346,9 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Mitochondrion** — Eukaryotic organelle, descended from a bacterium, where most ATP is made via chemiosmosis. ~1 µm long. Lane argues mitochondria made complex cells possible by vastly raising energy per gene [research]. *(T0)*
 
-**Motor protein** — A protein that walks along cytoskeletal tracks, spending ATP, carrying cargo in a set direction at ~1 µm/s [consensus]. Beats diffusion over long distances (a 1-meter axon: ~10 days vs. ~200 years). Rough crossover: diffusion's effective speed over distance L is ~6D/L, so the two break even at L* ≈ 6D/v, ~100 µm for a protein (Claude's rough argument, not textbook; revisit in C5). *(T0, C5)*
+**Motor protein** — A protein that walks along cytoskeletal tracks, spending ATP, carrying cargo in a set direction at ~1 µm/s [consensus]. Beats diffusion over long distances (a 1-meter axon: ~10 days vs. ~200 years). Rough crossover: diffusion's effective speed over distance L is ~6D/L, so the two break even at L* ≈ 6D/v, ~100 µm for a protein (Claude's rough argument, not textbook; revisit in C5). Demon-like in rectifying thermal motion, but ATP-paid (see Maxwell's demon). *(T0, C5)*
+
+**Mutual information (I)** — How much knowing one variable reduces uncertainty about another: I(X;Y) = H(X) − H(X|Y), where H is Shannon entropy. Zero for independent variables; symmetric in X and Y. The formal version of "being correlated with the environment." Enters the Sagawa–Ueda bound W ≤ −ΔF + k_BT · I (see Maxwell's demon) and the thermodynamics of prediction. [consensus] *(T3, agency theme)*
 
 **Mutually exclusive exons** — A set of exons of which exactly one is included in each transcript. Fly Dscam has four such clusters: 12 × 48 × 33 × 2 = 38,016 combinations. [consensus] *(T1)*
 
@@ -371,7 +404,9 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Proton gradient (proton-motive force)** — Difference in proton concentration and voltage across a membrane (~150–200 mV across ~5 nm in mitochondria); in mitochondria the voltage is the larger part. Powers ATP synthase. *(T0)*
 
-**Random walk** — A path made of independent random steps. Molecules random-walk because collisions randomize their direction every ~picosecond. Key property: distance grows as √t (see mean-square displacement), so time to cover distance L grows as L², and a 1D walk keeps going back over sites it has already visited. The spread of many walkers becomes Gaussian (central limit theorem) — the diffusion equation's solution. [consensus] *(T0, T3)*
+**Random walk** — A path made of independent random steps. Molecules random-walk because collisions randomize their direction every ~picosecond. Key property: distance grows as √t (see mean-square displacement), so time to cover distance L grows as L², and a 1D walk keeps going back over sites it has already visited. The spread of many walkers becomes Gaussian (central limit theorem) — the diffusion equation's solution. A *biased* random walk underlies bacterial chemotaxis. [consensus] *(T0, T3)*
+
+**Rate enhancement** — Catalyzed rate ÷ uncatalyzed rate (k_cat/k_uncat). Ranges up to ~10¹⁷ (OMP decarboxylase: uncatalyzed half-life ~78 million years, catalyzed milliseconds; Wolfenden), i.e. ~97 kJ/mol of barrier removed at ~5.7 kJ/mol per factor of 10. By Pauling's argument it equals ≈ K_S/K_T, how many times more tightly the enzyme binds the transition state than the substrate (see transition-state binding). [consensus] *(T0)*
 
 **Reading frame** — Which of the three possible ways of grouping letters into triplets is used. Set by the start codon; everything downstream is counted in threes from it. *(T0)*
 
@@ -399,13 +434,15 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **RNA world hypothesis** — Early life used RNA for both information and catalysis before DNA and proteins. [research] — widely favored, unproven. *(T0)*
 
-**RT** — Gas constant × absolute temperature (R·T); thermal energy per mole, the Boltzmann factor k_BT written per mole (R = N_A·k_B). At 310 K (kelvin), RT ≈ 2.6 kJ/mol (kilojoules per mole). Handy conversion: one factor of 10 in an equilibrium constant or ratio is RT ln 10 ≈ 6 kJ/mol at body temperature. Appears in two-state folding (K = e^(−ΔG/RT)), in K = e^(−ΔG°/RT), and anywhere a Boltzmann-type ratio is written per mole instead of per molecule. *(T0, T2)*
+**RT** — Gas constant × absolute temperature (R·T); thermal energy per mole, the Boltzmann factor k_BT written per mole (R = N_A·k_B). At 310 K (kelvin), RT ≈ 2.6 kJ/mol (kilojoules per mole); ≈ 2.5 kJ/mol at room temperature. Handy conversion: one factor of 10 in an equilibrium constant or ratio is RT ln 10 ≈ 6 kJ/mol at body temperature (~5.7 at room temperature, the figure used for barriers). Appears in two-state folding (K = e^(−ΔG/RT)), in K = e^(−ΔG°/RT), in the Eyring equation, and anywhere a Boltzmann-type ratio is written per mole instead of per molecule. *(T0, T2)*
 
 **Salt screening** — Dissolved ions cluster around charged molecules and weaken the electrical attraction or repulsion between them. Low salt strengthens nonspecific protein–DNA attraction; this salt dependence was the clue (Riggs et al. 1970) that the lac repressor uses nonspecific DNA binding in its search. [consensus] *(T0)*
 
-**Second law of thermodynamics** — The total entropy of an isolated system (for a cell: cell + surroundings) never decreases. For a system in a heat bath at fixed temperature and pressure it is equivalent to "ΔG < 0 for any spontaneous process" (see Gibbs free energy). [consensus] *(T0)*
+**Second law of thermodynamics** — The total entropy of an isolated system (for a cell: cell + surroundings) never decreases. For a system in a heat bath at fixed temperature and pressure it is equivalent to "ΔG < 0 for any spontaneous process" (see Gibbs free energy). Maxwell's demon is the classic apparent challenge (see Maxwell's demon, Landauer's principle). [consensus] *(T0)*
 
 **Self-splicing intron** — An intron (in some bacteria and organelles) that cuts itself out using the same two-step chemistry as the spliceosome. Probably the spliceosome's ancestor [widely favored; inferred]. *(T0)*
+
+**Semantic information** — Kolchinsky & Wolpert (2018): the part of the mutual information between a system and its environment that the system needs to keep itself going — found by scrambling that correlation (by intervention) and seeing whether the system's viability drops. The closest formal version of Ball's "meaningful information." [research proposal] *(agency theme)*
 
 **Semiconservative replication** — Each new DNA double helix has one old strand and one new strand. Meselson–Stahl, 1958. [consensus] *(T0)*
 
@@ -449,7 +486,11 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Synthetase editing ("double sieve")** — Second check by aminoacyl-tRNA synthetases: a separate editing site cuts off wrong amino acids small enough to slip into the loading site (e.g. valine wrongly loaded onto tRNA^Ile). A form of kinetic proofreading. [consensus] *(T0)*
 
+**Szilárd engine** — One-molecule heat engine (Szilárd 1929): insert a partition, measure which half the molecule is in (1 bit), then let it push the partition as it expands isothermally to fill the box, drawing heat from the surroundings. Work out W = k_BT ln 2 per bit. Szilárd thought the measurement must cost at least that; the modern answer is that erasing the memory does (see Landauer's principle). [consensus] *(agency theme)*
+
 **TATA box** — Short A/T-rich sequence about 25–30 bp upstream of the start site in some eukaryotic promoters (a minority in humans); bound by TATA-binding protein, part of the general transcription machinery. [consensus] *(T0)*
+
+**Teleonomy** — Mayr's term for goal-directedness that owes itself to an evolved program, as opposed to conscious purpose (teleology); programs are either closed (fixed in DNA) or open (learning adds information). Ball accepts the term but rejects the closed-program idea, holding that purpose is a real evolutionary invention rather than a figure of speech [Ball]. *(agency theme)*
 
 **Template strand** — The DNA strand read by RNA polymerase; the RNA is complementary to it. Which strand serves as template is set by the promoter's orientation and can differ from gene to gene. [consensus] *(T0)*
 
@@ -459,6 +500,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Thermodynamic model (of gene regulation)** — Assumption that transcription rate is proportional to promoter/site occupancy computed at binding equilibrium. Widely used and often works, but real initiation has energy-consuming, non-equilibrium steps; where the model fails is studied actively. [research] *(T0, T3)*
 
+**Thermodynamics of prediction** — Still, Sivak, Bell & Crooks (2012): a system driven by a changing signal dissipates at least k_BT × (I_mem − I_pred), where I_mem is what it remembers about the signal's past and I_pred is the part of that memory that predicts the signal's future. Keeping non-predictive memory costs dissipation. Ball's "balance memory against prediction" is a fair paraphrase. [research, well-cited] *(T3, agency theme)*
+
 **Transcription** — Making an RNA copy of a DNA sequence, by RNA polymerase, in the nucleus (in eukaryotes). Opens both strands, reads one — so there is no lagging-strand problem. *(T0)*
 
 **Transcription bubble** — The short region (~10–15 bp) of unwound DNA that travels with RNA polymerase; the DNA rewinds behind it. A bubble, not a fork: only one strand is being copied. *(T0)*
@@ -467,13 +510,17 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Transfer RNA (tRNA)** — L-shaped adapter RNA (~7 nm long) carrying one amino acid at one end and recognizing the matching codon via its anticodon at the other. Which amino acid it carries is set by its synthetase, not by the ribosome. *(T0)*
 
-**Transition state** — The unstable halfway configuration at the top of the activation barrier. Enzymes work by binding it more tightly than the substrate (Pauling). *(T0)*
+**Transition state (‡)** — The highest-free-energy arrangement on the path from reactant to product (bonds half-broken, half-formed): the top of the activation barrier. Exists for only ~10⁻¹³ s. Forward and backward reactions pass through the same one. Enzymes work by binding it more tightly than the substrate (see transition-state binding). [consensus] *(T0)*
+
+**Transition-state analog** — A stable molecule shaped and charged like a reaction's transition state. Because enzymes bind the transition state most tightly, such analogs often bind 10³–10⁶× more tightly than the substrate, making them potent inhibitors — evidence for Pauling's idea and a drug-design strategy (e.g. oseltamivir, Tamiflu, designed against influenza neuraminidase). [consensus] *(T0, T2)*
+
+**Transition-state binding (Pauling)** — Pauling (1946–48): an enzyme speeds a reaction by binding the transition state more tightly than the substrate. Binding releases free energy and lowers whatever is bound; if substrate and transition state were bound equally, both ends of the climb would drop by the same amount and the rate would not change. Only the **extra** binding of ‡ over S shortens the climb. Thermodynamic cycle: **k_cat/k_uncat ≈ K_S/K_T** (K_S, K_T = dissociation constants for substrate and transition state). For OMP decarboxylase's ~10¹⁷ speed-up, K_T ≈ 10⁻²⁴ M — a virtual affinity, since ‡ barely exists. Too-tight substrate binding backfires (see ground-state trap). How the pocket achieves it: see electrostatic preorganization [research]. [consensus] *(T0, T2)*
 
 **Translation** — Building a protein from mRNA, by ribosomes, codon by codon, in three phases: initiation, elongation, termination. A 300-amino-acid protein takes ~20 s in E. coli, ~1 min in human cells. *(T0)*
 
 **Translocation** — The GTP-driven step that moves the ribosome exactly one codon along the mRNA, shifting tRNAs A → P → E and opening the A site for the next codon. [consensus] *(T0)*
 
-**Turnover number (k_cat)** — The maximum number of reactions one enzyme molecule catalyzes per second when saturated with substrate; V_max = k_cat × [enzyme] in Michaelis–Menten. Median across known enzymes ~10 per second; fastest ~10⁶–10⁷ per second (e.g. carbonic anhydrase) (Bar-Even et al. 2011). [consensus] *(T0)*
+**Turnover number (k_cat)** — The maximum number of reactions one enzyme molecule catalyzes per second when saturated with substrate; V_max = k_cat × [enzyme] in Michaelis–Menten. It is the rate constant for the chemical step with substrate already bound (ES → E + P), the k_cat in k_cat/k_uncat. Median across known enzymes ~10 per second; fastest ~10⁶–10⁷ per second (e.g. carbonic anhydrase) (Bar-Even et al. 2011). [consensus] *(T0)*
 
 **Two-state folding** — Model of folding as an equilibrium between unfolded (U) and native (N) states: K = [U]/[N] = e^(−ΔG/RT), fraction folded = 1/(1 + K). Same mathematical form as single-site binding occupancy (A2). *(T2)*
 
