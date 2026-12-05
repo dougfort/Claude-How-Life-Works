@@ -1,8 +1,10 @@
 # How Life Works — Glossary
 
-Last updated: 2026-12-04 · v12 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 so far (barriers, rate laws, catalysts, transition-state binding), units and prefixes
+Last updated: 2026-12-05 · v13 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunk 1 (crowding and equilibria), units and prefixes
 
 Tags: **[consensus]** textbook view · **[research]** active, unsettled · **[Ball]** Ball's interpretive position · *(Tn)* theme where the term matters most
+
+**v13 changes:** new — Activity coefficient, Catalytic perfection, Depletion effect, Electrostatic steering, Excluded volume, Michaelis constant, Quasi-steady-state approximation, Soft (quinary) interactions, Specificity constant (k_cat/K_M), Volume fraction; units — g/L, γ, φ. Updated — Macromolecular crowding, Michaelis–Menten kinetics.
 
 **v12 changes:** new — Aperiodic crystal, Arrhenius law, Chemotaxis, Electrostatic preorganization, Eyring equation, Free-energy principle, Ground-state trap, Integrated information theory, Intentional stance, Kramers rate, Landauer's principle, Maxwell's demon, Mutual information, Rate enhancement, Semantic information, Szilárd engine, Teleonomy, Thermodynamics of prediction, Transition-state analog, Transition-state binding; units — h, ‡, bit/nat. Updated — Activation barrier, Agency, Catalyst, Dissipation-driven adaptation, Transition state, Turnover number.
 
@@ -40,6 +42,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 - **mM — millimolar** = 10⁻³ M. ATP in cells: a few mM.
 - **µM — micromolar** = 10⁻⁶ M.
 - **nM — nanomolar** = 10⁻⁹ M. Typical transcription-factor K_d values. In an E. coli cell, 1 nM ≈ 1 molecule.
+- **g/L — grams per liter.** A mass concentration (how many grams of material per liter), used when counting molecules isn't the point. E. coli cytoplasm holds ~300–400 g/L of protein and RNA; egg white ~100 g/L; test-tube assays usually under 1 g/L.
+- **φ (phi) — volume fraction:** the share of a volume taken up by macromolecules; ~0.2–0.3 in E. coli cytoplasm. **γ (gamma) — activity coefficient** (see entry). (φ here is unrelated to the backbone angle φ.)
 
 **Energy, temperature, voltage**
 - **J — joule;** **kJ — kilojoule** = 1,000 J. **kJ/mol — kilojoules per mole:** energy per mole of molecules (divide by N_A for energy per molecule).
@@ -79,6 +83,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Activator** — A regulatory transcription factor that increases how often transcription starts, mainly by helping RNA polymerase land and stay on the promoter. [consensus] *(T0, T1)*
 
 **Active site** — The pocket in a folded enzyme whose shape and chemistry fit a particular substrate; where catalysis happens. Its fit is tightest to the transition state, not the substrate (see transition-state binding). *(T0, T2)*
+
+**Activity coefficient (γ)** — The factor by which a molecule behaves as if it were more concentrated than it is, because it is hard to fit in among other molecules: effective concentration = γ × actual concentration. In a crowded solution γ > 1, more so for bigger molecules. For A + B ⇌ AB: **K_crowded / K_dilute = γ_A·γ_B / γ_AB**, greater than 1 because the compact complex is easier to fit in than its two parts separately, so crowding shifts binding toward AB. Hard-sphere theory at φ ≈ 0.3 gives 10–100× (≈ 6–12 kJ/mol) (Minton) [consensus for the theory]; measured in-cell effects are usually smaller (see soft interactions) [research]. *(T0, T2)*
 
 **Agency** — Ball's definition: the capacity to make goal-directed changes to oneself and one's environment; he argues it is a real, general property of living organisms [Ball]. Being held far from equilibrium is its physical precondition — an agent needs free energy on hand to spend [consensus that this is necessary]. Claude's assessment: it is only a necessary condition (a candle flame is also far from equilibrium), so what distinguishes an agent must be something extra, such as using information to steer where free energy goes; that has to rest on later biology (signaling networks, Theme 3). Whether "agency" is the right word for what organisms do is itself disputed. **Ch. 9 (pp. 334–376):** Ball adopts Potter & Mitchell's criteria — (1) thermodynamically distinct, with a boundary; (2) persists over time; (3) endogenous activity, not purely stimulus → response; (4) holistic integration; (5) acts for reasons, attending selectively to what matters for its goals, with history mattering. His Maxwell's-demon version: an agent has a goal, collects goal-relevant information, stores it, and acts on it. He holds that agency "fires up" at the cellular level, and that viruses acquire it only inside a cell [Ball]. Best formal candidate for the "something extra" so far: semantic information (Kolchinsky & Wolpert) [research]. *(T0, later agency theme)*
 
@@ -134,6 +140,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Catalyst** — Something that speeds a reaction without being used up, by lowering the activation barrier while leaving the start and end states where they are. Both directions cross the same single peak, so both climbs shrink by the same absolute amount and forward and backward rates rise by the **same factor**: K = k_forward/k_backward, ΔG and the direction of net change are all unchanged. "ΔG sets the direction; the enzyme sets the speed." Keep separate: a faster *reverse rate* is not the reaction *running backward*. [consensus] *(T0)*
 
+**Catalytic perfection** — An enzyme is "catalytically perfect" when k_cat/K_M reaches the diffusion limit (~10⁸–10⁹ M⁻¹s⁻¹): k_cat ≫ k_off, so almost every substrate that binds is converted rather than released, and the only thing left limiting the rate is how fast substrate arrives (Albery & Knowles 1976). Raising k_cat further can't help. Examples: triosephosphate isomerase, carbonic anhydrase, fumarase (~10⁸); superoxide dismutase (~10⁹, helped by electrostatic steering). Most enzymes are far from it (median k_cat/K_M ~10⁵; Bar-Even et al. 2011), plausibly because selection weakens once an enzyme is fast enough [research]. [consensus] *(T0)*
+
 **Chaperone** — A protein that helps other proteins fold correctly or prevents misfolding/aggregation. Adds no shape information (Anfinsen's principle still holds) — changes the *kinetics* of the search: raises success rate and speed, mainly by shielding exposed hydrophobic surface from the crowded cytoplasm until the chain folds. [consensus] *(T0, T2)*
 
 **Chaperonin** — A barrel-shaped chaperone (e.g. bacterial GroEL/GroES) that encloses a single unfolded chain in an isolated internal chamber, shielding it from the rest of the crowded cytoplasm; cycles via ATP-driven binding and release. [consensus] *(T2)*
@@ -170,6 +178,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Denaturation** — Loss of a protein's native fold, by heat, chemical disruption (e.g. urea) or breaking stabilizing bonds (e.g. reducing disulfides). Anfinsen's ribonuclease experiment denatured, then spontaneously re-folded, the protein. **Heat denaturation** in free-energy terms: folding lowers energy (ΔH < 0) but costs the chain entropy (ΔS < 0); since ΔG = ΔH − TΔS, the penalty −TΔS grows with temperature until ΔG for folding turns positive and the unfolded state wins (why egg white sets when cooked; unfolded chains then often aggregate). Note: folding *releases* energy; what it costs is entropy, and only the entropy term is multiplied by T. [consensus] *(T2)*
 
+**Depletion effect (depletion attraction; Asakura–Oosawa)** — Inert crowders push large molecules together, with no attraction between the large molecules themselves. Each large molecule is surrounded by an exclusion shell no crowder's center can enter; when two large molecules pair (or a chain folds compactly), the shells overlap and that volume is handed back to the crowders. More room → more crowder arrangements (larger W) → higher crowder entropy → lower free energy for the paired or compact state (Asakura & Oosawa 1954). "Depletion attraction" names the resulting effective, entropic force; it vanishes if the crowders are removed. Favors binding, folding and compaction, and aggregation. Example ladder: shells excluding 10 + 10 = 20 units apart, 16 when touching, so pairing returns 4 units to the crowders. [consensus on direction] Not to be confused with the depletion *zone* of diffusion-limited binding. *(T0, T2)*
+
 **Depletion zone** — The region around an absorbing target where partner molecules are scarcer than in the bulk, because those that came near have already been captured. In Smoluchowski's solution, c(r) = c∞(1 − R/r): zero at the target surface (radius R), rising to the bulk value c∞ far away. [consensus] *(T0)*
 
 **Desolvation** — Stripping an ion's shell of oriented water molecules. The main reason ions can't cross a lipid bilayer: nothing in the oily core can replace the shell's stabilization (see Born energy, hydration shell). *(T0)*
@@ -204,6 +214,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Electrostatic preorganization** — Warshel's account of how enzymes stabilize the transition state: the active site's charges and dipoles are already arranged to match the transition state's charge pattern, so, unlike in water, no solvent has to reorganize around it as it forms. Argued by Warshel to be the main source of catalytic power. [research]: competing proposals, especially that protein motions ("dynamics") actively drive barrier crossing, are disputed. *(T0, T2)*
 
+**Electrostatic steering** — Charged patches on an enzyme's surface that pull an oppositely charged substrate toward the active site, so more encounters arrive in a productive orientation. Raises k_on toward, or slightly beyond, the naive diffusion estimate for a small reactive patch. Classic case: superoxide dismutase (k_cat/K_M ~10⁹ M⁻¹s⁻¹). [consensus] *(T0)*
+
 **Elongation (translation)** — The repeated cycle that adds one amino acid per codon: (1) a loaded tRNA is delivered to the A site; (2) the peptide bond forms, moving the whole chain onto the A-site tRNA; (3) translocation moves the ribosome one codon along. ~10–20 amino acids/s in bacteria, ~5/s in human cells. [consensus] *(T0)*
 
 **Elongation factors** — GTP-carrying proteins that run the elongation cycle: one escorts loaded tRNAs to the A site (EF-Tu in bacteria, eEF1A in eukaryotes); another drives translocation (EF-G / eEF2). EF-Tu is among the most abundant bacterial proteins (~10⁵ copies per cell). [consensus] *(T0)*
@@ -220,9 +232,11 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Equilibrium** — The state where a reaction (or every reaction in a network) has no net tendency to change: ΔG = 0, Q = K, and detailed balance holds — every step runs forward and backward at equal rates. Not "nothing happening": molecules keep converting, with no net change. No work can be extracted. Contrast a steady state, where concentrations are constant only because flows in and out balance (see steady state). [consensus] *(T0)*
 
-**Equilibrium constant (K)** — The value of the mass-action ratio Q at equilibrium; for A ⇌ B, K = [B]/[A] at equilibrium. Set by the standard free energy change: K = e^(−ΔG°/RT) (the Boltzmann factor per mole; a ratio of the two states' total probabilities). Examples already met: K_d (unbinding), two-state folding K = [U]/[N], ATP hydrolysis K ≈ 10⁵. Also equals k_forward/k_backward, which is why a catalyst, speeding both equally, leaves it unchanged. (Not to be confused with K, kelvin.) [consensus] *(T0)*
+**Equilibrium constant (K)** — The value of the mass-action ratio Q at equilibrium; for A ⇌ B, K = [B]/[A] at equilibrium. Set by the standard free energy change: K = e^(−ΔG°/RT) (the Boltzmann factor per mole; a ratio of the two states' total probabilities). Examples already met: K_d (unbinding), two-state folding K = [U]/[N], ATP hydrolysis K ≈ 10⁵. Also equals k_forward/k_backward, which is why a catalyst, speeding both equally, leaves it unchanged. In a crowded solution the measured K shifts by a ratio of activity coefficients (see activity coefficient). (Not to be confused with K, kelvin.) [consensus] *(T0)*
 
 **Eukaryote** — Cell with a nucleus and internal membrane compartments (animals, plants, fungi, protists). Typically 10–30 µm (micrometers). *(T0)*
+
+**Excluded volume** — The region around a molecule that another molecule's *center* cannot enter, because the two can't overlap; for two spheres it has radius equal to the sum of their radii. In a crowded cell, the volume excluded to crowders by a large molecule (its "exclusion shell") is much bigger than the molecule itself. Overlapping shells on pairing or folding returns volume to the crowders (see depletion effect). [consensus] *(T0, T2)*
 
 **Exon** — Part of a gene's RNA that is kept after splicing. Usually short (~150 letters on average in humans). *(T0, T1)*
 
@@ -320,7 +334,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Lock and key** — Fischer's picture of enzyme specificity: rigid complementary shapes. Superseded in part by induced fit; Ball argues recognition is looser still [Ball]. Pauling's refinement: the best fit is to the transition state, not the substrate (see transition-state binding). *(T0, T2)*
 
-**Macromolecular crowding** — Large molecules occupy ~20–30% of cytoplasm volume. Raises the effective concentration of partly-folded chains, making wrong-molecule contacts (misfolding, aggregation) more likely than in a dilute test tube; also slows diffusion and obstructs sliding along DNA (C3). *(T0, T2)*
+**Macromolecular crowding** — Large molecules (proteins, RNA) fill ~20–30% of the cytoplasm's volume (φ ≈ 0.2–0.3; ~300–400 g/L in E. coli, Zimmerman & Trach 1991). Protein centers sit ~7 nm apart, leaving gaps of ~2 nm, less than one protein's width. **Effects on equilibria:** through excluded volume and the depletion effect, inert crowders favor binding, compact folding and aggregation; formally K_crowded/K_dilute = γ_A·γ_B/γ_AB (see activity coefficient), 10–100× in hard-sphere theory at φ ≈ 0.3 (Minton) [consensus on direction]. Raises the effective concentration of partly-folded chains, making wrong-molecule contacts (misfolding, aggregation) more likely than in a dilute test tube. **In real cells** the net effect is usually smaller and sometimes reversed, because crowders also make weak sticky contacts (see soft interactions) (Pielak; Gruebele) [research, disputed]. Also slows diffusion and obstructs sliding along DNA (C3 chunk 2). *(T0, T2)*
 
 **Marginal stability** — ΔG(unfold) for most proteins is typically only ~20–60 kJ/mol, roughly a few hydrogen bonds — a small difference between two large opposing terms (the chain's lost entropy vs. the gains from burial and bonding). A mutation costing 10–20 kJ/mol can tip the balance toward unfolding. *(T2)*
 
@@ -336,7 +350,9 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Metastable state** — A folded (or other) state that is stable and kinetically trapped but is not the global free-energy minimum. Exceptions to "sequence determines the one native shape," either by design (serpins) or by accident (prions). *(T2)*
 
-**Michaelis–Menten kinetics** — Standard model of enzyme rate: v = V_max[S] / (K_M + [S]). Rises with substrate, then saturates. Same functional form as single-site occupancy. *(T0, T3)* (Full treatment in B2 chunk 2 part 2.)
+**Michaelis constant (K_M)** — K_M = (k_off + k_cat)/k_on: the substrate concentration at which an enzyme runs at half its maximum speed (half the enzyme molecules busy). Plays the role K_d plays in single-site occupancy. ≈ K_d when k_cat ≪ k_off (substrate usually falls off before it is converted); larger than K_d otherwise. Low K_M → reaches half speed at a lower substrate concentration. [consensus] *(T0)*
+
+**Michaelis–Menten kinetics** — Standard model of enzyme speed. Scheme E + S ⇌ ES → E + P (rate constants k_on, k_off, k_cat). Setting d[ES]/dt ≈ 0 (see quasi-steady-state approximation) and using [E] = E_T − [ES] gives **v = V_max[S] / (K_M + [S])**, with V_max = k_cat × E_T (E_T = total enzyme). The factor [S]/(K_M + [S]) is A2's occupancy θ with K_M in place of K_d: the fraction of enzyme busy. So v = (fraction busy) × E_T × k_cat. **Saturation:** at [S] ≫ K_M every enzyme is busy and v ≈ V_max, limited by k_cat (doubling [S] barely helps); at [S] ≪ K_M, v ≈ (k_cat/K_M) E_T [S], proportional to [S]. Example with K_M = 10 µM: 3.3 µM → 25%, 10 µM → 50%, 30 µM → 75%, 100 µM → 91% of V_max. Caveat: assumes substrate far outnumbers enzyme, which sometimes fails in cells. [consensus] *(T0, T3)*
 
 **Minimal frustration** — The evolutionary principle that a protein's favorable interactions mostly agree with each other, so folding doesn't have to fight itself; gives the folding funnel its clean downhill bias. Formalized (Zwanzig 1992): a bias of a few RT per residue against incorrect local conformations cuts search time from astronomical to milliseconds — the same mathematics as a biased vs. unbiased random walk. *(T2)*
 
@@ -370,7 +386,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Nucleus** — Membrane-bound compartment holding a eukaryote's DNA. ~5 µm across. Separates transcription from translation, enabling RNA processing. *(T0)*
 
-**Occupancy (θ)** — Fraction of time a binding site is bound. Single site: θ = [T]/([T] + K_d) = 1/(1 + K_d/[T]); in stat-mech terms, empty has weight 1, bound has weight [T]/K_d. θ = ½ exactly when [T] = K_d. A single site is a soft dimmer: 10% → 90% occupancy needs an 81-fold rise in [T]. Example: 10 nM factor, K_d = 1 nM → θ = 10/11 ≈ 0.91. [consensus] *(T0, T3)*
+**Occupancy (θ)** — Fraction of time a binding site is bound. Single site: θ = [T]/([T] + K_d) = 1/(1 + K_d/[T]); in stat-mech terms, empty has weight 1, bound has weight [T]/K_d. θ = ½ exactly when [T] = K_d. A single site is a soft dimmer: 10% → 90% occupancy needs an 81-fold rise in [T]. Example: 10 nM factor, K_d = 1 nM → θ = 10/11 ≈ 0.91. The same curve reappears as enzyme saturation in Michaelis–Menten kinetics. [consensus] *(T0, T3)*
 
 **Okazaki fragment** — One of the short pieces in which the lagging strand is made; later joined by DNA ligase. *(T0)*
 
@@ -403,6 +419,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Protein** — A chain of amino acids that folds into a functional shape. Typical size ~5 nm (nanometers) across. An E. coli cell holds ~3 million; a human cell ~1–10 billion. *(T0)*
 
 **Proton gradient (proton-motive force)** — Difference in proton concentration and voltage across a membrane (~150–200 mV across ~5 nm in mitochondria); in mitochondria the voltage is the larger part. Powers ATP synthase. *(T0)*
+
+**Quasi-steady-state approximation** — Setting a fast-changing intermediate's time derivative to zero (e.g. d[ES]/dt ≈ 0) because it adjusts much faster than the slow variables (here [S]) change, so it tracks them almost instantly (Briggs & Haldane 1925). A timescale separation: the fast variable is slaved to the slow ones, reducing the system's dimension. The step that turns the enzyme scheme into the Michaelis–Menten formula. [consensus] *(T0, T3)*
 
 **Random walk** — A path made of independent random steps. Molecules random-walk because collisions randomize their direction every ~picosecond. Key property: distance grows as √t (see mean-square displacement), so time to cover distance L grows as L², and a 1D walk keeps going back over sites it has already visited. The spread of many walkers becomes Gaussian (central limit theorem) — the diffusion equation's solution. A *biased* random walk underlies bacterial chemotaxis. [consensus] *(T0, T3)*
 
@@ -457,6 +475,10 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Single-molecule tracking** — Following individual fluorescently tagged molecules inside living cells with a fast camera. Freely diffusing molecules blur across the cell; DNA-bound ones appear as tighter spots, so time spent bound can be measured directly. Used by Elf, Li & Xie (2007) and Hammar et al. (2012) on the lac repressor. [established method] *(T0, T3)*
 
 **Sliding (1D) and sliding length ℓ** — A nonspecifically bound protein random-walking along DNA, checking sites as it goes; one part of facilitated diffusion. In one stint of length τ₁ it covers ℓ ≈ √(2D₁τ₁) bp (D₁ = 1D diffusion coefficient along DNA; ~4 × 10⁵ bp²/s for the lac repressor in vitro). Efficient over short stretches; hopeless over a whole genome because time grows as distance². Lac repressor in living E. coli: ℓ = 45 ± 10 bp, obstructed by other DNA-bound proteins (Hammar et al. 2012) [research]. *(T0, T3)*
+
+**Soft (quinary) interactions** — Weak, nonspecific, often transient contacts (electrostatic, hydrophobic) between a protein and the many other macromolecules around it in a cell. "Quinary" = a fifth level of protein structure beyond primary to quaternary (McConkey 1982). Unlike inert hard crowders, sticky crowders can favor the unfolded or separated state (more surface to stick to), offsetting or even reversing the excluded-volume push toward compaction and binding; they also slow diffusion (C3 chunk 2). Studied in-cell by NMR and fluorescence (Pielak; Gruebele). [research, disputed on size and generality] *(T0, T2)*
+
+**Specificity constant (k_cat/K_M)** — k_cat/K_M = k_on × k_cat/(k_off + k_cat): the rate of binding encounters times the probability that a bound substrate is converted rather than released (same competing-rates form as ψ in A3). It is the enzyme's rate constant at low substrate (v ≈ (k_cat/K_M) E_T [S]). It also sets preference between competing substrates: they are converted in the ratio (k_cat/K_M)₁[S₁] : (k_cat/K_M)₂[S₂]. Can never exceed k_on, which is capped by diffusion (~10⁸–10⁹ M⁻¹s⁻¹; see catalytic perfection). Median across enzymes ~10⁵ M⁻¹s⁻¹ (Bar-Even et al. 2011). Units M⁻¹s⁻¹. [consensus] *(T0)*
 
 **Speed–stability paradox** — The conflict in DNA target search (Slutsky & Mirny 2004): fast sliding needs about equal binding energy at every base pair (a smooth energy landscape), but stopping at the target needs much tighter binding there than anywhere else (strong sequence reading, which makes the landscape rough and traps the protein at near-matches). Proposed resolution: two modes — a loose **search mode** that barely reads sequence, and a tight **recognition mode** the protein must switch into at the target. The switch often fails, so the protein slides past (in vivo, the lac repressor passes over its operator several times in >90% of binding events; Hammar et al. 2012). Extra time on DNA buys more passes, which may explain why the real repressor sits away from the τ₁ = τ₃ optimum (~1.7× slower than optimal by the simple model — Claude's estimate). [idea textbook-level theory; details active research] *(T0, T3)*
 
@@ -522,10 +544,12 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Turnover number (k_cat)** — The maximum number of reactions one enzyme molecule catalyzes per second when saturated with substrate; V_max = k_cat × [enzyme] in Michaelis–Menten. It is the rate constant for the chemical step with substrate already bound (ES → E + P), the k_cat in k_cat/k_uncat. Median across known enzymes ~10 per second; fastest ~10⁶–10⁷ per second (e.g. carbonic anhydrase) (Bar-Even et al. 2011). [consensus] *(T0)*
 
-**Two-state folding** — Model of folding as an equilibrium between unfolded (U) and native (N) states: K = [U]/[N] = e^(−ΔG/RT), fraction folded = 1/(1 + K). Same mathematical form as single-site binding occupancy (A2). *(T2)*
+**Two-state folding** — Model of folding as an equilibrium between unfolded (U) and native (N) states: K = [U]/[N] = e^(−ΔG/RT), fraction folded = 1/(1 + K). Same mathematical form as single-site binding occupancy (A2). Inert crowders shift it toward N, because the compact native state excludes less volume (see depletion effect). *(T2)*
 
 **Uncoupling** — Letting protons leak back across the membrane without passing through ATP synthase; food energy becomes heat instead of ATP. *(T0)*
 
 **Viscosity (η, eta)** — A liquid's resistance to flow ("thickness"). Enters the Stokes–Einstein relation: higher η → smaller D → slower diffusion and a lower diffusion-limited binding ceiling 4πDR. [consensus] *(T0)*
+
+**Volume fraction (φ)** — The share of a volume occupied by macromolecules. ~0.2–0.3 in E. coli cytoplasm (~300–400 g/L of protein and RNA), versus well under 0.01 in a typical test-tube assay. Sets how strong excluded-volume effects are. [consensus] *(T0, T2)*
 
 **Wobble** — Loose pairing at the codon's third position (Crick 1966), so one tRNA can read several codons that differ only there. Fewer tRNAs than the 61 sense codons are needed. [consensus] *(T0)*
