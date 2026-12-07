@@ -1,8 +1,10 @@
 # How Life Works — Glossary
 
-Last updated: 2026-12-06 · v14 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), units and prefixes
+Last updated: 2026-12-07 · v15 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2a (condensates, phase separation, multivalency), units and prefixes
 
 Tags: **[consensus]** textbook view · **[research]** active, unsettled · **[Ball]** Ball's interpretive position · *(Tn)* theme where the term matters most
+
+**v15 changes:** new — Biomolecular condensate, Convex hull (common-tangent) construction, Flory–Huggins theory, FRAP, FUS, Phase diagram / critical point, Phase separation, Prion-like domain, Saturation concentration, Stickers and spacers, Valence (multivalency); unit — χ (Flory–Huggins parameter). Updated — Intrinsically disordered protein (link to condensates). Fixed — Anfinsen's principle tag restored to *(T0, T2)*.
 
 **v14 changes:** new — Anomalous diffusion / subdiffusion, Caging (cage effect), Obstruction (roadblocks); unit — α (exponent in ⟨r²⟩ ∝ t^α). Updated — Diffusion coefficient, Macromolecular crowding, Soft (quinary) interactions.
 
@@ -46,6 +48,9 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 - **nM — nanomolar** = 10⁻⁹ M. Typical transcription-factor K_d values. In an E. coli cell, 1 nM ≈ 1 molecule.
 - **g/L — grams per liter.** A mass concentration (how many grams of material per liter), used when counting molecules isn't the point. E. coli cytoplasm holds ~300–400 g/L of protein and RNA; egg white ~100 g/L; test-tube assays usually under 1 g/L.
 - **φ (phi) — volume fraction:** the share of a volume taken up by macromolecules; ~0.2–0.3 in E. coli cytoplasm. **γ (gamma) — activity coefficient** (see entry). (φ here is unrelated to the backbone angle φ.)
+
+**Phase separation**
+- **χ (chi) — Flory–Huggins parameter:** stickiness, how much like prefers like, in k_BT per contact (a pure number). Mixtures split above a critical value χ_c: ≈ 2 for small molecules, → ½ for long chains (see Flory–Huggins theory).
 
 **Energy, temperature, voltage**
 - **J — joule;** **kJ — kilojoule** = 1,000 J. **kJ/mol — kilojoules per mole:** energy per mole of molecules (divide by N_A for energy per molecule).
@@ -101,7 +106,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Amyloid** — A specific, highly stable, repeating cross-β sheet structure that many different, otherwise unrelated proteins can misfold into. Implicated in Alzheimer's (amyloid-β, tau), Parkinson's (α-synuclein), type 2 diabetes (amylin). [consensus disease link] *(T2)*
 
-**Anfinsen's principle** — A protein's amino-acid sequence determines its folded shape. [consensus] for many proteins, with caveats: some need chaperones, some never fold (see intrinsically disordered protein), some end up metastable rather than at the global minimum (see prion). *(T2)*
+**Anfinsen's principle** — A protein's amino-acid sequence determines its folded shape. [consensus] for many proteins, with caveats: some need chaperones, some never fold (see intrinsically disordered protein), some end up metastable rather than at the global minimum (see prion). *(T0, T2)*
 
 **Anomalous diffusion / subdiffusion** — Motion where the mean-square displacement grows as ⟨r²⟩ ∝ t^α with α ≠ 1; α < 1 is **subdiffusion** (spreading slows down over time). Obstacles and transient sticking give a **transient** subdiffusive window: free motion inside a gap at short times, slope < 1 at middle times, and ordinary diffusion with a smaller D at long times, because pauses with a typical length leave long-time steps independent again (the C2 random-walk argument). Subdiffusion persists at all times only if pause lengths have no typical scale (heavy-tailed trapping). [consensus on the mechanism] How much of it real cytoplasm shows is disputed: Weiss et al. 2004 report α ≈ 0.75 for large molecules; other labs find ordinary diffusion for GFP-sized proteins [research]. *(T0, T3)*
 
@@ -132,6 +137,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Bacteria** — Prokaryotes; single cells with no nucleus, typically 1–2 µm (micrometers). *(T0)*
 
 **Base pairing (complementary)** — A pairs with T (U in RNA), G pairs with C. Each DNA strand therefore determines the other, which is the basis of copying. *(T0)*
+
+**Biomolecular condensate** — Membrane-less compartment of concentrated protein and/or RNA (nucleolus, stress granules, P granules) that behaves like a liquid droplet: round, fuses with others, drips and flows, and exchanges molecules with its surroundings within seconds (see FRAP). Liquid behavior shown for P granules in *C. elegans* embryos (Brangwynne et al. 2009). Usually built from many weak contacts between multivalent molecules (see valence, stickers and spacers). [consensus that liquid-like condensates exist; how many form by phase separation in cells is disputed — C3 part 2b] Ball's interpretation of condensates left out by Fog's choice. *(T0, T2)*
 
 **Born energy** — The energy cost of moving a charged ion from water into a low-dielectric medium such as a membrane's oily core: ΔG ≈ (q²/8πε₀a)(1/ε_core − 1/ε_water), with ε_water ≈ 80 and ε_core ≈ 2. Large enough to keep small ions out of the bilayer. [consensus] *(T0)*
 
@@ -164,6 +171,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Co-translational folding** — Folding that begins while the chain is still emerging from the ribosome, N-terminus first, so later parts of the sequence aren't yet available. Can bias folding down a wrong local path before the full chain exists — one reason folding in vivo needs more help than Anfinsen's test tube. *(T0, T2)*
 
 **Continuity equation** — Conservation of molecules in transit: ∂c/∂t = −∇·**J** (1D: ∂c/∂t = −∂J/∂x). Concentration at a point rises only if more flux comes in than goes out. Combined with Fick's first law it gives the diffusion equation. Same equation as charge conservation in electromagnetism. [consensus] *(T0)*
+
+**Convex hull (common-tangent) construction** — How to read a free-energy curve f(φ) for phase separation: the equilibrium free energy is the lowest straight line that stays under the curve. Where the curve sags above that line (a hump between two wells), the mixture lowers its free energy by splitting into the two touching points, a dilute phase and a dense phase, in whatever proportions give the overall φ. Example ladder (made-up f): wells at φ = 0.1 and 0.5 (f = −0.5), hump at 0.3 (f = −0.2); a mixture at 0.3 split half-and-half averages −0.5 < −0.2, so it splits. [consensus] *(T0, T2)*
 
 **Cooperative binding** — Binding of one molecule makes binding of the next more likely (e.g. transcription factors that touch each other on adjacent sites). Turns the soft occupancy curve into a steep switch (see Hill function). [consensus] *(T0, T3)*
 
@@ -255,13 +264,19 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Fick's first law** — Net flux of molecules is proportional to the concentration gradient and runs downhill: J = −D ∂c/∂x (3D: **J** = −D∇c). Derived from a random walk between two adjacent slabs: no molecule prefers a direction; net flow arises only because more molecules are on one side. Same D as in ⟨x²⟩ = 2Dt. Uniform concentration → zero flux, though every molecule keeps moving. [consensus] *(T0)*
 
+**Flory–Huggins theory** — Lattice model of polymer mixing (Flory; Huggins; 1940s). Free energy per lattice site, in k_BT: **f(φ) = (φ/N) ln φ + (1 − φ) ln(1 − φ) + χ φ(1 − φ)**, with φ = volume fraction of the polymer, N = chain length (linked units per molecule), χ = stickiness. The first two terms are mixing entropy; the 1/N factor is why linking units into a chain shrinks it (ladder, 10 units on 100 sites: ln W ≈ 30 separate vs. ≈ 19 linked — Claude's rough count). So long chains separate at weaker stickiness: critical χ_c = 2 for small molecules, → ½ for long chains. Same G = H − TS tug-of-war as folding. When χ is large enough, f(φ) develops a hump and the mixture splits (see convex hull construction). [consensus] *(T0, T2)*
+
 **Flux (J)** — Net number of molecules crossing a surface, per unit area, per unit time: J = (left-to-right crossings − right-to-left crossings)/(area × time). Only the imbalance counts. Dividing by area makes it a local property; total rate through a surface = J × area (when J is uniform). In 3D it is a vector field **J**(x, t), the same kind of object as current density or heat flux. In reaction networks, J also denotes the net rate around a cycle (forward minus reverse), zero at equilibrium and nonzero in a steady state. [consensus] *(T0)*
 
 **Folding funnel / energy landscape** — The resolution [consensus on the picture, active research on details] to Levinthal's paradox: the space of conformations isn't searched blindly but is shaped like a funnel, with most native-like contacts lowering free energy, biasing the search downhill. Sequences selected for **minimal frustration** (favorable interactions mostly agree) have the steepest, cleanest funnels. Ball uses this picture, framing folding as a search problem steered into the right neighborhood (*How Life Works*, p. 147) — consensus physics, not an interpretive claim. The same smooth-vs-rough landscape logic recurs in DNA target search (see speed–stability paradox). *(T2)*
 
 **Frameshift** — An insertion or deletion of a number of letters that isn't a multiple of 3, shifting the reading frame so every codon downstream is misread (usually hitting a stop soon). Crick–Brenner (1961) used frameshifts to show the code is read in triplets. [consensus] *(T0)*
 
+**FRAP (fluorescence recovery after photobleaching)** — Bleach the fluorescent molecules in a small region with a laser, then time how fast fluorescence returns as unbleached molecules move in. Measures mobility and exchange. A condensate that refills within seconds is constantly swapping molecules with its surroundings, a sign it is liquid rather than solid. [established method] *(T0, T2)*
+
 **Free-energy principle** — Friston's proposal that agents (from cells to brains) act to minimize variational free energy, an upper bound on "surprise" about their sensory states. Not the same "free energy" as Gibbs free energy. Ball cites it in Ch. 9; his sketch is loose, and his chemotaxis example is inaccurate (see chemotaxis). [research; broad and contested] *(agency theme)*
+
+**FUS (fused in sarcoma)** — RNA-binding protein with a long prion-like domain; the model system for condensate "molecular grammar." Wang et al. 2018 (FUS family): phase separation driven mainly by contacts between tyrosines (prion-like domain) and arginines (RNA-binding domain), tuned by negatively charged residues; model c_sat ∝ 1/(number of Arg × number of Tyr), so more stickers → lower c_sat; glycine keeps droplets fluid, glutamine and serine make them harden [research]. Liquid droplets can harden into solid aggregates; FUS is linked to ALS and other neurodegenerative diseases [consensus disease link]. *(T2)*
 
 **Gene** — No single agreed definition. Molecular sense: a stretch of DNA that is transcribed into a functional product. Evolutionary sense: a unit inherited and selected over generations (Dawkins' usage). "A sequence that codes for a protein" is inaccurate: misses non-coding genes, alternative splicing, and regulatory DNA. [consensus that the simple definition fails] *(T1)*
 
@@ -311,7 +326,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Intentional stance** — Dennett: predicting a system's behavior by treating it *as if* it were a rational agent with beliefs and desires. Ball calls biology's version the "purposive stance" and wants more than "as if": purpose as a real evolutionary invention [Ball]. *(agency theme)*
 
-**Intrinsically disordered protein / region (IDP / IDR)** — A protein, or a region of one, with no single fixed fold under physiological conditions — it samples a broad conformational ensemble as its *native* state (not "unfolded" in the denaturation sense). Common in eukaryotic proteomes, especially in transcription factors. Functionally useful for promiscuous, reversible binding to multiple partners, sometimes folding transiently only on binding a specific partner (see coupled folding and binding). [consensus that the phenomenon is real and widespread; active research on how far "no fixed structure" generalizes — many IDRs retain strong sequence-level constraints (motifs, charge patterning)] Ball reads IDPs as evidence that "sequence → structure → function" isn't the whole story, since there is often no single structure to determine [Ball]. *(T2)*
+**Intrinsically disordered protein / region (IDP / IDR)** — A protein, or a region of one, with no single fixed fold under physiological conditions — it samples a broad conformational ensemble as its *native* state (not "unfolded" in the denaturation sense). Common in eukaryotic proteomes, especially in transcription factors. Functionally useful for promiscuous, reversible binding to multiple partners, sometimes folding transiently only on binding a specific partner (see coupled folding and binding). Many condensate-forming proteins use disordered, low-complexity regions as sticker-and-spacer chains (see prion-like domain, FUS, biomolecular condensate). [consensus that the phenomenon is real and widespread; active research on how far "no fixed structure" generalizes — many IDRs retain strong sequence-level constraints (motifs, charge patterning)] Ball reads IDPs as evidence that "sequence → structure → function" isn't the whole story, since there is often no single structure to determine [Ball]. *(T2)*
 
 **Intron** — Part of a gene's RNA that is cut out during splicing. Often thousands of letters; makes up most of a typical human gene's length. Starts with GU, ends with AG. *(T0, T1)*
 
@@ -405,6 +420,10 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Percent spliced in (ψ, PSI)** — The fraction of a gene's transcripts that include a given exon (70 of 100 → ψ = 0.7). Simple competition model: ψ = k_inc/(k_inc + k_skip), same form as occupancy. *(T1, T3)*
 
+**Phase diagram / critical point** — A plot of temperature (or stickiness) against φ showing where a mixture splits. The pairs of split points (dilute, dense) trace a dome: inside it the mixture separates, outside it stays mixed. At the top of the dome, the **critical point**, the two phases become identical; above it no split occurs. [consensus] *(T0)*
+
+**Phase separation (liquid–liquid, LLPS)** — A mixture splitting into a dense phase and a dilute phase because doing so lowers the total free energy; happens when the free-energy curve f(φ) has a hump between two wells (see convex hull construction, Flory–Huggins theory). Mixing entropy favors spreading out; stickiness (χ) favors clumping. Oil and water is the everyday case. Proposed as the way many biomolecular condensates form [consensus for the physics; how widely it explains condensates in cells is disputed — C3 part 2b]. *(T0, T2)*
+
 **Phospholipid** — Membrane molecule with a charged/polar head and two hydrocarbon tails. *(T0)*
 
 **Poly-A tail** — A run of a couple hundred A's added to the 3′ end of pre-mRNA. Protects that end and helps export from the nucleus. [consensus] *(T0)*
@@ -418,6 +437,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Primer** — Short RNA stretch that gives DNA polymerase a 3′ end to start from (polymerase can't start a strand from nothing). Later replaced by DNA. *(T0)*
 
 **Prion** — A misfolded protein conformation that directly converts correctly-folded copies of the same protein into the same misfolded shape on contact, propagating without any nucleic acid involved. A metastable state, not the global free-energy minimum — the sharpest exception to a strict reading of Anfinsen's principle. [consensus] *(T2)*
+
+**Prion-like domain** — A disordered, low-complexity protein region rich in a few amino acids (tyrosine, glycine, serine, glutamine), resembling the sequences of yeast prion proteins. In FUS-family proteins its tyrosines act as stickers and its other residues as spacers; common in condensate-forming RNA-binding proteins. Can drive liquid droplets but also hardening into aggregates. [consensus] *(T2)*
 
 **Prokaryote** — Cell with no nucleus: bacteria and archaea. *(T0)*
 
@@ -465,6 +486,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Salt screening** — Dissolved ions cluster around charged molecules and weaken the electrical attraction or repulsion between them. Low salt strengthens nonspecific protein–DNA attraction; this salt dependence was the clue (Riggs et al. 1970) that the lac repressor uses nonspecific DNA binding in its search. [consensus] *(T0)*
 
+**Saturation concentration (c_sat)** — The concentration of the dilute phase once droplets exist. In a two-component system it is fixed by stickiness and temperature (the touching points of the convex hull), not by how much protein there is: adding protein leaves both phases' concentrations unchanged and enlarges the dense phase. Ladder: overall φ 0.3, 0.4, 0.45 → dilute 0.1, dense 0.5 every time, dense share 50%, 75%, 87.5%. Everyday analog: add more oil to oil-and-water and the water layer is the same water, just smaller. More stickers lower c_sat (see FUS). In multicomponent cells the dilute concentration can drift as the total rises (Riback et al. 2020, nucleolar protein NPM1) [research — C3 part 2b]. [consensus for two components] *(T0, T2)*
+
 **Second law of thermodynamics** — The total entropy of an isolated system (for a cell: cell + surroundings) never decreases. For a system in a heat bath at fixed temperature and pressure it is equivalent to "ΔG < 0 for any spontaneous process" (see Gibbs free energy). Maxwell's demon is the classic apparent challenge (see Maxwell's demon, Landauer's principle). [consensus] *(T0)*
 
 **Self-splicing intron** — An intron (in some bacteria and organelles) that cuts itself out using the same two-step chemistry as the spliceosome. Probably the spliceosome's ancestor [widely favored; inferred]. *(T0)*
@@ -506,6 +529,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Start codon** — AUG (methionine); marks where translation begins and sets the reading frame. [consensus] *(T0)*
 
 **Steady state (non-equilibrium steady state, NESS)** — Concentrations constant in time because supply and removal balance, with a **nonzero net flow (flux J)** running through the system — unlike equilibrium, where concentrations are constant because every step is balanced forward and backward and nothing flows. Picture: a tank with tap and drain (steady state) vs. a closed tank (equilibrium). Math: a fixed point of the rate equations, e.g. d[ATP]/dt = (synthesis) − (use) = 0, with J ≠ 0 around the cycle; free energy is dissipated as heat at rate J × |ΔG|. At equilibrium J = 0 and ΔG = 0: nothing dissipated, nothing available. A living cell is a NESS: ATP held at Q/K ≈ 10⁻¹⁰ by respiration balancing use. If supply stops, the system relaxes to equilibrium (death). Being a NESS is **necessary but not sufficient** for life — a candle flame, a hurricane, or heated oil forming convection cells are also steady states held far from equilibrium by a through-flow. What it buys biologically: accuracy beyond the equilibrium floor (see kinetic proofreading). (C1's protein-level steady state p* = k/(α_deg + α_dil) is the same idea for one molecule's production and removal.) [consensus] *(T0, T3)*
+
+**Stickers and spacers** — The associative-polymer picture of a phase-separating protein: **stickers** are the sites that form reversible, non-covalent cross-links (whole folded domains, or single amino acids such as tyrosine in a prion-like domain); **spacers** are the stretches between them, which hold the stickers in place and set how much the chain prefers water. Liquid droplets need **many weak** contacts: bond lifetime grows exponentially with strength (illustrative ladder, base 1 ns per try: 2 k_BT → ~7 ns, 15 → ~3 ms, 30 → ~3 hours), so weak bonds keep breaking and re-forming (the droplet flows; FRAP refills in seconds) while enough are intact at any moment to hold each molecule in on average. A few strong contacts lock molecules in place: a solid. [consensus framework; sequence-level details research] *(T0, T2)*
 
 **Stokes–Einstein relation** — D = k_BT / (6πηr): diffusion coefficient from temperature T, viscosity η (eta) and molecular radius r. Bigger molecule or thicker liquid → smaller D → slower diffusion and a lower diffusion-limited binding ceiling 4πDR. [consensus] *(T0)*
 
@@ -556,6 +581,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Two-state folding** — Model of folding as an equilibrium between unfolded (U) and native (N) states: K = [U]/[N] = e^(−ΔG/RT), fraction folded = 1/(1 + K). Same mathematical form as single-site binding occupancy (A2). Inert crowders shift it toward N, because the compact native state excludes less volume (see depletion effect). *(T2)*
 
 **Uncoupling** — Letting protons leak back across the membrane without passing through ATP synthase; food energy becomes heat instead of ATP. *(T0)*
+
+**Valence (multivalency)** — The number of sticky (binding) sites on one molecule. Count free sites after one bond: with one site each, a bound molecule has 0 left (a dead end, so only pairs form); with three sites each, it has 2 left, so every new molecule brings fresh attachment points and the network branches until it reaches droplet size. Branching needs multivalency on **both** partners. Raising valence works like raising chain length N in Flory–Huggins: sites can't be placed independently, mixing entropy loses, and a split happens at weaker stickiness. Shown with engineered repeats of SH3 domains and their proline-rich-motif partners: droplets ~100× more concentrated than the bulk, switchable by kinases (Li et al. 2012). [consensus] *(T0, T2)*
 
 **Viscosity (η, eta)** — A liquid's resistance to flow ("thickness"). Enters the Stokes–Einstein relation: higher η → smaller D → slower diffusion and a lower diffusion-limited binding ceiling 4πDR. [consensus] *(T0)*
 
