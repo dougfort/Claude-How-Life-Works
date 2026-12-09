@@ -1,8 +1,12 @@
 # How Life Works — Glossary
 
-Last updated: 2026-12-07 · v15 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2a (condensates, phase separation, multivalency), units and prefixes
+Last updated: 2026-12-09 · v17 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunk 1 (ATP coupling), units and prefixes
 
 Tags: **[consensus]** textbook view · **[research]** active, unsettled · **[Ball]** Ball's interpretive position · *(Tn)* theme where the term matters most
+
+**v17 changes:** new — Coupled reaction (energy coupling), Glutamine synthetase, High-energy bond (misnomer), Phosphoryl-transfer potential, Shared (common) intermediate. Updated — ATP (why currency).
+
+**v16 changes:** new — 1,6-hexanediol, Heterotypic / homotypic interactions, Multiphase nucleolus, NPM1 (nucleophosmin), Percolation (in condensates). Updated — Saturation concentration (fixed only for two components; multicomponent drift).
 
 **v15 changes:** new — Biomolecular condensate, Convex hull (common-tangent) construction, Flory–Huggins theory, FRAP, FUS, Phase diagram / critical point, Phase separation, Prion-like domain, Saturation concentration, Stickers and spacers, Valence (multivalency); unit — χ (Flory–Huggins parameter). Updated — Intrinsically disordered protein (link to condensates). Fixed — Anfinsen's principle tag restored to *(T0, T2)*.
 
@@ -80,6 +84,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 ---
 
+**1,6-hexanediol** — An aliphatic alcohol that disrupts weak hydrophobic contacts; many condensates dissolve in it, so it is widely used as a test. Non-specific: it also disrupts other structures and can kill cells, so dissolving in hexanediol does not by itself show phase separation. [consensus on its limits] *(T2)*
+
 **3′ end / 5′ end** — The two chemically different ends of a DNA or RNA strand, named after carbons in the sugar. The 5′ end has a free phosphate; the 3′ end has a free –OH. Every link in the backbone runs 3′-OH → 5′-phosphate, so a strand has a direction, like an arrow. New strands can grow only at the 3′ end ("synthesis runs 5′ → 3′"). [consensus] *(T0)*
 
 **5′ cap** — A modified G attached back-to-front to the 5′ end of pre-mRNA early in transcription. Protects the RNA's front end and helps the ribosome find it. [consensus] *(T0)*
@@ -124,7 +130,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Association rate constant (k_on)** — Rate constant for binding: binding events per second = k_on × [partner]. Units M⁻¹s⁻¹. Capped by diffusion at roughly 10⁹ M⁻¹s⁻¹ for proteins (see diffusion-limited rate); real protein–protein values are typically 10⁵–10⁷, spanning only a few orders of magnitude, while the unbinding rate k_off spans ~10. So differences in K_d = k_off/k_on are mostly differences in k_off. [consensus] *(T0, T3)*
 
-**ATP (adenosine triphosphate)** — The cell's energy *currency*, not storage. Hydrolysis: ATP + water ⇌ ADP (adenosine diphosphate) + Pi (inorganic phosphate), with Q = [ADP]·[Pi]/[ATP]. Standard ΔG° ≈ −30 kJ/mol, so K ≈ 10⁵. In cells ATP is a few mM, free ADP tens of µM, Pi a few mM, so Q ≈ 10⁻⁵–10⁻⁴ and **Q/K ≈ 10⁻¹⁰–10⁻⁹**: held about 9–10 factors of 10 short of equilibrium. Hence ΔG ≈ −50 to −60 kJ/mol (~20 k_BT per molecule), almost twice ΔG° — most of the push comes from where the concentrations sit. Kept there as a steady state by respiration (supply) balancing use; if supply stops (e.g. cyanide blocks respiration), Q climbs to K and ΔG falls to zero. A human recycles roughly their body weight in ATP daily. ~2 million molecules in an E. coli cell. [consensus] *(T0)*
+**ATP (adenosine triphosphate)** — The cell's energy *currency*, not storage. Hydrolysis: ATP + water ⇌ ADP (adenosine diphosphate) + Pi (inorganic phosphate), with Q = [ADP]·[Pi]/[ATP]. Standard ΔG° ≈ −30 kJ/mol, so K ≈ 10⁵. In cells ATP is a few mM, free ADP tens of µM, Pi a few mM, so Q ≈ 10⁻⁵–10⁻⁴ and **Q/K ≈ 10⁻¹⁰–10⁻⁹**: held about 9–10 factors of 10 short of equilibrium. Hence ΔG ≈ −50 to −60 kJ/mol (~20 k_BT per molecule), almost twice ΔG° — most of the push comes from where the concentrations sit. Kept there as a steady state by respiration (supply) balancing use; if supply stops (e.g. cyanide blocks respiration), Q climbs to K and ΔG falls to zero. A human recycles roughly their body weight in ATP daily. ~2 million molecules in an E. coli cell. Why currency: it sits mid-ladder in phosphoryl-transfer potential and drives uphill reactions by coupling (see coupled reaction, B3). [consensus] *(T0)*
 
 **ATP synthase** — A rotary motor in the mitochondrial inner membrane. Protons flowing through it spin it, and the rotation makes ATP. *(T0)*
 
@@ -179,6 +185,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Copy number** — How many molecules of a given species a cell contains. Ranges enormously: ~10 lac repressors vs. ~10⁵ EF-Tu in one E. coli cell. Rule of thumb: in an E. coli cell (~1 fL), **1 molecule ≈ 1 nM** (exactly 0.6 molecules at 1 nM); in a human cell (~3 pL), 1 nM ≈ 1,800 molecules. At single-digit copy numbers, "concentration" is a statistical average and binding events cause large relative fluctuations — the root of gene-expression noise (T3). [consensus] *(T0, T3)*
 
 **Coupled folding and binding** — An intrinsically disordered region folding into a specific, transient shape only upon binding a particular partner, rather than holding one fold beforehand. Lets a single disordered region bind different partners in different ways. *(T2)*
+
+**Coupled reaction (energy coupling)** — Driving an uphill reaction (ΔG > 0) by forcing it to happen as one combined reaction with a downhill one, usually ATP hydrolysis. Because G is a state function, ΔG values of the combined steps add: ΔG_total = ΔG₁ + ΔG₂, equivalently K_total = K₁ × K₂. Example: glutamate + NH3 → glutamine, ΔG°′ ≈ +14 kJ/mol (K ~10^−2.5), plus ATP hydrolysis −30 (K ~10^5) → net −16 (K ~10^2.5); in cells ATP's −50 to −60 kJ/mol is worth 9–10 factors of 10. Requires a physical link (shared intermediate, or a mechanical one in motors and pumps); ATP hydrolyzed elsewhere in the cell does nothing for the uphill reaction. [consensus] *(T0)*
 
 **Cross-β sheet** — The repeating structural motif of amyloid: stacked β-sheets running perpendicular to the fibril axis. Unusually stable, which is why amyloid aggregates resist clearance. [consensus] *(T2)*
 
@@ -288,6 +296,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Gibbs free energy (G)** — G = H − TS. The second law rewritten for a system sitting in a heat bath at fixed temperature and pressure: total entropy change = ΔS − ΔH/T = −ΔG/T, so **"G of the system goes down" ⇔ "total entropy goes up,"** and a process runs spontaneously only if ΔG < 0. A bookkeeping device that folds the bath's entropy into terms computed from the system alone. Two ways to be favorable: lower energy (ΔH < 0) or more arrangements (ΔS > 0); temperature sets the exchange rate (high T favors the entropy term). Statistical meaning: a group of W microstates of energy E has total probability ∝ W e^(−E/k_BT) = e^(−G/k_BT), so G is what goes in the Boltzmann factor for a whole group of states. Depends on concentrations: ΔG = ΔG° + RT ln Q = RT ln(Q/K). A positive ΔG for A → B means A → B does *not* run on its own; the reverse does. Keep the roles separate: ΔH = heat; ΔS = count of arrangements; Q, K = concentration ratios; ΔG = where they are converted into one energy number. [consensus] *(T0, all)*
 
+**Glutamine synthetase** — Enzyme that makes glutamine from glutamate + ammonia, the textbook case of ATP coupling through a shared intermediate: (1) glutamate + ATP → γ-glutamyl phosphate + ADP; (2) glutamyl phosphate + NH3 → glutamine + Pi. [consensus] *(T0)*
+
 **Glycolysis** — First stage of breaking down glucose, in the cytoplasm; yields a little ATP without oxygen. *(T0)*
 
 **Ground-state trap** — If an enzyme binds its substrate more tightly than the transition state, the bottom of the climb (ES) drops further than the top (E‡), so the climb gets *longer* and the reaction slows — possibly below the uncatalyzed rate. Example: substrate bound by 30 kJ/mol, transition state by 20 → climb grows by 10 (~6× slower). One reason enzymes aren't selected for maximal substrate affinity. [consensus] *(T0)*
@@ -299,6 +309,10 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Heat bath** — Surroundings large enough that adding or removing heat doesn't change their temperature (for a cell: the surrounding water). Only exchanges heat with the system; its entropy changes by q/T. Folding the bath's entropy change into the system's terms is what gives G = H − TS. [consensus] *(T0)*
 
 **Helicase** — Enzyme that unzips the DNA double helix ahead of copying, opening the replication fork. *(T0)*
+
+**Heterotypic / homotypic interactions** — Contacts between different molecules (e.g. NPM1 with rRNA) vs. between copies of the same molecule (NPM1 with NPM1). In the nucleolus heterotypic contacts dominate (Riback et al. 2020), which is why the dilute level of one component can drift with its total (see saturation concentration). [research] *(T2)*
+
+**High-energy bond (misnomer)** — Older textbook phrase (often drawn as ~P) for ATP's terminal phosphate bonds. Misleading: breaking any bond costs energy. ATP hydrolysis's negative ΔG belongs to the whole reaction (products better stabilized: less charge repulsion, resonance, solvation) and, in cells, mostly to ATP being held far from equilibrium. [consensus that the phrase misleads; it persists in many textbooks] *(T0)*
 
 **Hill function** — θ = [T]ⁿ/(Kⁿ + [T]ⁿ). Occupancy curve for cooperative binding; n (Hill coefficient) sets steepness. n = 1 is the ordinary single-site curve; larger n approaches an on/off switch. Seed of bistable switches in Theme 3. *(T0, T3)*
 
@@ -386,6 +400,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Motor protein** — A protein that walks along cytoskeletal tracks, spending ATP, carrying cargo in a set direction at ~1 µm/s [consensus]. Beats diffusion over long distances (a 1-meter axon: ~10 days vs. ~200 years). Rough crossover: diffusion's effective speed over distance L is ~6D/L, so the two break even at L* ≈ 6D/v, ~100 µm for a protein (Claude's rough argument, not textbook; revisit in C5). Demon-like in rectifying thermal motion, but ATP-paid (see Maxwell's demon). *(T0, C5)*
 
+**Multiphase nucleolus** — The nucleolus as three nested, immiscible liquid phases ordered by stickiness, like oil, water and a third liquid that won't mix (Feric et al. 2016). The layer order roughly follows ribosome assembly, inside → out. [consensus] *(T0, T2)*
+
 **Mutual information (I)** — How much knowing one variable reduces uncertainty about another: I(X;Y) = H(X) − H(X|Y), where H is Shannon entropy. Zero for independent variables; symmetric in X and Y. The formal version of "being correlated with the environment." Enters the Sagawa–Ueda bound W ≤ −ΔF + k_BT · I (see Maxwell's demon) and the thermodynamics of prediction. [consensus] *(T3, agency theme)*
 
 **Mutually exclusive exons** — A set of exons of which exactly one is included in each transcript. Fly Dscam has four such clusters: 12 × 48 × 33 × 2 = 38,016 combinations. [consensus] *(T1)*
@@ -404,6 +420,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Nonspecific binding (to DNA)** — Weak binding of a DNA-binding protein to *any* DNA, regardless of sequence, mostly through attraction between the protein's positive patches and DNA's negative backbone. Weakened by salt (see salt screening). Not wasted time: it is what allows sliding in facilitated diffusion. [consensus] *(T0, T3)*
 
+**NPM1 (nucleophosmin)** — An abundant nucleolar protein; the model system for multicomponent condensate behavior. In living cells its dilute level rises as its total rises, unlike the two-component rule (Riback et al. 2020). [consensus on identity; research on behavior] *(T2)*
+
 **Nucleotide** — Building block of DNA/RNA: a sugar, a phosphate, and one base (A, T/U, G, C). *(T0)*
 
 **Nucleus** — Membrane-bound compartment holding a eukaryote's DNA. ~5 µm across. Separates transcription from translation, enabling RNA processing. *(T0)*
@@ -420,11 +438,15 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Percent spliced in (ψ, PSI)** — The fraction of a gene's transcripts that include a given exon (70 of 100 → ψ = 0.7). Simple competition model: ψ = k_inc/(k_inc + k_skip), same form as occupancy. *(T1, T3)*
 
+**Percolation (in condensates)** — Formation of a sticker-linked network that spans a region. Can accompany phase separation or occur without a sharp phase boundary (Mittag & Pappu 2022). Counting free sites per molecule (does a branching network keep growing?) is the percolation question. [research framework] *(T2)*
+
 **Phase diagram / critical point** — A plot of temperature (or stickiness) against φ showing where a mixture splits. The pairs of split points (dilute, dense) trace a dome: inside it the mixture separates, outside it stays mixed. At the top of the dome, the **critical point**, the two phases become identical; above it no split occurs. [consensus] *(T0)*
 
 **Phase separation (liquid–liquid, LLPS)** — A mixture splitting into a dense phase and a dilute phase because doing so lowers the total free energy; happens when the free-energy curve f(φ) has a hump between two wells (see convex hull construction, Flory–Huggins theory). Mixing entropy favors spreading out; stickiness (χ) favors clumping. Oil and water is the everyday case. Proposed as the way many biomolecular condensates form [consensus for the physics; how widely it explains condensates in cells is disputed — C3 part 2b]. *(T0, T2)*
 
 **Phospholipid** — Membrane molecule with a charged/polar head and two hydrocarbon tails. *(T0)*
+
+**Phosphoryl-transfer potential** — How readily a molecule gives up a phosphate group, measured by ΔG°′ of removing it (kJ/mol): phosphoenolpyruvate −62, 1,3-bisphosphoglycerate −49, creatine phosphate −43, **ATP −30**, glucose-6-phosphate −14, glycerol-3-phosphate −9. Phosphate flows downhill on this ladder. ATP's place in the middle is why it serves as currency: higher molecules from food breakdown load ADP, and ATP loads lower ones. [consensus] *(T0)*
 
 **Poly-A tail** — A run of a couple hundred A's added to the 3′ end of pre-mRNA. Protects that end and helps export from the nucleus. [consensus] *(T0)*
 
@@ -486,7 +508,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Salt screening** — Dissolved ions cluster around charged molecules and weaken the electrical attraction or repulsion between them. Low salt strengthens nonspecific protein–DNA attraction; this salt dependence was the clue (Riggs et al. 1970) that the lac repressor uses nonspecific DNA binding in its search. [consensus] *(T0)*
 
-**Saturation concentration (c_sat)** — The concentration of the dilute phase once droplets exist. In a two-component system it is fixed by stickiness and temperature (the touching points of the convex hull), not by how much protein there is: adding protein leaves both phases' concentrations unchanged and enlarges the dense phase. Ladder: overall φ 0.3, 0.4, 0.45 → dilute 0.1, dense 0.5 every time, dense share 50%, 75%, 87.5%. Everyday analog: add more oil to oil-and-water and the water layer is the same water, just smaller. More stickers lower c_sat (see FUS). In multicomponent cells the dilute concentration can drift as the total rises (Riback et al. 2020, nucleolar protein NPM1) [research — C3 part 2b]. [consensus for two components] *(T0, T2)*
+**Saturation concentration (c_sat)** — The concentration of the dilute phase once droplets exist. In a two-component system it is fixed by stickiness and temperature (the touching points of the convex hull), not by how much protein there is: adding protein leaves both phases' concentrations unchanged and enlarges the dense phase. Ladder: overall φ 0.3, 0.4, 0.45 → dilute 0.1, dense 0.5 every time, dense share 50%, 75%, 87.5%. Everyday analog: add more oil to oil-and-water and the water layer is the same water, just smaller. More stickers lower c_sat (see FUS). **Fixed only in the two-component case.** In multicomponent condensates the dilute level can drift as the total rises: in living cells, dilute NPM1 rose with total NPM1 (Riback et al. 2020). Reason: the droplet also holds rRNA and other proteins, so adding one component changes the droplet's makeup, which changes how tightly it holds that component (heterotypic interactions). Consequence: noise buffering by a pinned dilute level (Klosin et al. 2020) is partial at best in such droplets. [research — C3 part 2b] [consensus for two components] *(T0, T2)*
 
 **Second law of thermodynamics** — The total entropy of an isolated system (for a cell: cell + surroundings) never decreases. For a system in a heat bath at fixed temperature and pressure it is equivalent to "ΔG < 0 for any spontaneous process" (see Gibbs free energy). Maxwell's demon is the classic apparent challenge (see Maxwell's demon, Landauer's principle). [consensus] *(T0)*
 
@@ -497,6 +519,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Semiconservative replication** — Each new DNA double helix has one old strand and one new strand. Meselson–Stahl, 1958. [consensus] *(T0)*
 
 **Serpin** — A class of protein deliberately folded into a metastable, "spring-loaded" state rather than the global free-energy minimum, so it can snap to a lower-energy shape when triggered (e.g. to trap a target protease). A designed exception to "native state = global minimum." *(T2)*
+
+**Shared (common) intermediate** — A molecule produced by one step of a coupled reaction and consumed by the next, so neither step can run without the other (e.g. glutamyl phosphate in glutamine synthetase). The chemical mechanism that makes energy coupling real. [consensus] *(T0)*
 
 **Shine–Dalgarno sequence** — Short bacterial mRNA sequence just upstream of the start codon that pairs with the ribosome's own RNA, positioning the ribosome without scanning. [consensus] *(T0)*
 
