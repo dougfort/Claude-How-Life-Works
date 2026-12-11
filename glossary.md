@@ -1,8 +1,12 @@
 # How Life Works — Glossary
 
-Last updated: 2026-12-09 · v17 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunk 1 (ATP coupling), units and prefixes
+Last updated: 2026-12-11 · v19 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunks 1–2 (ATP coupling; pumps, motors, electron carriers), C4 chunk 1 (channels, selectivity, Nernst and resting voltage), units and prefixes
 
 Tags: **[consensus]** textbook view · **[research]** active, unsettled · **[Ball]** Ball's interpretive position · *(Tn)* theme where the term matters most
+
+**v19 changes:** new — Action potential, Goldman–Hodgkin–Katz equation, Ion channel, Nernst equation, Ouabain, Selectivity filter. Updated — Born energy (≈ +170 kJ/mol), Lipid bilayer, Membrane potential (channels set the voltage).
+
+**v18 changes:** new — Alternating access, Electrochemical gradient (ion ΔG), Kinesin, Membrane potential, Myosin V, Na⁺/K⁺ pump, NAD⁺/NADH, NADP⁺/NADPH, Redox potential (ΔG = −nFΔE), Stall force; units — F (Faraday constant), pN and pN·nm. Updated — ATP (turnover and budget), Coupled reaction (where it stops: ×10⁹ per ATP), GTP (switches), Motor protein, mV (membrane voltages).
 
 **v17 changes:** new — Coupled reaction (energy coupling), Glutamine synthetase, High-energy bond (misnomer), Phosphoryl-transfer potential, Shared (common) intermediate. Updated — ATP (why currency).
 
@@ -62,7 +66,9 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 - **k_BT** — Boltzmann's constant × absolute temperature: thermal energy per molecule. (RT is the same thing per mole; see RT.)
 - **h — Planck's constant** ≈ 6.6 × 10⁻³⁴ J·s. Enters the Eyring equation: k_BT/h ≈ 6 × 10¹² per second at room temperature, the "attempts per second" at a barrier.
 - **‡ — double dagger.** Marks the transition state (ΔG‡ = barrier height).
-- **mV — millivolt** = 10⁻³ volt. Membrane voltages are ~100–200 mV.
+- **mV — millivolt** = 10⁻³ volt. Membrane voltages: ~70 mV across an animal cell's plasma membrane, ~150–200 mV across the mitochondrial inner membrane.
+- **F — Faraday constant** ≈ 96.5 kJ/mol per volt (charge of a mole of electrons). Converts voltage to free energy: zFΔψ for ions, −nFΔE for electron transfers.
+- **pN — piconewton** = 10⁻¹² newton, the force scale of single motor proteins. **pN·nm** = 10⁻²¹ J, the energy scale per molecule: k_BT ≈ 4.3 pN·nm at 37 °C; one ATP in a cell ≈ 91 pN·nm (≈ 21 k_BT).
 
 **Information**
 - **bit** — information measured with log base 2 (one yes/no answer). **nat** — measured with the natural log. 1 bit = ln 2 ≈ 0.69 nat. Thermodynamic formulas (kT · I, kT ln 2) use nats.
@@ -92,6 +98,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **A, P and E sites** — The three tRNA slots in the ribosome. **A** (aminoacyl): where the incoming loaded tRNA binds over the current codon. **P** (peptidyl): holds the tRNA carrying the growing chain. **E** (exit): where the emptied tRNA leaves. Each cycle the tRNAs shift A → P → E. [consensus] *(T0)*
 
+**Action potential (nerve impulse)** — A brief voltage spike: voltage-gated Na⁺ channels open and the membrane swings from ~−70 mV toward Na⁺'s Nernst value (~+67 mV); then Na⁺ channels shut and K⁺ channels open, pulling it back. Modeled by Hodgkin & Huxley (1952) as four coupled nonlinear ODEs — a classic excitable dynamical system (T3). [consensus] *(T0, T3)*
+
 **Activation barrier (activation energy, ΔG‡, E_a)** — The free-energy height of the transition state above the starting state: the hump a reaction must get over. Rate falls exponentially with it, k ∝ e^(−ΔG‡/RT): **~5.7 kJ/mol of barrier per factor of 10 in rate** at room temperature — the same exchange rate as ~6 kJ/mol per factor of 10 for equilibrium ratios, because both come from the Boltzmann factor. Forward and backward reactions cross the same peak; if the product sits lower, the backward climb is taller by |ΔG|. What sets the rate is the **absolute** height of the climb, not the fractional change in it. Enzymes lower it. [consensus] *(T0)*
 
 **Activator** — A regulatory transcription factor that increases how often transcription starts, mainly by helping RNA polymerase land and stay on the promoter. [consensus] *(T0, T1)*
@@ -103,6 +111,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Agency** — Ball's definition: the capacity to make goal-directed changes to oneself and one's environment; he argues it is a real, general property of living organisms [Ball]. Being held far from equilibrium is its physical precondition — an agent needs free energy on hand to spend [consensus that this is necessary]. Claude's assessment: it is only a necessary condition (a candle flame is also far from equilibrium), so what distinguishes an agent must be something extra, such as using information to steer where free energy goes; that has to rest on later biology (signaling networks, Theme 3). Whether "agency" is the right word for what organisms do is itself disputed. **Ch. 9 (pp. 334–376):** Ball adopts Potter & Mitchell's criteria — (1) thermodynamically distinct, with a boundary; (2) persists over time; (3) endogenous activity, not purely stimulus → response; (4) holistic integration; (5) acts for reasons, attending selectively to what matters for its goals, with history mattering. His Maxwell's-demon version: an agent has a goal, collects goal-relevant information, stores it, and acts on it. He holds that agency "fires up" at the cellular level, and that viruses acquire it only inside a cell [Ball]. Best formal candidate for the "something extra" so far: semantic information (Kolchinsky & Wolpert) [research]. *(T0, later agency theme)*
 
 **Aggregation (protein)** — Misfolded or partly-folded proteins sticking together via hydrophobic surface that correct folding would have buried. If the resulting assembly's shape can convert correctly-folded copies into the same sticky form, the misfold propagates (see amyloid, prion). The same hydrophobic chemistry that drives correct folding, finding the wrong partner — not a separate failure mode. [consensus mechanism] *(T2)*
+
+**Alternating access** — How pumps and carriers move a substance across a membrane without ever being an open hole: the binding site is exposed to one side, then closed off (occluded), then exposed to the other, like an airlock. Gating rules tie the shape changes to the energy source, so the substance can't leak through and fuel can't be spent without moving it. Example: Na⁺/K⁺ pump. [consensus] *(T0, C4)*
 
 **Alternative splicing** — Joining a gene's exons in different combinations, so one gene yields several mRNA isoforms. Patterns: cassette exons, mutually exclusive exons, alternative 5′/3′ splice sites, intron retention. Over 90% of human multi-exon genes make more than one isoform [consensus]; how many of those isoforms make *functional* proteins is disputed — proteomics finds far fewer than RNA data predict [research]. Ball reads it as the cell, not the gene, deciding the product [Ball]. Examples: Bcl-x (opposite functions from one gene), fly Dscam (38,016 possible isoforms). *(T1)*
 
@@ -130,7 +140,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Association rate constant (k_on)** — Rate constant for binding: binding events per second = k_on × [partner]. Units M⁻¹s⁻¹. Capped by diffusion at roughly 10⁹ M⁻¹s⁻¹ for proteins (see diffusion-limited rate); real protein–protein values are typically 10⁵–10⁷, spanning only a few orders of magnitude, while the unbinding rate k_off spans ~10. So differences in K_d = k_off/k_on are mostly differences in k_off. [consensus] *(T0, T3)*
 
-**ATP (adenosine triphosphate)** — The cell's energy *currency*, not storage. Hydrolysis: ATP + water ⇌ ADP (adenosine diphosphate) + Pi (inorganic phosphate), with Q = [ADP]·[Pi]/[ATP]. Standard ΔG° ≈ −30 kJ/mol, so K ≈ 10⁵. In cells ATP is a few mM, free ADP tens of µM, Pi a few mM, so Q ≈ 10⁻⁵–10⁻⁴ and **Q/K ≈ 10⁻¹⁰–10⁻⁹**: held about 9–10 factors of 10 short of equilibrium. Hence ΔG ≈ −50 to −60 kJ/mol (~20 k_BT per molecule), almost twice ΔG° — most of the push comes from where the concentrations sit. Kept there as a steady state by respiration (supply) balancing use; if supply stops (e.g. cyanide blocks respiration), Q climbs to K and ΔG falls to zero. A human recycles roughly their body weight in ATP daily. ~2 million molecules in an E. coli cell. Why currency: it sits mid-ladder in phosphoryl-transfer potential and drives uphill reactions by coupling (see coupled reaction, B3). [consensus] *(T0)*
+**ATP (adenosine triphosphate)** — The cell's energy *currency*, not storage. Hydrolysis: ATP + water ⇌ ADP (adenosine diphosphate) + Pi (inorganic phosphate), with Q = [ADP]·[Pi]/[ATP]. Standard ΔG° ≈ −30 kJ/mol, so K ≈ 10⁵. In cells ATP is a few mM, free ADP tens of µM, Pi a few mM, so Q ≈ 10⁻⁵–10⁻⁴ and **Q/K ≈ 10⁻¹⁰–10⁻⁹**: held about 9–10 factors of 10 short of equilibrium. Hence ΔG ≈ −50 to −60 kJ/mol (~20 k_BT per molecule), almost twice ΔG° — most of the push comes from where the concentrations sit. Kept there as a steady state by respiration (supply) balancing use; if supply stops (e.g. cyanide blocks respiration), Q climbs to K and ΔG falls to zero. A human holds well under 100 g at a time but recycles roughly their body weight in ATP daily (each molecule ~1,000 times a day); a cell's pool would last only seconds to a minute without regeneration. Main spenders: Na⁺/K⁺ pump ~20–25% of resting whole-body use, protein synthesis ~20–30% in mammals and the largest item in fast-growing bacteria (~4 ATP equivalents per peptide bond) [research: estimates vary]. ~2 million molecules in an E. coli cell. Why currency: it sits mid-ladder in phosphoryl-transfer potential and drives uphill reactions by coupling (see coupled reaction, B3). [consensus] *(T0)*
 
 **ATP synthase** — A rotary motor in the mitochondrial inner membrane. Protons flowing through it spin it, and the rotation makes ATP. *(T0)*
 
@@ -146,7 +156,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Biomolecular condensate** — Membrane-less compartment of concentrated protein and/or RNA (nucleolus, stress granules, P granules) that behaves like a liquid droplet: round, fuses with others, drips and flows, and exchanges molecules with its surroundings within seconds (see FRAP). Liquid behavior shown for P granules in *C. elegans* embryos (Brangwynne et al. 2009). Usually built from many weak contacts between multivalent molecules (see valence, stickers and spacers). [consensus that liquid-like condensates exist; how many form by phase separation in cells is disputed — C3 part 2b] Ball's interpretation of condensates left out by Fog's choice. *(T0, T2)*
 
-**Born energy** — The energy cost of moving a charged ion from water into a low-dielectric medium such as a membrane's oily core: ΔG ≈ (q²/8πε₀a)(1/ε_core − 1/ε_water), with ε_water ≈ 80 and ε_core ≈ 2. Large enough to keep small ions out of the bilayer. [consensus] *(T0)*
+**Born energy** — The energy cost of moving a charged ion from water into a low-dielectric medium such as a membrane's oily core: ΔG ≈ (q²/8πε₀a)(1/ε_core − 1/ε_water), with ε_water ≈ 80 and ε_core ≈ 2. For a small ion (a ≈ 0.2 nm) ≈ +170 kJ/mol, ~29 factors of 10: bare ions essentially never cross a bilayer, hence ion channels. [consensus] *(T0)*
 
 **Branch point** — A single A inside an intron, a few dozen letters before its 3′ end. In splicing step 1 it bonds to the intron's first letter, forming the lariat. [consensus] *(T0)*
 
@@ -186,7 +196,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Coupled folding and binding** — An intrinsically disordered region folding into a specific, transient shape only upon binding a particular partner, rather than holding one fold beforehand. Lets a single disordered region bind different partners in different ways. *(T2)*
 
-**Coupled reaction (energy coupling)** — Driving an uphill reaction (ΔG > 0) by forcing it to happen as one combined reaction with a downhill one, usually ATP hydrolysis. Because G is a state function, ΔG values of the combined steps add: ΔG_total = ΔG₁ + ΔG₂, equivalently K_total = K₁ × K₂. Example: glutamate + NH3 → glutamine, ΔG°′ ≈ +14 kJ/mol (K ~10^−2.5), plus ATP hydrolysis −30 (K ~10^5) → net −16 (K ~10^2.5); in cells ATP's −50 to −60 kJ/mol is worth 9–10 factors of 10. Requires a physical link (shared intermediate, or a mechanical one in motors and pumps); ATP hydrolyzed elsewhere in the cell does nothing for the uphill reaction. [consensus] *(T0)*
+**Coupled reaction (energy coupling)** — Driving an uphill reaction (ΔG > 0) by forcing it to happen as one combined reaction with a downhill one, usually ATP hydrolysis. Because G is a state function, ΔG values of the combined steps add: ΔG_total = ΔG₁ + ΔG₂, equivalently K_total = K₁ × K₂. Example: glutamate + NH3 → glutamine, ΔG°′ ≈ +14 kJ/mol (K ~10^−2.5), plus ATP hydrolysis −30 (K ~10^5) → net −16 (K ~10^2.5); in cells ATP's −50 to −60 kJ/mol is worth 9–10 factors of 10. Requires a physical link (shared intermediate, or a mechanical one in motors and pumps); ATP hydrolyzed elsewhere in the cell does nothing for the uphill reaction. **Where it stops:** at ΔG_total = 0, so [B]/[A] = K × e^(|ΔG_ATP|/RT) ≈ K × 10⁹ per ATP in cells; each extra ATP multiplies the stopping ratio by another ~10⁹ (energies add, ratios multiply). Mechanical versions: pumps (ion gradients) and motors (force × distance). [consensus] *(T0)*
 
 **Cross-β sheet** — The repeating structural motif of amyloid: stacked β-sheets running perpendicular to the fibril axis. Unusually stable, which is why amyloid aggregates resist clearance. [consensus] *(T2)*
 
@@ -233,6 +243,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **DNA ligase** — Enzyme that seals the gaps between Okazaki fragments, joining them into one continuous strand. *(T0)*
 
 **DNA polymerase** — Enzyme that builds a new DNA strand complementary to a template. Can only add to an existing 3′ end, so it needs a primer to start and builds only 5′ → 3′. Most also proofread. *(T0)*
+
+**Electrochemical gradient (ion ΔG)** — The free-energy change for moving one mole of an ion with charge z from outside to inside: **ΔG = RT ln(c_in/c_out) + zFΔψ** (concentration part + electrical part; Δψ = inside minus outside voltage; F = Faraday constant). For Na⁺ leaving an animal cell (12 mM in, 145 out, Δψ ≈ −70 mV): +6.4 + 6.8 ≈ +13 kJ/mol per ion. Same ΔG-as-height logic as any reaction; a pump couples this climb to ATP. The proton-motive force is this quantity for H⁺. [consensus] *(T0, C4)*
 
 **Electron transport chain** — Membrane proteins in mitochondria that pass electrons from food molecules to oxygen, using the energy to pump protons across the membrane. *(T0)*
 
@@ -300,9 +312,11 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Glycolysis** — First stage of breaking down glucose, in the cytoplasm; yields a little ATP without oxygen. *(T0)*
 
+**Goldman–Hodgkin–Katz (GHK) equation** — Resting voltage when several ions can cross: Δψ = (RT/F) ln[(P_K·K_out + P_Na·Na_out + …)/(P_K·K_in + P_Na·Na_in + …)] (61.5 mV × log₁₀ at 37 °C; P = permeability, set by open channels). Each ion pulls toward its own Nernst value, weighted by P. With P_Na/P_K ≈ 0.04: ≈ −71 mV. Voltage follows **which channels are open**, not the pump directly. [consensus] *(T0, C4)*
+
 **Ground-state trap** — If an enzyme binds its substrate more tightly than the transition state, the bottom of the climb (ES) drops further than the top (E‡), so the climb gets *longer* and the reaction slows — possibly below the uncatalyzed rate. Example: substrate bound by 30 kJ/mol, transition state by 20 → climb grows by 10 (~6× slower). One reason enzymes aren't selected for maximal substrate affinity. [consensus] *(T0)*
 
-**GTP (guanosine triphosphate)** — ATP's close chemical relative, held far from equilibrium in the same way. Used by translation factors; on the ribosome its hydrolysis is the irreversible step that separates the two accuracy checks (see kinetic proofreading). *(T0)*
+**GTP (guanosine triphosphate)** — ATP's close chemical relative, held far from equilibrium in the same way. Used by translation factors; on the ribosome its hydrolysis is the irreversible step that separates the two accuracy checks (see kinetic proofreading). Kept as a separate pool mainly for **switches and timers**: a protein is "on" with GTP bound and switches itself off by hydrolyzing it (EF-Tu, G proteins in signaling, T3). [consensus] *(T0, T3)*
 
 **Half-life (t½)** — Time for a quantity decaying exponentially at rate α to fall to half: t½ = ln 2 / α (ln 2 ≈ 0.69). E. coli mRNAs: mostly a few minutes [consensus]. Mouse cells: median ~9 h for mRNA, ~46 h for protein (Schwanhäusser et al. 2011) [research; method-dependent, later studies often find shorter mRNA lifetimes]. *(T0, T3)*
 
@@ -344,7 +358,11 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Intron** — Part of a gene's RNA that is cut out during splicing. Often thousands of letters; makes up most of a typical human gene's length. Starts with GU, ends with AG. *(T0, T1)*
 
+**Ion channel** — Membrane protein with a water-filled pore that lets ions cross without paying the Born energy; passive (ions run down their electrochemical gradient, no ATP). Fast (~10⁷–10⁸ ions/s, near the diffusion limit) and often selective (see selectivity filter). Opened and closed (**gated**) by voltage, binding molecules, or stretch. Na⁺ channels use a wider filter lined with charged side chains and prefer Na⁺ only ~10–30×. [consensus] *(T0, C4, T3)*
+
 **Isoform** — One of the alternative mRNA (or protein) versions made from the same gene. *(T1)*
+
+**Kinesin** — Two-headed motor protein that walks toward the plus end of microtubules, hand over hand (Yildiz et al. 2004), **8 nm per ATP**. Stall force ~6–7 pN; the ATP limit would be 91 pN·nm ÷ 8 nm ≈ 11 pN, so ~50% efficient at stall. ATP binding docks the "neck linker" onto the front head, swinging the rear head forward; the free head then finds its site partly by thermal (Brownian) search. How much is power stroke vs. rectified Brownian motion is argued [research]. Mechanism and numbers [consensus]. *(T0, C5)*
 
 **Kinetic coupling ("window of opportunity" model)** — Because splicing happens during transcription, an exon with a weak site gets a window τ = d/v (distance to the competing site ÷ Pol II speed) to be recognized unchallenged. With recognition rate k: P(recognized) = 1 − e^(−kd/v). Slower Pol II → longer window → higher ψ. Supported for many exons; generality debated [research]. *(T1, T3)*
 
@@ -366,7 +384,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Levinthal's paradox** — Levinthal (1969): with ~3 conformations per amino acid, a 100-residue chain has 3¹⁰⁰ ≈ 10⁴⁷ possible shapes; sampling 10¹³/s would take ~10²⁷ years, yet real folding takes microseconds to seconds. Resolved by the folding funnel. *(T2)*
 
-**Lipid bilayer** — Two sheets of phospholipids, tails inward, heads facing water on both sides. Self-assembles. Nearly impermeable to ions because they'd have to lose their hydration shell to enter the nonpolar core (see Born energy). *(T0)*
+**Lipid bilayer** — Two sheets of phospholipids, tails inward, heads facing water on both sides. Self-assembles. Nearly impermeable to ions because they'd have to lose their hydration shell to enter the nonpolar core (see Born energy); ions cross through ion channels and pumps instead. *(T0)*
 
 **Lock and key** — Fischer's picture of enzyme specificity: rigid complementary shapes. Superseded in part by induced fit; Ball argues recognition is looser still [Ball]. Pauling's refinement: the best fit is to the transition state, not the substrate (see transition-state binding). *(T0, T2)*
 
@@ -379,6 +397,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Maxwell's demon** — Maxwell's 1867 thought experiment: a "finite being" operating a trapdoor sorts fast from slow molecules, apparently beating the second law by creating a temperature difference without work. Named "demon" by Thomson (1874); Maxwell preferred "valve." Resolved by Landauer + Bennett: the demon must eventually erase its memory, which costs at least k_BT ln 2 per bit. General form: the Sagawa–Ueda bound for feedback control, W_extracted ≤ −ΔF + k_BT · I (I = mutual information, in nats, between system and the controller's record); information-to-work conversion shown experimentally (Toyabe et al. 2010). [consensus] Biology: ion pumps and motor proteins are demon-like but pay in ATP, so the entropy accounting is visible [consensus]. Ball uses the demon as the archetypal agent: goal, goal-relevant information, memory, action [Ball]. *(agency theme)*
 
 **Mean-square displacement (⟨x²⟩)** — The average of the squared distance a random walker has moved from its start. For independent steps of size a, the cross terms ⟨sᵢsⱼ⟩ (i ≠ j) average to zero, leaving ⟨x²⟩ = Na² = 2Dt (3D: 6Dt). So typical distance √⟨x²⟩ grows as √t, not t. [consensus] *(T0)*
+
+**Membrane potential (Δψ)** — Voltage across a membrane, inside minus outside. Animal plasma membrane at rest ≈ −70 mV (inside negative), set mainly by K⁺ leaking out through open K⁺ channels down the gradient the Na⁺/K⁺ pump builds; sits near K⁺'s Nernst value (−95 mV), pulled a little toward Na⁺'s (+67 mV) by a small Na⁺ leak (see Nernst equation, GHK equation). The pump builds the gradients; open channels set the voltage. Mitochondrial inner membrane ≈ 150–200 mV. Enters an ion's ΔG as zFΔψ: it makes moving a positive ion *out* of an animal cell an uphill climb. [consensus] *(T0, C4)*
 
 **Membrane protein** — Protein embedded in a membrane: channels (let ions through), pumps (push ions against gradients), receptors (detect signals). About half a membrane's mass. *(T0, T3)*
 
@@ -398,7 +418,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Mitochondrion** — Eukaryotic organelle, descended from a bacterium, where most ATP is made via chemiosmosis. ~1 µm long. Lane argues mitochondria made complex cells possible by vastly raising energy per gene [research]. *(T0)*
 
-**Motor protein** — A protein that walks along cytoskeletal tracks, spending ATP, carrying cargo in a set direction at ~1 µm/s [consensus]. Beats diffusion over long distances (a 1-meter axon: ~10 days vs. ~200 years). Rough crossover: diffusion's effective speed over distance L is ~6D/L, so the two break even at L* ≈ 6D/v, ~100 µm for a protein (Claude's rough argument, not textbook; revisit in C5). Demon-like in rectifying thermal motion, but ATP-paid (see Maxwell's demon). *(T0, C5)*
+**Motor protein** — A protein that walks along cytoskeletal tracks, spending ATP, carrying cargo in a set direction at ~1 µm/s [consensus]. Beats diffusion over long distances (a 1-meter axon: ~10 days vs. ~200 years). Rough crossover: diffusion's effective speed over distance L is ~6D/L, so the two break even at L* ≈ 6D/v, ~100 µm for a protein (Claude's rough argument, not textbook; revisit in C5). Demon-like in rectifying thermal motion, but ATP-paid (see Maxwell's demon). Force limit set by ATP: see stall force, kinesin, myosin V. *(T0, C5)*
 
 **Multiphase nucleolus** — The nucleolus as three nested, immiscible liquid phases ordered by stickiness, like oil, water and a third liquid that won't mix (Feric et al. 2016). The layer order roughly follows ribosome assembly, inside → out. [consensus] *(T0, T2)*
 
@@ -406,11 +426,21 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Mutually exclusive exons** — A set of exons of which exactly one is included in each transcript. Fly Dscam has four such clusters: 12 × 48 × 33 × 2 = 38,016 combinations. [consensus] *(T1)*
 
+**Myosin V** — Two-headed motor that walks on actin filaments in long **36 nm** steps and stalls at only ~2–3 pN: the same ~91 pN·nm ATP budget spread over a longer step gives a smaller maximum force (F_max = |ΔG_ATP|/d). [consensus] *(T0, C5)*
+
+**Na⁺/K⁺ pump (sodium–potassium ATPase)** — Plasma-membrane pump that moves **3 Na⁺ out and 2 K⁺ in per ATP**, building the gradients behind nerve signals and most secondary transport. Height ladder (kJ/mol, 37 °C, Δψ = −70 mV): 3 × 13.2 (Na⁺ out) + 2 × 2.4 (K⁺ in) ≈ +44 vs. ATP −55, net ≈ −11 — runs close to ATP's limit. Couples via its own phosphorylated aspartate (a P-type ATPase): phosphorylation only with Na⁺ bound, dephosphorylation only with K⁺ bound (Post–Albers cycle; see alternating access). Runs backward and makes ATP if gradients are made steep enough (Garrahan & Glynn 1967). Uses ~20–25% of resting whole-body ATP, about half in the brain [research: estimates vary]. [consensus] *(T0, C4)*
+
+**NAD⁺ / NADH (nicotinamide adenine dinucleotide)** — Electron carrier: NAD⁺ (empty) accepts two electrons plus H⁺ to become NADH (loaded). Held mostly empty in the cytosol (free NAD⁺:NADH ~700:1), which makes it good at **taking** electrons — used in breaking food down. NADH → O₂ releases ≈ −220 kJ/mol (ΔG = −nFΔE, n = 2, ΔE ≈ 1.14 V), cashed by respiration as ~2.5 ATP (B4, B5). [consensus] *(T0)*
+
+**NADP⁺ / NADPH** — NAD's twin, differing by one phosphate tag that enzymes recognize; nearly the same redox voltage. Held mostly **loaded** (NADP⁺:NADPH ~1:100), so it is good at **giving** electrons — used for building molecules (biosynthesis) and antioxidant defense. Two pools at opposite ratios let the cell run breakdown and building in the same compartment at once: a carrier's push is set by its empty-to-loaded ratio, as ATP's is by ATP:ADP. [consensus] *(T0)*
+
 **Native state** — The folded, functional conformation a protein normally settles into; usually (but not always — see metastable state) the global free-energy minimum. *(T2)*
 
 **N-terminus / C-terminus** — The two ends of a protein chain: the free amino group (N) and the free carboxyl group (C). Proteins are built N → C while the mRNA is read 5′ → 3′. [consensus] *(T0)*
 
 **Negative entropy (Schrödinger)** — Schrödinger's phrase in *What Is Life?* (1944): organisms stay ordered by "feeding on negative entropy." The modern, more precise version: they take in **free energy** (food, light) and export entropy to their surroundings as heat, which keeps them in a steady state far from equilibrium. [consensus on the modern version] *(T0)*
+
+**Nernst equation (Nernst potential)** — The voltage at which an ion has no net push across a membrane: set the ion ΔG to zero, RT ln(c_in/c_out) + zFΔψ = 0 ⟹ **Δψ_eq = (RT/zF) ln(c_out/c_in)**, 61.5 mV per factor of 10 for z = +1 at 37 °C. Animal cell: K⁺ ≈ −95 mV, Na⁺ ≈ +67 mV. Setting it up moves only ~1 in 10⁴–10⁵ of the ions, so concentrations barely change. [consensus] *(T0, C4)*
 
 **Non-coding RNA** — RNA that functions as RNA and is never translated: tRNA, ribosomal RNA, microRNAs, long non-coding RNAs. *(T1)*
 
@@ -433,6 +463,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Okazaki fragment** — One of the short pieces in which the lagging strand is made; later joined by DNA ligase. *(T0)*
 
 **Operator** — The short DNA site (~20 bp for the main lac operator, O1) that a bacterial repressor binds to switch genes off; it overlaps or sits next to the promoter. Part of an **operon**: a block of genes transcribed together under one switch (e.g. the *lac* operon). [consensus] *(T0, T1)*
+
+**Ouabain** — Plant toxin that blocks the Na⁺/K⁺ pump. Used to show that the pump builds gradients but doesn't directly set the resting voltage: after ouabain the voltage barely moves at first and drifts only over minutes as gradients run down. [consensus] *(T0, C4)*
 
 **Peptide bond** — The bond joining amino acids in a protein. On the ribosome, the chain on the P-site tRNA is transferred onto the amino acid of the A-site tRNA; catalyzed by ribosomal RNA. Its energy comes from the synthetase's earlier ATP spend, not from new ATP. Partial double-bond character makes it planar and non-rotating (see backbone). [consensus] *(T0, T2)*
 
@@ -480,6 +512,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Reading frame** — Which of the three possible ways of grouping letters into triplets is used. Set by the start codon; everything downstream is counted in threes from it. *(T0)*
 
+**Redox potential (E) and ΔG = −nFΔE** — An electron carrier's tendency to give or take electrons, as a voltage. Electrons flow from lower (more negative) E to higher E; moving n electrons across a difference ΔE releases ΔG = −nFΔE. Examples (E°′): NAD⁺/NADH −0.32 V, O₂/H₂O +0.82 V. Like ATP, the in-cell value depends on the empty:loaded ratio (E = E° − (RT/nF) ln(loaded/empty)). [consensus] *(T0)*
+
 **Release factor** — Protein that recognizes a stop codon in the A site (no tRNA matches stop codons) and makes water cut the finished chain off the P-site tRNA. [consensus] *(T0)*
 
 **Replication fork** — The Y-shaped region where the double helix is being unzipped and both strands copied. *(T0)*
@@ -511,6 +545,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Saturation concentration (c_sat)** — The concentration of the dilute phase once droplets exist. In a two-component system it is fixed by stickiness and temperature (the touching points of the convex hull), not by how much protein there is: adding protein leaves both phases' concentrations unchanged and enlarges the dense phase. Ladder: overall φ 0.3, 0.4, 0.45 → dilute 0.1, dense 0.5 every time, dense share 50%, 75%, 87.5%. Everyday analog: add more oil to oil-and-water and the water layer is the same water, just smaller. More stickers lower c_sat (see FUS). **Fixed only in the two-component case.** In multicomponent condensates the dilute level can drift as the total rises: in living cells, dilute NPM1 rose with total NPM1 (Riback et al. 2020). Reason: the droplet also holds rRNA and other proteins, so adding one component changes the droplet's makeup, which changes how tightly it holds that component (heterotypic interactions). Consequence: noise buffering by a pinned dilute level (Klosin et al. 2020) is partial at best in such droplets. [research — C3 part 2b] [consensus for two components] *(T0, T2)*
 
 **Second law of thermodynamics** — The total entropy of an isolated system (for a cell: cell + surroundings) never decreases. For a system in a heat bath at fixed temperature and pressure it is equivalent to "ΔG < 0 for any spontaneous process" (see Gibbs free energy). Maxwell's demon is the classic apparent challenge (see Maxwell's demon, Landauer's principle). [consensus] *(T0)*
+
+**Selectivity filter** — The narrowest part of an ion channel, which picks the ion. In K⁺ channels (MacKinnon; Doyle et al. 1998; Nobel 2003): a short tube lined with backbone carbonyl oxygens spaced like K⁺'s water shell. An entering ion must strip its water; the oxygens pay K⁺ back almost exactly (net ≈ 0), but can't close in on the smaller Na⁺ (net ≈ +25 kJ/mol, illustrative ladder) → ~10⁴ preference. Several K⁺ in the filter repel each other (knock-on), keeping throughput ~10⁸/s. [consensus] Open questions: the filter fluctuates by about the Na⁺/K⁺ size difference, so the number and charge of the coordinating oxygens may matter more than snug fit (Noskov & Roux 2004); water between K⁺ ions or direct K⁺–K⁺ contact (Köpfer et al. 2014) [research]. *(T0, C4)*
 
 **Self-splicing intron** — An intron (in some bacteria and organelles) that cuts itself out using the same two-step chemistry as the spliceosome. Probably the spliceosome's ancestor [widely favored; inferred]. *(T0)*
 
@@ -547,6 +583,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Splicing enhancer / silencer** — Short sequences in exons or introns that, when bound by proteins (SR proteins, hnRNPs), promote or block use of nearby splice sites. Supply information the splice sites lack. [consensus] *(T0, T1)*
 
 **SR proteins** — RNA-binding proteins (serine/arginine-rich) that typically bind splicing enhancers and promote exon inclusion. Compete with hnRNPs. [consensus] *(T1)*
+
+**Stall force** — The backward pull (e.g. from an optical trap) at which a motor stops advancing. Thermodynamic ceiling: F × d ≤ |ΔG_ATP| per molecule (≈ 91 pN·nm), so F_max = 91/d — longer steps, smaller force. Kinesin: 8 nm, ceiling ~11 pN, measured ~6–7 pN. Myosin V: 36 nm, ~2–3 pN. [consensus] *(T0, C5)*
 
 **Standard free energy change (ΔG°)** — ΔG for a reaction when every species is at the standard reference concentration (1 M). A fixed property of the reaction, unlike ΔG, which depends on current concentrations: ΔG = ΔG° + RT ln Q. Sets the equilibrium constant: K = e^(−ΔG°/RT), equivalently ΔG° = −RT ln K. (Biochemists often use ΔG°′, the same with pH fixed at 7.) For ATP hydrolysis ΔG° ≈ −30 kJ/mol, but the in-cell ΔG is ≈ −50 to −60 because Q is held far below K. [consensus] *(T0)*
 
