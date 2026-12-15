@@ -1,8 +1,10 @@
 # How Life Works — Glossary
 
-Last updated: 2026-12-13 · v21 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunks 1–2 (ATP coupling; pumps, motors, electron carriers), C4 (channels, selectivity, Nernst and resting voltage; carriers and secondary transport), B4 chunk 1 (redox, the respiration budget, glycolysis, fermentation), units and prefixes
+Last updated: 2026-12-15 · v22 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunks 1–2 (ATP coupling; pumps, motors, electron carriers), C4 (channels, selectivity, Nernst and resting voltage; carriers and secondary transport), B4 (redox, the respiration budget, glycolysis, fermentation; citric acid cycle, electron transport chain), units and prefixes
 
 Tags: **[consensus]** textbook view · **[research]** active, unsettled · **[Ball]** Ball's interpretive position · *(Tn)* theme where the term matters most
+
+**v22 changes:** new — Acetyl-CoA, Citric acid cycle, Cyanide, Cytochrome c, Oxaloacetate, Ubiquinone (Q). Updated — Electron transport chain (staircase, proton counts).
 
 **v21 changes:** new — Cellular respiration, FAD / FADH₂, Fermentation, Hexokinase, Oxidation and reduction (redox), PFK-1, Pyruvate, Substrate-level phosphorylation, Warburg effect. Updated — Glycolysis (steps, ledger, control).
 
@@ -102,6 +104,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **A, P and E sites** — The three tRNA slots in the ribosome. **A** (aminoacyl): where the incoming loaded tRNA binds over the current codon. **P** (peptidyl): holds the tRNA carrying the growing chain. **E** (exit): where the emptied tRNA leaves. Each cycle the tRNAs shift A → P → E. [consensus] *(T0)*
 
+**Acetyl-CoA** — A 2-carbon acetyl piece attached to coenzyme A (CoA), a carrier "handle." Made in the mitochondrial matrix from pyruvate by **pyruvate dehydrogenase**, which cuts off one carbon as CO₂ and loads one NADH (one-way, regulated step); 2 per glucose. Feeds the citric acid cycle. [consensus] *(T0, B4)*
+
 **Action potential (nerve impulse)** — A brief voltage spike: voltage-gated Na⁺ channels open and the membrane swings from ~−70 mV toward Na⁺'s Nernst value (~+67 mV); then Na⁺ channels shut and K⁺ channels open, pulling it back. Modeled by Hodgkin & Huxley (1952) as four coupled nonlinear ODEs — a classic excitable dynamical system (T3). [consensus] *(T0, T3)*
 
 **Activation barrier (activation energy, ΔG‡, E_a)** — The free-energy height of the transition state above the starting state: the hump a reaction must get over. Rate falls exponentially with it, k ∝ e^(−ΔG‡/RT): **~5.7 kJ/mol of barrier per factor of 10 in rate** at room temperature — the same exchange rate as ~6 kJ/mol per factor of 10 for equilibrium ratios, because both come from the Boltzmann factor. Forward and backward reactions cross the same peak; if the product sits lower, the backward climb is taller by |ΔG|. What sets the rate is the **absolute** height of the climb, not the fractional change in it. Enzymes lower it. [consensus] *(T0)*
@@ -190,6 +194,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Chemotaxis (run and tumble)** — How bacteria such as *E. coli* move toward food: straight runs broken by random tumbles that pick a new direction; tumbling less often while concentration is rising (compared over ~1 s) biases the random walk up the gradient. Too small to sense a direction across its body, so it compares *over time*, not space. [consensus; Berg] Ball's free-energy-principle example (Ch. 9) describes it as following the steepest gradient, which is not how *E. coli* does it. Planned worked example for Theme 3 and the agency theme. *(T3, agency theme)*
 
+**Citric acid cycle (Krebs cycle, TCA cycle)** — Loop of eight enzymes in the mitochondrial matrix that strips electrons from acetyl groups. Acetyl (2 C) + oxaloacetate (4 C) → citrate (6 C); two carbons leave as CO₂; oxaloacetate is regenerated for the next turn, so it acts as a catalyst for the whole loop. **Per turn:** 3 NADH, 1 FADH₂, 1 ATP (as GTP), 2 CO₂; two turns per glucose. Uses no O₂ directly, yet stops without O₂: with the electron transport chain stopped, nothing turns NADH back into NAD⁺, NADH piles up, and the cycle runs out of NAD⁺ (kitchen picture: kitchen = cycle, clean plates = NAD⁺, dirty plates = NADH, dishwasher = electron transport chain). A non-equilibrium steady state with net flux around a loop (B1). Also a hub: intermediates are drawn off to build amino acids and must be refilled. [consensus] *(T0, B4)*
+
 **Coding strand** — The DNA strand *not* read during transcription. Its sequence matches the RNA's (with T in place of U), which is why gene sequences are conventionally written as the coding strand. [consensus] *(T0)*
 
 **Codon** — Three consecutive letters of mRNA, read by the ribosome as one unit. 4³ = 64 codons: 61 specify amino acids, 3 are stop signals. *(T0)*
@@ -211,6 +217,10 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Cross-β sheet** — The repeating structural motif of amyloid: stacked β-sheets running perpendicular to the fibril axis. Unusually stable, which is why amyloid aggregates resist clearance. [consensus] *(T2)*
 
 **Cryptic splice site** — A sequence that scores as well as a real splice site but normally isn't used. Expected in large numbers because splice-site signals carry too little information (see information content); mutations can activate them. [consensus] *(T0, T1)*
+
+**Cyanide** — Poison that blocks complex IV of the electron transport chain, so electrons can't reach O₂ and proton pumping stops. Sequence: ATP synthase keeps running briefly on the existing proton gradient (tank and tap), NADH piles up, the citric acid cycle stops for lack of NAD⁺, and ATP falls toward equilibrium (Q climbs to K). [consensus] *(T0, B4)*
+
+**Cytochrome c** — Small protein that carries electrons one at a time from complex III to complex IV, moving along the outer face of the mitochondrial inner membrane. Electron-pair height ≈ 110 kJ/mol above water (Claude's rough figure). Also a signal for cell suicide (apoptosis) when released from mitochondria. [consensus] *(T0, B4)*
 
 **Cytoplasm** — The cell's interior outside the nucleus; crowded, not a dilute soup. *(T0)*
 
@@ -258,7 +268,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Electrochemical gradient (ion ΔG)** — The free-energy change for moving one mole of an ion with charge z from outside to inside: **ΔG = RT ln(c_in/c_out) + zFΔψ** (concentration part + electrical part; Δψ = inside minus outside voltage; F = Faraday constant). For Na⁺ leaving an animal cell (12 mM in, 145 out, Δψ ≈ −70 mV): +6.4 + 6.8 ≈ +13 kJ/mol per ion. Same ΔG-as-height logic as any reaction; a pump couples this climb to ATP. The proton-motive force is this quantity for H⁺. [consensus] *(T0, C4)*
 
-**Electron transport chain** — Membrane proteins in mitochondria that pass electrons from food molecules to oxygen, using the energy to pump protons across the membrane. *(T0)*
+**Electron transport chain** — Proteins in the mitochondrial inner membrane that pass electrons from NADH and FADH₂ down to O₂ (making water) in steps, using each step's energy to pump protons out of the matrix. A staircase rather than one jump: dropping all 220 kJ/mol at once would mostly be heat; each step is physically coupled to a pump (B3). Route: complex I → Q → complex III → cytochrome c → complex IV → O₂; complex II feeds FADH₂'s electrons to Q. Pair heights (water = 0, kJ/mol, Claude's rough figures from standard values): NADH 220 → Q 150 → cytochrome c 110 → water 0. Protons pumped: 4 (I) + 4 (III) + 2 (IV) = **10 per NADH**, **6 per FADH₂** (skips complex I); hence ~2.5 vs. ~1.5 ATP. Each pumped proton stores roughly 20 kJ/mol, so ~200 of NADH's 220 goes into the gradient (Claude's estimate). Tank picture: the chain is the pump, the proton gradient the water level, ATP synthase the tap. How complex I's electron transfer drives pumping up to ~20 nm away is still debated [research]. [consensus] *(T0, B4, B5)*
 
 **Electrostatic preorganization** — Warshel's account of how enzymes stabilize the transition state: the active site's charges and dipoles are already arranged to match the transition state's charge pattern, so, unlike in water, no solvent has to reorganize around it as it forms. Argued by Warshel to be the main source of catalytic power. [research]: competing proposals, especially that protein motions ("dynamics") actively drive barrier crossing, are disputed. *(T0, T2)*
 
@@ -490,6 +500,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Ouabain** — Plant toxin that blocks the Na⁺/K⁺ pump. Used to show that the pump builds gradients but doesn't directly set the resting voltage: after ouabain the voltage barely moves at first and drifts only over minutes as gradients run down. [consensus] *(T0, C4)*
 
+**Oxaloacetate** — 4-carbon molecule that accepts each acetyl group at the start of the citric acid cycle and is regenerated at the end of each turn, so a small amount processes a large flow. If intermediates are drawn off for building and not refilled, the cycle runs short of it. [consensus] *(T0, B4)*
+
 **Oxidation and reduction (redox)** — **Oxidation** = losing electrons; **reduction** = gaining them. Always paired: the electrons one molecule loses, another gains. In biology electrons usually travel with a proton, as a hydrogen atom, so oxidation often looks like removing hydrogens (done by **dehydrogenases**). Picture each electron at a **height**: it falls from a molecule that holds it loosely (C–H bonds in food, NADH) to one that holds it tightly (O₂), and the drop is the energy released, ΔG = −nFΔE (see redox potential). Pair heights, water = 0: NADH ≈ +220, FADH₂ ≈ +150 kJ/mol. Burning glucose = moving its electrons, a pair at a time, from carbon down to oxygen. [consensus] *(T0, B4)*
 
 **Peptide bond** — The bond joining amino acids in a protein. On the ribosome, the chain on the P-site tRNA is transferred onto the amino acid of the A-site tRNA; catalyzed by ribosomal RNA. Its energy comes from the synthetase's earlier ATP spend, not from new ATP. Partial double-bond character makes it planar and non-rotating (see backbone). [consensus] *(T0, T2)*
@@ -677,6 +689,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Turnover number (k_cat)** — The maximum number of reactions one enzyme molecule catalyzes per second when saturated with substrate; V_max = k_cat × [enzyme] in Michaelis–Menten. It is the rate constant for the chemical step with substrate already bound (ES → E + P), the k_cat in k_cat/k_uncat. Median across known enzymes ~10 per second; fastest ~10⁶–10⁷ per second (e.g. carbonic anhydrase) (Bar-Even et al. 2011). [consensus] *(T0)*
 
 **Two-state folding** — Model of folding as an equilibrium between unfolded (U) and native (N) states: K = [U]/[N] = e^(−ΔG/RT), fraction folded = 1/(1 + K). Same mathematical form as single-site binding occupancy (A2). Inert crowders shift it toward N, because the compact native state excludes less volume (see depletion effect). *(T2)*
+
+**Ubiquinone (Q, coenzyme Q)** — Small fatty electron carrier that moves within the mitochondrial inner membrane, taking electrons from complex I (from NADH) and complex II (from FADH₂) and handing them to complex III. Electron-pair height ≈ 150 kJ/mol above water (Claude's rough figure); FADH₂'s electrons enter here, skipping complex I. [consensus] *(T0, B4)*
 
 **Uncoupling** — Letting protons leak back across the membrane without passing through ATP synthase; food energy becomes heat instead of ATP. *(T0)*
 
