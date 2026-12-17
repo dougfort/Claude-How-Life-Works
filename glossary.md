@@ -1,8 +1,10 @@
 # How Life Works — Glossary
 
-Last updated: 2026-12-15 · v22 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunks 1–2 (ATP coupling; pumps, motors, electron carriers), C4 (channels, selectivity, Nernst and resting voltage; carriers and secondary transport), B4 (redox, the respiration budget, glycolysis, fermentation; citric acid cycle, electron transport chain), units and prefixes
+Last updated: 2026-12-17 · v23 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunks 1–2 (ATP coupling; pumps, motors, electron carriers), C4 (channels, selectivity, Nernst and resting voltage; carriers and secondary transport), B4 (redox, the respiration budget, glycolysis, fermentation; citric acid cycle, electron transport chain), units and prefixes, B5 (ATP synthase, proton-motive force, binding change).
 
 Tags: **[consensus]** textbook view · **[research]** active, unsettled · **[Ball]** Ball's interpretive position · *(Tn)* theme where the term matters most
+
+**v23 changes:** new — Binding-change mechanism, c-ring, F₁ head (F₁ / F₀), IF1 (inhibitory factor 1). Updated — ATP synthase (stoichiometry, reversibility, rotation seen), Proton gradient (proton-motive force) (Δp formula, energy per proton).
 
 **v22 changes:** new — Acetyl-CoA, Citric acid cycle, Cyanide, Cytochrome c, Oxaloacetate, Ubiquinone (Q). Updated — Electron transport chain (staircase, proton counts).
 
@@ -150,7 +152,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **ATP (adenosine triphosphate)** — The cell's energy *currency*, not storage. Hydrolysis: ATP + water ⇌ ADP (adenosine diphosphate) + Pi (inorganic phosphate), with Q = [ADP]·[Pi]/[ATP]. Standard ΔG° ≈ −30 kJ/mol, so K ≈ 10⁵. In cells ATP is a few mM, free ADP tens of µM, Pi a few mM, so Q ≈ 10⁻⁵–10⁻⁴ and **Q/K ≈ 10⁻¹⁰–10⁻⁹**: held about 9–10 factors of 10 short of equilibrium. Hence ΔG ≈ −50 to −60 kJ/mol (~20 k_BT per molecule), almost twice ΔG° — most of the push comes from where the concentrations sit. Kept there as a steady state by respiration (supply) balancing use; if supply stops (e.g. cyanide blocks respiration), Q climbs to K and ΔG falls to zero. A human holds well under 100 g at a time but recycles roughly their body weight in ATP daily (each molecule ~1,000 times a day); a cell's pool would last only seconds to a minute without regeneration. Main spenders: Na⁺/K⁺ pump ~20–25% of resting whole-body use, protein synthesis ~20–30% in mammals and the largest item in fast-growing bacteria (~4 ATP equivalents per peptide bond) [research: estimates vary]. ~2 million molecules in an E. coli cell. Why currency: it sits mid-ladder in phosphoryl-transfer potential and drives uphill reactions by coupling (see coupled reaction, B3). [consensus] *(T0)*
 
-**ATP synthase** — A rotary motor in the mitochondrial inner membrane. Protons flowing through it spin it, and the rotation makes ATP. *(T0)*
+**ATP synthase** — A rotary motor in the mitochondrial inner membrane (also bacterial membranes and chloroplasts). Protons flowing in turn the c-ring (rotor) and its bent axle; the axle changes the shape of three fixed sites in the F₁ head, each making one ATP per turn (binding-change mechanism). Always 3 ATP per turn; protons per turn = c-ring size (8 in humans → ≈ 2.7 H⁺ per ATP; 10 in yeast → ≈ 3.3). Rotation seen directly by Noji et al. 1997. Reversible: with too little proton-motive force it splits ATP and pumps protons out (seesaw: the side releasing more energy wins); IF1 blocks this in mitochondria. [consensus] *(T0)*
 
 **Avogadro's number (N_A)** — ≈ 6 × 10²³: the number of molecules in one mole. Converts between counts and concentrations: N = c · V · N_A (c in mol/L, V in liters). [consensus] *(T0)*
 
@@ -162,6 +164,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Base pairing (complementary)** — A pairs with T (U in RNA), G pairs with C. Each DNA strand therefore determines the other, which is the basis of copying. *(T0)*
 
+**Binding-change mechanism** — Boyer's model of how ATP synthase's head makes ATP. Three fixed sites cycle open → loose → tight as the bent axle turns, each ⅓ turn advancing every site one step. Inside the tight site ADP + phosphate ⇌ ATP is near equilibrium, so joining is nearly free; the rotation's energy pays for opening the site to release ATP. Confirmed by Walker's structure (1994); Nobel 1997. [consensus] *(T0)*
+
 **Biomolecular condensate** — Membrane-less compartment of concentrated protein and/or RNA (nucleolus, stress granules, P granules) that behaves like a liquid droplet: round, fuses with others, drips and flows, and exchanges molecules with its surroundings within seconds (see FRAP). Liquid behavior shown for P granules in *C. elegans* embryos (Brangwynne et al. 2009). Usually built from many weak contacts between multivalent molecules (see valence, stickers and spacers). [consensus that liquid-like condensates exist; how many form by phase separation in cells is disputed — C3 part 2b] Ball's interpretation of condensates left out by Fog's choice. *(T0, T2)*
 
 **Born energy** — The energy cost of moving a charged ion from water into a low-dielectric medium such as a membrane's oily core: ΔG ≈ (q²/8πε₀a)(1/ε_core − 1/ε_water), with ε_water ≈ 80 and ε_core ≈ 2. For a small ion (a ≈ 0.2 nm) ≈ +170 kJ/mol, ~29 factors of 10: bare ions essentially never cross a bilayer, hence ion channels. [consensus] *(T0)*
@@ -171,6 +175,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Brown fat** — Tissue that deliberately leaks protons across mitochondrial membranes (via the protein thermogenin) to turn food energy into heat. *(T0)*
 
 **Brownian motion** — The jittery, random motion of a small particle or molecule caused by constant bombardment from surrounding water molecules (~10¹³ hits per second for a protein). Direction is lost after ~1 picosecond, so on longer timescales the motion is a random walk. [consensus] *(T0)*
+
+**c-ring** — The rotor of ATP synthase: a ring of identical c-subunits in the membrane (8 in humans, 10 in yeast, up to ~15 in some bacteria), each with one proton-binding site. An empty site is charged and can't enter the oily membrane, so the ring turns only as protons board from the crowded side and step off into the sparse side, via two half-channels [consensus]. How random thermal jiggling becomes steady rotation is [research]. *(T0)*
 
 **Caging (cage effect)** — In a crowded solution, the molecules around two partners that have just met hold them close, so they re-collide many times (one example: 20) before drifting apart. Helps reactions where most single collisions **fail** (more tries per meeting); can't help a diffusion-limited reaction, which already succeeds on the first collision, so for it only the lower meeting rate counts. Example ladder (meetings × collisions per meeting × success per collision): X converts every collision, 100 → 10 per second when crowded (10× slower); Y converts 1 in 100, 1 → 2 per second (2× faster). Basis of Minton's rule of thumb (see macromolecular crowding). [consensus] *(T0)*
 
@@ -302,6 +308,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Eyring equation** — The transition-state-theory rate (Eyring, 1935): **k = (k_BT/h) · e^(−ΔG‡/RT)**. Read as rate = (attempts per second) × (fraction of attempts reaching the top): the prefactor k_BT/h ≈ 6 × 10¹² per second at room temperature, and the Boltzmann factor gives the fraction at the transition state. Arrhenius is the empirical form; Kramers adds solvent friction. [consensus] *(T0)*
 
+**F₁ head (F₁ / F₀)** — ATP synthase's two halves: F₀ in the membrane (c-ring plus the proton half-channels) and F₁ projecting into the matrix, a ring of three ATP-making sites held still by a stator arm, with the bent axle (γ) turning inside it. [consensus] *(T0)*
+
 **Facilitated diffusion** — How DNA-binding proteins find their sites faster than 3D diffusion alone allows (Berg, Winter & von Hippel 1981): alternating **3D excursions** (off the DNA, diffusing freely, landing somewhere essentially random; average time τ₃) with **1D sliding** along the DNA (loosely bound, random-walking and checking sites; average time τ₁, covering ℓ ≈ √(2D₁τ₁) bp). Sliding gives the antenna effect; 3D jumps avoid the x²-scaling of pure sliding by landing on fresh DNA. Search time T ≈ (L/ℓ)(τ₁ + τ₃) (L = genome length) is minimized at **τ₁ = τ₃**, giving a speed-up of ~ℓ/2 over pure 3D search (Slutsky & Mirny 2004; Halford & Marko 2004). [consensus mechanism and theory] In living E. coli it is confirmed for the lac repressor, but with ~90% of time on DNA rather than the optimal 50% (Elf 2007; Hammar 2012) [research]; see speed–stability paradox. Ball doesn't appear to discuss it in *How Life Works*. Not to be confused with the membrane-transport sense (a uniporter such as GLUT1 carrying a molecule down its gradient). *(T0, T3)*
 
 **FAD / FADH₂ (flavin adenine dinucleotide)** — A second electron carrier: FAD (empty) takes two electrons and two H⁺ to become FADH₂ (loaded). Usually stays bound to its enzyme. Holds its electrons more tightly than NADH, so they fall less far to oxygen (≈ 150 vs. ≈ 220 kJ/mol per pair; Claude's rough figure) and yield fewer ATP (~1.5 vs. ~2.5). 2 FADH₂ per glucose, from the citric acid cycle. [consensus] *(T0, B4)*
@@ -369,6 +377,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Hydrophilic / hydrophobic** — "Water-loving" (polar or charged; interacts favorably with water) / "water-fearing" (nonpolar). About interaction, not chemical reaction. *(T0)*
 
 **Hydrophobic effect** — Nonpolar molecules cluster in water mainly because it frees water molecules from ordered cages — an entropy gain. Drives membrane formation and protein folding (where it is the main driving force — see two-state folding). *(T0, T2)*
+
+**IF1 (inhibitory factor 1)** — Small mitochondrial protein that blocks ATP synthase from running backward (splitting ATP) when the proton gradient collapses, e.g. when O₂ is cut off. [consensus] *(T0)*
 
 **In vivo / in vitro** — Latin: "in the living" (inside living cells or organisms) / "in glass" (in the test tube, with purified components). Results often differ: the lac repressor slides ~45 bp per landing in vivo versus ~240 bp estimated in vitro, partly because other DNA-bound proteins block it. *(T0)*
 
@@ -542,7 +552,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Protein** — A chain of amino acids that folds into a functional shape. Typical size ~5 nm (nanometers) across. An E. coli cell holds ~3 million; a human cell ~1–10 billion. *(T0)*
 
-**Proton gradient (proton-motive force)** — Difference in proton concentration and voltage across a membrane (~150–200 mV across ~5 nm in mitochondria); in mitochondria the voltage is the larger part. Powers ATP synthase. *(T0)*
+**Proton gradient (proton-motive force)** — Difference in proton concentration and voltage across a membrane, as one push per proton: **Δp = Δψ + 60 mV × ΔpH** (voltage block + concentration block, which add). Mitochondria ≈ 160 + 40 ≈ 200 mV across ~5 nm (millivolts, nanometers); the voltage is the larger part. Energy per proton = F × Δp ≈ 19 kJ/mol at 200 mV. Powers ATP synthase. [consensus] *(T0)*
 
 **Pyruvate** — The 3-carbon end product of glycolysis (2 per glucose). With O₂ it enters the mitochondrion and becomes acetyl-CoA + CO₂ (loading 1 NADH each), feeding the citric acid cycle; without O₂ it takes NADH's electrons and becomes lactate or ethanol (see fermentation). [consensus] *(T0, B4)*
 
