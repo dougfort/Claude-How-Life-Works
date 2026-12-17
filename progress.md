@@ -15,6 +15,7 @@ Last updated: 2026-12-17
 - **Recall prompts to use next session:** one (in `sessions/2026-12-16-B5-atp-synthase.md`): 10-seat c-ring → (a) "i" still 3 ATP per turn, (b) "ii" more protons per ATP. B4 chunk 2 recall (staircase stopped) done ✓ ✓ 2026-12-16, don't reuse. One more queued for later (in `sessions/2026-12-01-ch9-agency-overview.md`): full demon memory → "erase."
 - **Block A quiz:** skipped by Fog's choice 2026-11-16; stays saved. Questions folded into recalls, one per session. **Q1 re-tested ✓ 2026-11-18** (after correction). **Q4 re-tested ✓ 2026-11-24** (after correction). **Q5 re-tested ✓ 2026-11-26** (after correction). **Q8 re-tested ✓ 2026-11-27** (after correction). **Q9 re-tested ✓ 2026-11-29** (in one-step parts, diagram first, all first time). **Key chain complete.** Q2, Q3, Q6, Q7, Q10, Q11 remain in the file for review; can be used as occasional recalls.
 - **Glossary:** **v23 merged 2026-12-17** (4 new: binding-change mechanism, c-ring, F₁ head, IF1; ATP synthase and proton gradient updated). Covers through B5. No terms pending. **Standing rule (Fog, 2026-12-09):** each tutoring thread merges its own new terms at the end of its session, automatically; no separate glossary thread.
+- **GitHub (Fog, 2026-12-17):** repo dougfort/claude-how-life-works (flat layout, all files at root). At the end of every session, commit the session notes, glossary.md and progress.md straight to main, without asking.
 
 ## Theme 0 units
 
