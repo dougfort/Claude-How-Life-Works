@@ -1,8 +1,10 @@
 # How Life Works — Glossary
 
-Last updated: 2026-12-17 · v23 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunks 1–2 (ATP coupling; pumps, motors, electron carriers), C4 (channels, selectivity, Nernst and resting voltage; carriers and secondary transport), B4 (redox, the respiration budget, glycolysis, fermentation; citric acid cycle, electron transport chain), units and prefixes, B5 (ATP synthase, proton-motive force, binding change).
+Last updated: 2026-12-19 · v24 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunks 1–2 (ATP coupling; pumps, motors, electron carriers), C4 (channels, selectivity, Nernst and resting voltage; carriers and secondary transport), B4 (redox, the respiration budget, glycolysis, fermentation; citric acid cycle, electron transport chain), units and prefixes, B5 (ATP synthase, proton-motive force, binding change), B6 (Lane's energy argument and its critics).
 
 Tags: **[consensus]** textbook view · **[research]** active, unsettled · **[Ball]** Ball's interpretive position · *(Tn)* theme where the term matters most
+
+**v24 changes:** new — Allometric scaling, Archezoa, CoRR (co-location for redox regulation), Energy per gene, LECA (last eukaryotic common ancestor), Mitochondrial genome (mtDNA). Updated — Mitochondrion (own genome, dispute), Surface-to-volume ratio (energy form, 1% occupancy counterpoint).
 
 **v23 changes:** new — Binding-change mechanism, c-ring, F₁ head (F₁ / F₀), IF1 (inhibitory factor 1). Updated — ATP synthase (stoichiometry, reversibility, rotation seen), Proton gradient (proton-motive force) (Δp formula, energy per proton).
 
@@ -122,6 +124,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Aggregation (protein)** — Misfolded or partly-folded proteins sticking together via hydrophobic surface that correct folding would have buried. If the resulting assembly's shape can convert correctly-folded copies into the same sticky form, the misfold propagates (see amyloid, prion). The same hydrophobic chemistry that drives correct folding, finding the wrong partner — not a separate failure mode. [consensus mechanism] *(T2)*
 
+**Allometric scaling** — Fitting a quantity to a power law of size, C = a·Vᵇ (straight line on log–log axes, slope b). In B6: cell energy use vs. cell volume. Lane's argument predicts a step at the bacteria-to-eukaryote boundary; Lynch & Marinov (2017) report one continuous line (growth ≈ 27·V^0.97, upkeep ≈ 0.39·V^0.88). [research] *(T0, B6)*
+
 **Alternating access** — How pumps and carriers move a substance across a membrane without ever being an open hole: the binding site is exposed to one side, then closed off (occluded), then exposed to the other, like an airlock. Gating rules tie the shape changes to the energy source, so the substance can't leak through and fuel can't be spent without moving it. Example: Na⁺/K⁺ pump. [consensus] *(T0, C4)*
 
 **Alternative splicing** — Joining a gene's exons in different combinations, so one gene yields several mRNA isoforms. Patterns: cassette exons, mutually exclusive exons, alternative 5′/3′ splice sites, intron retention. Over 90% of human multi-exon genes make more than one isoform [consensus]; how many of those isoforms make *functional* proteins is disputed — proteomics finds far fewer than RNA data predict [research]. Ball reads it as the cell, not the gene, deciding the product [Ball]. Examples: Bcl-x (opposite functions from one gene), fly Dscam (38,016 possible isoforms). *(T1)*
@@ -145,6 +149,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Aperiodic crystal / code-script** — Schrödinger's 1944 prediction (*What Is Life?*): hereditary information sits in a molecule that is ordered but not repetitive, so it can carry a "code-script." DNA fit the description; Crick wrote to him in 1953. [consensus history] Ball: Schrödinger posed the right puzzle (how reliable organism-scale order survives molecular noise) but gave the wrong answer (genes rigidly imposing order) [Ball]; most molecular biologists would say the code-script was largely right about heredity. *(T0, agency theme)*
 
 **Archaea** — One of the two groups of prokaryotes (the other is bacteria). Look like bacteria but are a distinct lineage; eukaryotes likely arose from an archaeal host. *(T0)*
+
+**Archezoa** — 1980s proposal that some single-celled eukaryotes without mitochondria (e.g. *Giardia*) branched off before mitochondria arrived. Abandoned: every case turned out to carry mitochondrial genes or shrunken leftover mitochondria; even *Monocercomonoides* (2016), with none at all, lost them. [consensus] *(T0, B6)*
 
 **Arrhenius law** — The empirical rate law k = A e^(−E_a/RT): rate falls exponentially with an activation energy E_a, with a prefactor A fitted to data. The Eyring equation is its theoretical version. [consensus] *(T0)*
 
@@ -216,6 +222,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Copy number** — How many molecules of a given species a cell contains. Ranges enormously: ~10 lac repressors vs. ~10⁵ EF-Tu in one E. coli cell. Rule of thumb: in an E. coli cell (~1 fL), **1 molecule ≈ 1 nM** (exactly 0.6 molecules at 1 nM); in a human cell (~3 pL), 1 nM ≈ 1,800 molecules. At single-digit copy numbers, "concentration" is a statistical average and binding events cause large relative fluctuations — the root of gene-expression noise (T3). [consensus] *(T0, T3)*
 
+**CoRR (co-location for redox regulation)** — John Allen's hypothesis that pumping membranes need their own genes nearby, to make replacement parts and adjust the chain's balance locally; explains why mitochondria keep a small genome. Rival: some proteins are too oily to import, so must be made inside. Not mutually exclusive. [research] *(T0, B6)*
+
 **Coupled folding and binding** — An intrinsically disordered region folding into a specific, transient shape only upon binding a particular partner, rather than holding one fold beforehand. Lets a single disordered region bind different partners in different ways. *(T2)*
 
 **Coupled reaction (energy coupling)** — Driving an uphill reaction (ΔG > 0) by forcing it to happen as one combined reaction with a downhill one, usually ATP hydrolysis. Because G is a state function, ΔG values of the combined steps add: ΔG_total = ΔG₁ + ΔG₂, equivalently K_total = K₁ × K₂. Example: glutamate + NH3 → glutamine, ΔG°′ ≈ +14 kJ/mol (K ~10^−2.5), plus ATP hydrolysis −30 (K ~10^5) → net −16 (K ~10^2.5); in cells ATP's −50 to −60 kJ/mol is worth 9–10 factors of 10. Requires a physical link (shared intermediate, or a mechanical one in motors and pumps); ATP hydrolyzed elsewhere in the cell does nothing for the uphill reaction. **Where it stops:** at ΔG_total = 0, so [B]/[A] = K × e^(|ΔG_ATP|/RT) ≈ K × 10⁹ per ATP in cells; each extra ATP multiplies the stopping ratio by another ~10⁹ (energies add, ratios multiply). Mechanical versions: pumps (ion gradients) and motors (force × distance). [consensus] *(T0)*
@@ -285,6 +293,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Elongation factors** — GTP-carrying proteins that run the elongation cycle: one escorts loaded tRNAs to the A site (EF-Tu in bacteria, eEF1A in eukaryotes); another drives translocation (EF-G / eEF2). EF-Tu is among the most abundant bacterial proteins (~10⁵ copies per cell). [consensus] *(T0)*
 
 **Endosymbiosis** — One cell living inside another. Mitochondria descend from engulfed bacteria. [consensus] *(T0)*
+
+**Energy per gene** — Total ATP supply ÷ (number of genes × genome copies). Lane & Martin (2010): a big bacterium must copy its whole genome near every patch of membrane, so this stays flat; a eukaryote's mitochondria carry tiny local genomes while one nuclear genome serves the whole volume, giving (their estimate) 4–5 orders of magnitude more energy per gene. [research, Lane's position, disputed by Lynch & Marinov] *(T0, B6)*
 
 **Enhancer** — In eukaryotes, a DNA region bound by activators that can lie thousands of base pairs from the gene it controls; the DNA loops so the bound activators reach the promoter. [consensus] Not the same as a *splicing* enhancer (see splicing enhancer / silencer). *(T0, T1)*
 
@@ -422,6 +432,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Leading strand** — The new DNA strand whose growing 3′ end points toward the replication fork, so it is made continuously as the fork opens. [consensus] *(T0)*
 
+**LECA (last eukaryotic common ancestor)** — The single ancestral cell, roughly 1.5–2 billion years ago, from which all living eukaryotes descend. Already had a nucleus, mitochondria, internal membranes and meiosis; no living intermediates between prokaryotes and eukaryotes. [consensus] *(T0, B6)*
+
 **Levinthal's paradox** — Levinthal (1969): with ~3 conformations per amino acid, a 100-residue chain has 3¹⁰⁰ ≈ 10⁴⁷ possible shapes; sampling 10¹³/s would take ~10²⁷ years, yet real folding takes microseconds to seconds. Resolved by the folding funnel. *(T2)*
 
 **Lipid bilayer** — Two sheets of phospholipids, tails inward, heads facing water on both sides. Self-assembles. Nearly impermeable to ions because they'd have to lose their hydration shell to enter the nonpolar core (see Born energy); ions cross through ion channels and pumps instead. *(T0)*
@@ -456,7 +468,9 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Missense error** — A wrong amino acid inserted during translation. Ribosome rate roughly 1 in 10³–10⁴ per codon. [consensus] *(T0)*
 
-**Mitochondrion** — Eukaryotic organelle, descended from a bacterium, where most ATP is made via chemiosmosis. ~1 µm long. Lane argues mitochondria made complex cells possible by vastly raising energy per gene [research]. *(T0)*
+**Mitochondrial genome (mtDNA)** — The small genome kept inside each mitochondrion. Human: 37 genes — 13 proteins (all core parts of the electron transport chain and ATP synthase), 22 tRNAs, 2 rRNAs. Most of the ancestral bacterium's genes were lost or moved to the nucleus. Why any stay is [research] (CoRR vs. import difficulty). [consensus for the content] *(T0, B6)*
+
+**Mitochondrion** — Eukaryotic organelle, descended from a bacterium, where most ATP is made via chemiosmosis. ~1 µm long. Keeps a small genome of its own (mitochondrial genome). Lane argues mitochondria made complex cells possible by vastly raising energy per gene [research]; Lynch & Marinov find no energetic jump at the bacteria-to-eukaryote boundary [research] — see Energy per gene, Allometric scaling (B6). *(T0)*
 
 **Motor protein** — A protein that walks along cytoskeletal tracks, spending ATP, carrying cargo in a set direction at ~1 µm/s [consensus]. Beats diffusion over long distances (a 1-meter axon: ~10 days vs. ~200 years). Rough crossover: diffusion's effective speed over distance L is ~6D/L, so the two break even at L* ≈ 6D/v, ~100 µm for a protein (Claude's rough argument, not textbook; revisit in C5). Demon-like in rectifying thermal motion, but ATP-paid (see Maxwell's demon). Force limit set by ATP: see stall force, kinesin, myosin V. *(T0, C5)*
 
@@ -658,7 +672,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Substrate-level phosphorylation** — Making ATP by handing a phosphate directly from a molecule that sits higher than ATP on the phosphoryl-transfer ladder, with no membrane or gradient involved. In glycolysis: 1,3-bisphosphoglycerate (−49) at step 7 and PEP (−62) at step 10, two of each per glucose. The 1,3-bisphosphoglycerate comes from step 6, where oxidizing the sugar is coupled to attaching a phosphate (B3's shared-intermediate trick), so the oxidation energy is kept rather than lost as heat. Contrast oxidative phosphorylation (ATP synthase, B5). [consensus] *(T0, B4)*
 
-**Surface-to-volume ratio (S/V)** — Membrane area per unit of interior volume. For a sphere of radius r, S/V = 4πr² / (4/3 πr³) = 3/r: a cell 10× wider has 10× less membrane per unit volume. Matters because bacteria make ATP at their outer membrane (B5). Lane argues this caps bacterial size and that mitochondria broke the cap by internalizing energy-making membranes [research / Lane's position, contested — B6]. The geometry itself is [consensus]. *(T0)*
+**Surface-to-volume ratio (S/V)** — Membrane area per unit of interior volume. For a sphere of radius r, S/V = 4πr² / (4/3 πr³) = 3/r: a cell 10× wider has 10× less membrane per unit volume. Matters because bacteria make ATP at their outer membrane (B5). Lane argues this caps bacterial size and that mitochondria broke the cap by internalizing energy-making membranes [research / Lane's position, contested — B6]. Energy version (B6): supply ÷ demand = 3σ/(ρr). Counterpoint: ATP synthases fill only ~1% of a typical bacterial membrane (Lynch & Marinov 2017), so σ is far from its ceiling. The geometry itself is [consensus]. *(T0)*
 
 **Synthetase editing ("double sieve")** — Second check by aminoacyl-tRNA synthetases: a separate editing site cuts off wrong amino acids small enough to slip into the loading site (e.g. valine wrongly loaded onto tRNA^Ile). A form of kinetic proofreading. [consensus] *(T0)*
 
