@@ -1,8 +1,10 @@
 # How Life Works — Glossary
 
-Last updated: 2026-12-19 · v24 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunks 1–2 (ATP coupling; pumps, motors, electron carriers), C4 (channels, selectivity, Nernst and resting voltage; carriers and secondary transport), B4 (redox, the respiration budget, glycolysis, fermentation; citric acid cycle, electron transport chain), units and prefixes, B5 (ATP synthase, proton-motive force, binding change), B6 (Lane's energy argument and its critics).
+Last updated: 2026-12-21 · v25 · Covers: Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunks 1–2 (ATP coupling; pumps, motors, electron carriers), C4 (channels, selectivity, Nernst and resting voltage; carriers and secondary transport), B4 (redox, the respiration budget, glycolysis, fermentation; citric acid cycle, electron transport chain), units and prefixes, B5 (ATP synthase, proton-motive force, binding change), B6 (Lane's energy argument and its critics), C5 chunk 1 (compartments: nucleus and pores, ER, Golgi, vesicles, lysosomes).
 
 Tags: **[consensus]** textbook view · **[research]** active, unsettled · **[Ball]** Ball's interpretive position · *(Tn)* theme where the term matters most
+
+**v25 changes:** new — Carboxysome, Endoplasmic reticulum (ER), Golgi apparatus, Lysosomal storage disease, Lysosome, Nuclear pore complex, Plasma membrane, Secretory pathway (with topology), Signal sequence, Vesicle. Updated — Nucleus (pores, intron hypothesis), Prokaryote (not quite one room).
 
 **v24 changes:** new — Allometric scaling, Archezoa, CoRR (co-location for redox regulation), Energy per gene, LECA (last eukaryotic common ancestor), Mitochondrial genome (mtDNA). Updated — Mitochondrion (own genome, dispute), Surface-to-volume ratio (energy form, 1% occupancy counterpoint).
 
@@ -182,6 +184,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Brownian motion** — The jittery, random motion of a small particle or molecule caused by constant bombardment from surrounding water molecules (~10¹³ hits per second for a protein). Direction is lost after ~1 picosecond, so on longer timescales the motion is a random walk. [consensus] *(T0)*
 
+**Carboxysome** — A protein-shelled compartment inside some bacteria (e.g. cyanobacteria) that packs the carbon-fixing enzyme Rubisco with concentrated CO₂. No membrane: the wall is a protein shell. Shows that bacteria aren't entirely one room [consensus]. *(T0, C5)*
+
 **c-ring** — The rotor of ATP synthase: a ring of identical c-subunits in the membrane (8 in humans, 10 in yeast, up to ~15 in some bacteria), each with one proton-binding site. An empty site is charged and can't enter the oily membrane, so the ring turns only as protons board from the crowded side and step off into the sparse side, via two half-channels [consensus]. How random thermal jiggling becomes steady rotation is [research]. *(T0)*
 
 **Caging (cage effect)** — In a crowded solution, the molecules around two partners that have just met hold them close, so they re-collide many times (one example: 20) before drifting apart. Helps reactions where most single collisions **fail** (more tries per meeting); can't help a diffusion-limited reaction, which already succeeds on the first collision, so for it only the lower meeting rate counts. Example ladder (meetings × collisions per meeting × success per collision): X converts every collision, 100 → 10 per second when crowded (10× slower); Y converts 1 in 100, 1 → 2 per second (2× faster). Basis of Minton's rule of thumb (see macromolecular crowding). [consensus] *(T0)*
@@ -292,6 +296,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Elongation factors** — GTP-carrying proteins that run the elongation cycle: one escorts loaded tRNAs to the A site (EF-Tu in bacteria, eEF1A in eukaryotes); another drives translocation (EF-G / eEF2). EF-Tu is among the most abundant bacterial proteins (~10⁵ copies per cell). [consensus] *(T0)*
 
+**Endoplasmic reticulum (ER)** — A maze of flattened membrane sacs and tubes, continuous with the nuclear envelope; about half of all membrane in a liver cell. Proteins carrying a signal sequence are threaded into it as they're made; chaperones fold them and misfolded ones are held back and destroyed (quality control). "Rough" ER is studded with docked ribosomes; "smooth" ER makes lipids and stores Ca²⁺. Roughly a third of human proteins pass through it [consensus]. Picture: the packing room of a mail-order house. *(T0, C5)*
+
 **Endosymbiosis** — One cell living inside another. Mitochondria descend from engulfed bacteria. [consensus] *(T0)*
 
 **Energy per gene** — Total ATP supply ÷ (number of genes × genome copies). Lane & Martin (2010): a big bacterium must copy its whole genome near every patch of membrane, so this stays flat; a eukaryote's mitochondria carry tiny local genomes while one nuclear genome serves the whole volume, giving (their estimate) 4–5 orders of magnitude more energy per gene. [research, Lane's position, disputed by Lynch & Marinov] *(T0, B6)*
@@ -359,6 +365,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Glycolysis** — First stage of breaking down glucose: ten enzymes in the cytosol turn one glucose (6 C) into 2 pyruvate (3 C each). **Invest, then collect:** 2 ATP spent (steps 1 hexokinase, 3 PFK-1), the 6-carbon sugar split in two (steps 4–5; TIM makes both halves the same), then twice over: step 6 oxidizes (NAD⁺ → NADH, phosphate added), steps 7 and 10 make ATP by substrate-level phosphorylation. **Net +2 ATP, +2 NADH.** Three one-way steps (1, 3, 10: ΔG ≈ −34, −22, −17 kJ/mol in red cells), seven near equilibrium; regulation sits at the one-way steps, mainly PFK-1. Runs without oxygen only if NAD⁺ is regenerated (see fermentation). [consensus] *(T0, B4)*
 
 **Goldman–Hodgkin–Katz (GHK) equation** — Resting voltage when several ions can cross: Δψ = (RT/F) ln[(P_K·K_out + P_Na·Na_out + …)/(P_K·K_in + P_Na·Na_in + …)] (61.5 mV × log₁₀ at 37 °C; P = permeability, set by open channels). Each ion pulls toward its own Nernst value, weighted by P. With P_Na/P_K ≈ 0.04: ≈ −71 mV. Voltage follows **which channels are open**, not the pump directly. [consensus] *(T0, C4)*
+
+**Golgi apparatus** — A stack of flattened membrane sacs that receives proteins from the ER by vesicle, adds or trims sugar chains, sorts them by destination, and ships them on in vesicles (to the plasma membrane for secretion, to lysosomes, etc.) [consensus]. How cargo moves through the stack — sacs maturing from entry to exit side vs. cargo hopping between fixed sacs — was long debated; maturation is favored by live imaging in yeast (2006) [research]. Picture: the shipping department. *(T0, C5)*
 
 **Ground-state trap** — If an enzyme binds its substrate more tightly than the transition state, the bottom of the climb (ES) drops further than the top (E‡), so the climb gets *longer* and the reaction slows — possibly below the uncatalyzed rate. Example: substrate bound by 30 kJ/mol, transition state by 20 → climb grows by 10 (~6× slower). One reason enzymes aren't selected for maximal substrate affinity. [consensus] *(T0)*
 
@@ -440,6 +448,10 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Lock and key** — Fischer's picture of enzyme specificity: rigid complementary shapes. Superseded in part by induced fit; Ball argues recognition is looser still [Ball]. Pauling's refinement: the best fit is to the transition state, not the substrate (see transition-state binding). *(T0, T2)*
 
+**Lysosomal storage disease** — Inherited disease in which one lysosomal enzyme is missing, so its target piles up inside lysosomes. Example: Tay–Sachs disease [consensus]. *(T0, C5)*
+
+**Lysosome** — Small membrane bag of digestive enzymes that breaks down worn-out proteins, old organelles and swallowed material. Proton pumps (ATP-paid) keep its inside at pH ~4.5–5 vs. ~7.2 in the cytoplasm (~300× more H⁺; ~15 kJ/mol per proton). Its enzymes work best in acid and poorly at pH 7.2, a safety lock if one bursts [consensus]. Picture: the recycling room. *(T0, C5)*
+
 **Macromolecular crowding** — Large molecules (proteins, RNA) fill ~20–30% of the cytoplasm's volume (φ ≈ 0.2–0.3; ~300–400 g/L in E. coli, Zimmerman & Trach 1991). Protein centers sit ~7 nm apart, leaving gaps of ~2 nm, less than one protein's width. **Effects on equilibria:** through excluded volume and the depletion effect, inert crowders favor binding, compact folding and aggregation; formally K_crowded/K_dilute = γ_A·γ_B/γ_AB (see activity coefficient), 10–100× in hard-sphere theory at φ ≈ 0.3 (Minton) [consensus on direction]. Raises the effective concentration of partly-folded chains, making wrong-molecule contacts (misfolding, aggregation) more likely than in a dilute test tube. **In real cells** the net effect is usually smaller and sometimes reversed, because crowders also make weak sticky contacts (see soft interactions) (Pielak; Gruebele) [research, disputed]. **Effects on motion:** proteins diffuse 4–13× more slowly than in water, through obstruction and sticking rather than a thicker fluid (see diffusion coefficient), sometimes with a transient subdiffusive window (see anomalous diffusion). For reactions, lower D lowers the Smoluchowski ceiling 4πDR, while caging gives more collisions per meeting. **Minton's rule of thumb:** crowding slows diffusion-limited reactions and speeds reactions limited by what happens after the partners meet (the activity-coefficient boost adds to the speed-up) [consensus in theory; net in vivo effects vary]. Along DNA, other bound proteins act as roadblocks (see obstruction). *(T0, T2)*
 
 **Marginal stability** — ΔG(unfold) for most proteins is typically only ~20–60 kJ/mol, roughly a few hydrogen bonds — a small difference between two large opposing terms (the chain's lost entropy vs. the gains from burial and bonding). A mutation costing 10–20 kJ/mol can tip the balance toward unfolding. *(T2)*
@@ -508,9 +520,11 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **NPM1 (nucleophosmin)** — An abundant nucleolar protein; the model system for multicomponent condensate behavior. In living cells its dilute level rises as its total rises, unlike the two-component rule (Riback et al. 2020). [consensus on identity; research on behavior] *(T2)*
 
+**Nuclear pore complex** — A huge protein ring through both nuclear membranes (~30 kinds of protein, ~1,000 copies). Its channel is lined with disordered protein tails carrying many weakly sticky spots (stickers, as in condensates). Small molecules and proteins below a soft cutoff (~30–60 kDa) diffuse through; larger ones cross only when carried by an escort (transport receptor) that grabs the sticky spots. ~2,000–4,000 per human nucleus; ~1,000 escorted crossings per second per pore [consensus]. Whether the tails form a gel-like mesh or a waving brush is disputed [research]. *(T0, C5)*
+
 **Nucleotide** — Building block of DNA/RNA: a sugar, a phosphate, and one base (A, T/U, G, C). *(T0)*
 
-**Nucleus** — Membrane-bound compartment holding a eukaryote's DNA. ~5 µm across. Separates transcription from translation, enabling RNA processing. *(T0)*
+**Nucleus** — Membrane-bound compartment holding a eukaryote's DNA. ~5 µm across. Double membrane pierced by nuclear pore complexes. Separates transcription from translation, so RNA is finished (spliced) before ribosomes read it; in bacteria the two are coupled [consensus]. One hypothesis: the nucleus evolved because introns invaded early eukaryotic genes (Martin & Koonin 2006) [research]. *(T0, C5)*
 
 **Obstruction (roadblocks)** — Slowing of diffusion by obstacles a molecule must go around rather than through. Grows with the moving molecule's size, since bigger molecules fit through fewer of the ~2 nm gaps between crowders; one of the two main reasons proteins diffuse slowly in cytoplasm (the other is transient sticking; see soft interactions). **1D version on DNA:** other DNA-bound proteins cut slides short — the lac repressor slides 45 ± 10 bp per landing in living E. coli vs. ~240 bp in vitro (Hammar et al. 2012), shrinking the antenna, yet its measured 3–5 min search time still matches theory once the in vivo ℓ is used. [consensus mechanism] *(T0, T3)*
 
@@ -544,6 +558,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Phosphoryl-transfer potential** — How readily a molecule gives up a phosphate group, measured by ΔG°′ of removing it (kJ/mol): phosphoenolpyruvate −62, 1,3-bisphosphoglycerate −49, creatine phosphate −43, **ATP −30**, glucose-6-phosphate −14, glycerol-3-phosphate −9. Phosphate flows downhill on this ladder. ATP's place in the middle is why it serves as currency: higher molecules from food breakdown load ADP, and ATP loads lower ones. [consensus] *(T0)*
 
+**Plasma membrane** — The cell's outer membrane. In a eukaryote it is a small share of total membrane (~2% in a liver cell); the rest is internal compartments [consensus]. *(T0, C5)*
+
 **Poly-A tail** — A run of a couple hundred A's added to the 3′ end of pre-mRNA. Protects that end and helps export from the nucleus. [consensus] *(T0)*
 
 **Polysome** — One mRNA being translated by many ribosomes at once, spaced along it. *(T0)*
@@ -558,7 +574,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Prion-like domain** — A disordered, low-complexity protein region rich in a few amino acids (tyrosine, glycine, serine, glutamine), resembling the sequences of yeast prion proteins. In FUS-family proteins its tyrosines act as stickers and its other residues as spacers; common in condensate-forming RNA-binding proteins. Can drive liquid droplets but also hardening into aggregates. [consensus] *(T2)*
 
-**Prokaryote** — Cell with no nucleus: bacteria and archaea. *(T0)*
+**Prokaryote** — Cell with no nucleus: bacteria and archaea. Mostly one open room, but not entirely: some have protein-shelled compartments (carboxysomes) or internal membranes (photosynthetic bacteria). What they lack is the eukaryotic nucleus plus ER–Golgi–vesicle system [consensus]. *(T0, C5)*
 
 **Promoter** — DNA region where RNA polymerase binds to start transcription. Its orientation sets the direction of transcription and so which strand is the template. *(T0, T1)*
 
@@ -614,6 +630,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Secondary active transport** — Moving a substance uphill using an existing ion gradient (usually Na⁺, in bacteria and plants often H⁺) instead of ATP directly: ATP → Na⁺/K⁺ pump → Na⁺ gradient → carrier → uphill substance. The Na⁺ gradient acts as a second currency, made with ATP and spent by many carriers. The carrier responds to the **gradient** that exists, not to the pump: block the pump and transport continues until the gradient runs down (minutes). Coupling rule: heights add, so n Na⁺ per molecule allow a ratio up to e^(n × 13.2/RT) ≈ 170ⁿ. [consensus] *(T0, C4)*
 
+**Secretory pathway** — The route ER → vesicle → Golgi → vesicle → plasma membrane (or lysosome) taken by secreted proteins, membrane proteins and lysosomal enzymes [consensus]. **Topology:** vesicle fusion joins inside to inside, so the interiors of the ER, Golgi and vesicles form one compartment connected to the cell's outside; cargo never touches the cytoplasm. The ER interior is topologically outside the cell. *(T0, C5)*
+
 **Selectivity filter** — The narrowest part of an ion channel, which picks the ion. In K⁺ channels (MacKinnon; Doyle et al. 1998; Nobel 2003): a short tube lined with backbone carbonyl oxygens spaced like K⁺'s water shell. An entering ion must strip its water; the oxygens pay K⁺ back almost exactly (net ≈ 0), but can't close in on the smaller Na⁺ (net ≈ +25 kJ/mol, illustrative ladder) → ~10⁴ preference. Several K⁺ in the filter repel each other (knock-on), keeping throughput ~10⁸/s. [consensus] Open questions: the filter fluctuates by about the Na⁺/K⁺ size difference, so the number and charge of the coordinating oxygens may matter more than snug fit (Noskov & Roux 2004); water between K⁺ ions or direct K⁺–K⁺ contact (Köpfer et al. 2014) [research]. *(T0, C4)*
 
 **Self-splicing intron** — An intron (in some bacteria and organelles) that cuts itself out using the same two-step chemistry as the spliceosome. Probably the spliceosome's ancestor [widely favored; inferred]. *(T0)*
@@ -633,6 +651,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Side chain (R group)** — The chemical group hanging off each amino acid's Cα that gives it its identity (oily, polar, or charged). Which side chains end up buried vs. exposed, and how they interact, is what makes a sequence fold into a particular shape. *(T0, T2)*
 
 **Sigma factor** — Bacterial protein that joins RNA polymerase and recognizes promoter sequences, positioning the polymerase; released once transcription is under way. [consensus] *(T0)*
+
+**Signal sequence** — A short stretch at the start of a protein that is read as it is made and steers its ribosome to the ER, so the chain is threaded inside (Blobel, Nobel 1999). Without it, the protein is made and stays in the cytoplasm [consensus]. Picture: the shipping label on an order. *(T0, C5)*
 
 **Single-molecule tracking** — Following individual fluorescently tagged molecules inside living cells with a fast camera. Freely diffusing molecules blur across the cell; DNA-bound ones appear as tighter spots, so time spent bound can be measured directly. Used by Elf, Li & Xie (2007) and Hammar et al. (2012) on the lac repressor. [established method] *(T0, T3)*
 
@@ -721,6 +741,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Uniport, symport, antiport** — The three carrier designs. **Uniporter:** one substance, downhill only (GLUT1). **Symporter (cotransporter):** two substances the same direction, one falling pays for the other climbing (SGLT1: Na⁺ + glucose in). **Antiporter (exchanger):** two substances opposite directions (NCX: 3 Na⁺ in, 1 Ca²⁺ out). [consensus] *(T0, C4)*
 
 **Valence (multivalency)** — The number of sticky (binding) sites on one molecule. Count free sites after one bond: with one site each, a bound molecule has 0 left (a dead end, so only pairs form); with three sites each, it has 2 left, so every new molecule brings fresh attachment points and the network branches until it reaches droplet size. Branching needs multivalency on **both** partners. Raising valence works like raising chain length N in Flory–Huggins: sites can't be placed independently, mixing entropy loses, and a split happens at weaker stickiness. Shown with engineered repeats of SH3 domains and their proline-rich-motif partners: droplets ~100× more concentrated than the bulk, switchable by kinases (Li et al. 2012). [consensus] *(T0, T2)*
+
+**Vesicle** — A small membrane bag that pinches off one membrane and merges into another, carrying cargo between compartments (ER → Golgi → plasma membrane or lysosome). Moved along cytoskeletal tracks by motor proteins [consensus]. *(T0, C5)*
 
 **Viscosity (η, eta)** — A liquid's resistance to flow ("thickness"). Enters the Stokes–Einstein relation: higher η → smaller D → slower diffusion and a lower diffusion-limited binding ceiling 4πDR. [consensus] *(T0)*
 
