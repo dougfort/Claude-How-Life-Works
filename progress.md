@@ -1,6 +1,6 @@
 # How Life Works — Progress Log
 
-Last updated: 2026-12-23
+Last updated: 2026-12-24
 
 **How to use:** Start any session with "where were we?" Claude reads this log, gives one recall question from the last unit, and picks up at **Next up**. Sessions are short, one unit each; stopping mid-unit is fine. **End every session with a session-notes markdown file** (`sessions/YYYY-MM-DD-<unit>-<topic>.md`): content taught, diagrams as ASCII, checks with Fog's answers and feedback, terms introduced, next recall prompt with the answer in a collapsible `<details>` block. Quizzes are also delivered as saveable markdown, answers in `<details>`.
 
@@ -8,13 +8,13 @@ Last updated: 2026-12-23
 
 ## Where we are
 
-- **Current theme:** Theme 0 — The standard picture (complete 2026-12-23); Theme 1 is next
+- **Current theme:** Theme 1 — What genes actually do (started 2026-12-24; unit 1 of 7 done). Theme 0 complete 2026-12-23.
 - **Order for Blocks B/C (chosen 2026-11-16):** interleave — C1 → C2 → B1 → B2 → C3, then alternate through the rest of B and C.
-- **Next up:** **Theme 1, what genes actually do.** **Theme 0 wrap-up review done 2026-12-23** (9 of 9 stops ✓ sure; assembly passed with correction). B2, B6, C1 and C3 were not tested in the review; use them for occasional recalls. Keep the B4–B6 pacing: everyday picture first, mapping table, one new named part per message, "sure" or "guess" with every check answer, one-numeral or word-bank checks, **one question per message or answers that fit on one line**, and **the deciding word of a check in bold** (2026-12-23: "stops" was read as "continues"). Use the seesaw picture for energy comparisons, ΔG-as-height (ΔU) for sign questions, and "first second" one-steps for slow-builder vs. fast-setter questions. The information-thermodynamics extension stays in reserve for the agency theme.
+- **Next up:** **Theme 1, unit 2: many inputs, one gene (enhancers in animal cells).** Fog was invited to upload screenshots of Ball's chapters on genes and RNA (not yet received; not needed for unit 2). **Theme 0 wrap-up review done 2026-12-23** (9 of 9 stops ✓ sure; assembly passed with correction). B2, B6, C1 and C3 were not tested in the review; use them for occasional recalls. Keep the B4–B6 pacing: everyday picture first, mapping table, one new named part per message, "sure" or "guess" with every check answer, one-numeral or word-bank checks, **one question per message or answers that fit on one line**, and **the deciding word of a check in bold** (2026-12-23: "stops" was read as "continues"). Use the seesaw picture for energy comparisons, ΔG-as-height (ΔU) for sign questions, and "first second" one-steps for slow-builder vs. fast-setter questions. The information-thermodynamics extension stays in reserve for the agency theme.
 - **Side session 2026-12-01:** overview of Ball's Ch. 9, "Agency," read as one five-step argument (see session log). Doesn't change the unit order.
-- **Recall prompts to use next session:** first (in `sessions/2026-12-23-T0-wrap-up-review.md`): sodium pump blocked, which gradient fades first → "ii" sodium. Then one (in `sessions/2026-12-22-C5-chunk2-cytoskeleton.md`): drug lowers catastrophe rate, J > 0 → "ii" keeps growing. C5 chunk 1 recall done ✓ 2026-12-22 (after filling a gap), don't reuse. One more queued for later (in `sessions/2026-12-01-ch9-agency-overview.md`): full demon memory → "erase."
+- **Recall prompts to use next session:** (in `sessions/2026-12-24-T1-U1-lac-genes-two-signals.md`): no lactose, no glucose, where is CRP → "i" on. Then one (in `sessions/2026-12-22-C5-chunk2-cytoskeleton.md`): drug lowers catastrophe rate, J > 0 → "ii" keeps growing. T0 sodium-pump recall done ✓ 2026-12-24, don't reuse. One more queued for later (in `sessions/2026-12-01-ch9-agency-overview.md`): full demon memory → "erase."
 - **Block A quiz:** skipped by Fog's choice 2026-11-16; stays saved. Questions folded into recalls, one per session. **Q1 re-tested ✓ 2026-11-18** (after correction). **Q4 re-tested ✓ 2026-11-24** (after correction). **Q5 re-tested ✓ 2026-11-26** (after correction). **Q8 re-tested ✓ 2026-11-27** (after correction). **Q9 re-tested ✓ 2026-11-29** (in one-step parts, diagram first, all first time). **Key chain complete.** Q2, Q3, Q6, Q7, Q10, Q11 remain in the file for review; can be used as occasional recalls.
-- **Glossary:** **v26 merged 2026-12-23** (19 new: actin, Brownian ratchet, catastrophe and rescue, centrosome, dynamic instability, dynein, FtsZ/MreB/crescentin, I-cell disease, intermediate filament, keratin, lamins, mannose-6-phosphate tag, microtubule, Péclet number, persistence length, search and capture, taxol and vinblastine, tubulin, two-state model; cytoskeleton and motor protein updated). Covers all of Theme 0. No terms pending. **Standing rule (Fog, 2026-12-09):** each tutoring thread merges its own new terms at the end of its session, automatically; no separate glossary thread.
+- **Glossary:** **v27 merged 2026-12-24** (5 new: CRP, inducer, inducer exclusion, lac operon, regulatory input function; activator, lac repressor, thermodynamic model updated). No terms pending. **Standing rule (Fog, 2026-12-09):** each tutoring thread merges its own new terms at the end of its session, automatically; no separate glossary thread.
 - **GitHub (Fog, 2026-12-17):** repo dougfort/claude-how-life-works (flat layout, all files at root). At the end of every session, commit the session notes, glossary.md and progress.md straight to main, without asking.
 
 ## Theme 0 units
@@ -46,6 +46,16 @@ Status: ☐ not started · ◐ in progress / partly covered · ☑ done · ⊘ s
 
 ### Theme 0 wrap-up
 - ☑ Review quiz. **Completed 2026-12-23.** One protein (SGLT1) followed through nine stops across Blocks A–C: all ✓ sure, five without a picture. Assembly (staircase stops → no glucose): word bank with decoys "totally obscure" → two-tank picture → which tank runs down first ✗ (guess) → ✓ ✓, three-step ordering ✓ sure. Passed with correction. Not tested: B2, B6, C1, C3.
+
+## Theme 1 units (proposed 2026-12-24)
+
+- ☑ U1. A gene that reads its surroundings (*lac* genes). **Completed 2026-12-24.** T0 recall ✓ sure (picture). Guard/token (repressor, inducer), heavy door/helper (weak promoter, CRP), output table (1/1000, 1/20, 1, 50), two-input thermodynamic formula; inducer exclusion; Setty 2003 [research]. Checks ✓ ✓ ✓ sure; assembly (picture) "on, off, repressor" ✗ on CRP → two-frame picture → new-case re-check ✓ sure. Passed with correction.
+- ☐ U2. Many inputs, one gene: enhancers in animal cells
+- ☐ U3. Packed DNA: chromatin and which genes can be read
+- ☐ U4. RNA that never becomes protein, and the dispute over how much matters
+- ☐ U5. Genes controlling genes: feedback, memory, dynamical systems
+- ☐ U6. From genes to traits: many genes, small effects
+- ☐ U7. Is there a genetic program? Ball and Noble vs. Dawkins
 
 ## Diagnostic results (2026-11-03 to 11-04)
 
@@ -83,6 +93,7 @@ Status: ☐ not started · ◐ in progress / partly covered · ☑ done · ⊘ s
 - **New (2026-12-23, C5): misread question word.** "Which traffic stops?" answered as "which continues" (Fog's explanation); the picture was right. **Rule: put the deciding word of a check in bold.** Also 2026-12-22 (Claude's error): a recall assumed a route (lysosomal enzymes via ER and Golgi) that was drawn but never stated; make every link a recall uses explicit in the teaching.
 - **New (2026-12-19, B6): pacing holds on [research] material.** All checks right and sure. A word bank made a six-blank assembly easy (contrast the open three-blank opener that failed 2026-11-26). Fog called a recall "a trick question" despite correct reasoning: when the mechanism is clear, encourage "sure."
 - **New (2026-12-23, T0 review): links are solid, long chains are not.** Nine single-link questions ✓ sure, but the chain staircase → proton gradient → ATP → sodium pump → sodium gradient → carrier failed as free recall and as a six-phrase word bank with two decoys ("totally obscure"; Claude's error, too much at once). Two tanks linked by batteries, then one-steps, fixed it. One-step "which tank runs down first" ✗ → table asking "is its own pump still running?" → ✓. **Rules: draw the whole chain as a picture before asking for its order; no decoys in ordering questions; at most three steps to order.** Offering "say 'picture' if you want one" worked well: Fog used it on 4 of 9.
+- **New (2026-12-24, T1 U1): low output read as "activator absent."** No lactose, no glucose → CRP "off" ✗, marked sure. Claude's guess (unconfirmed): inferred the helper's state from the output. Two-frame before/after picture + new case → ✓ sure. **Rule: with several regulators, ask each one's own signal first, output last.** Matters for enhancers (U2).
 - Spatial questions posed only in words don't land. Draw first, then ask. Fog can say "draw it" at any time. **Recurred 2026-11-26 (Claude's error):** exon-definition spacing asked in words → "thousands" ✗; diagram → fill-in ✓ at once. Applies to *any* question about where things sit along a molecule, not just obviously "spatial" topics. **2026-11-27:** tRNA diagram (amino-acid end vs. anticodon end) given after a ✗, then one-step checks ✓ ✓ at once. **Confirmed 2026-11-29:** Q9 with the chain-tip diagram given *first* → every part ✓ first time. **2026-12-02:** energy-profile diagram given first, yet check 1 still ✗; a numbered ladder (heights as numbers) worked better than the curve. For energy landscapes, label heights with numbers. **Confirmed 2026-12-03:** number ladder given first → all three checks ✓ first time. **2026-12-04:** saturation curve with labeled numeric points, and an excluded-volume number ladder (20 vs. 16, 4 returned) → ✓ throughout. Number ladders generalize beyond energy: use them for any additive quantity. **2026-12-05:** also for products of rates (meetings × tries × success). **2026-12-06:** free-energy curve plus numeric ladder for the split; see the "changed situation" entry above. **2026-12-07:** a network diagram alone wasn't enough; counting (free sites) was — the number-ladder lesson again.
 - When stuck on a "why," smaller checks (yes/no, one-step) work better than open "explain in a sentence" prompts. Confirmed 2026-11-06, 11-07, 11-08, 11-12, 11-17, 11-18, 11-24, 11-26, 11-27, 11-29, 11-30, 12-02, 12-06, 12-07. Current approach: ask for the first clause unaided, then fall back to one-step checks and a fill-in-the-blank.
 - **One-step checks must be one question each (2026-11-24).** A check bundling two sub-questions under one number got both halves wrong; split into two separate one-word steps, both were answered correctly at once. **Applied 2026-12-02:** recall 1 split into (a)/(b), both ✓. **2026-12-08:** recall split into (a)/(b), both ✓.
@@ -169,9 +180,11 @@ Status: ☐ not started · ◐ in progress / partly covered · ☑ done · ⊘ s
 
 - **2026-12-23 (afternoon)** — **Theme 0 wrap-up review.** Nine stops following SGLT1 from gene to working carrier: occupancy, exon skipping and reading frame, synthetase error, folding vs. heat, membrane topology, diffusion scaling, sodium removed, starved pump, proton leak — all ✓ sure (pictures asked for on 1, 2, 5, 9). Assembly ✗ → two-tank picture → one-step ✗ (guess), ✓, ✓ → three-step ordering ✓ sure. **Theme 0 ☑.** No new glossary terms (stays v26). Session notes: `sessions/2026-12-23-T0-wrap-up-review.md`.
 
+- **2026-12-24** — Recall (sodium pump blocked) "ii" ✓ sure, with picture. **Theme 1 started; 7-unit route proposed.** **U1 (*lac* genes):** repressor + inducer, CRP, output table, partition-function form. Checks ✓ ✓ ✓ sure; assembly ✗ on CRP → corrected → ✓ sure. **U1 ☑.** **Glossary v27 merged.** Session notes: `sessions/2026-12-24-T1-U1-lac-genes-two-signals.md`.
+
 ## Files
 
-- `glossary.md` — running glossary (**v26, 2026-12-23**, ~400 entries plus a Units and prefixes section). Covers all of Theme 0.
+- `glossary.md` — running glossary (**v27, 2026-12-24**, ~400 entries plus a Units and prefixes section). Covers all of Theme 0 and Theme 1 unit 1.
 - `progress.md` — this file
 - `block-a-quiz-2026-11-13.md` — Block A quiz (A1–A5), 11 questions, answers in `<details>`; skipped, questions folded into recalls. Q1 key corrected 2026-11-19.
 - `Screenshots/` (project files, uploaded by Fog) — 28 Kindle screenshots of Ball, Ch. 9 "Agency," pp. 334–376, 2026-12-01
@@ -211,3 +224,4 @@ Status: ☐ not started · ◐ in progress / partly covered · ☑ done · ⊘ s
 - `sessions/2026-12-21-C5-chunk1-compartments.md` — B6 recall + C5 chunk 1 + glossary v25 merge, 2026-12-21
 - `sessions/2026-12-22-C5-chunk2-cytoskeleton.md` — C5 recall + C5 chunk 2 + glossary v26 merge, 2026-12-22/23
 - `sessions/2026-12-23-T0-wrap-up-review.md` — Theme 0 wrap-up review (nine-stop quiz plus assembly), 2026-12-23
+- `sessions/2026-12-24-T1-U1-lac-genes-two-signals.md` — T0 recall + Theme 1 U1 (*lac* genes) + glossary v27 merge, 2026-12-24
