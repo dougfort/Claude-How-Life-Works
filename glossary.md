@@ -1,8 +1,10 @@
 # How Life Works — Glossary
 
-Last updated: 2026-12-25 · v28 · Covers: Theme 1 units 1–2 (lac genes, two-signal control; enhancers); Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunks 1–2 (ATP coupling; pumps, motors, electron carriers), C4 (channels, selectivity, Nernst and resting voltage; carriers and secondary transport), B4 (redox, the respiration budget, glycolysis, fermentation; citric acid cycle, electron transport chain), units and prefixes, B5 (ATP synthase, proton-motive force, binding change), B6 (Lane's energy argument and its critics), C5 (compartments: nucleus and pores, ER, Golgi, vesicles, lysosomes; cytoskeleton: filaments, dynamic instability, motors, Péclet number).
+Last updated: 2026-12-26 · v29 · Covers: Theme 1 units 1–3 (lac genes, two-signal control; enhancers; packed DNA); Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunks 1–2 (ATP coupling; pumps, motors, electron carriers), C4 (channels, selectivity, Nernst and resting voltage; carriers and secondary transport), B4 (redox, the respiration budget, glycolysis, fermentation; citric acid cycle, electron transport chain), units and prefixes, B5 (ATP synthase, proton-motive force, binding change), B6 (Lane's energy argument and its critics), C5 (compartments: nucleus and pores, ER, Golgi, vesicles, lysosomes; cytoskeleton: filaments, dynamic instability, motors, Péclet number).
 
 Tags: **[consensus]** textbook view · **[research]** active, unsettled · **[Ball]** Ball's interpretive position · *(Tn)* theme where the term matters most
+
+**v29 changes:** new — Chromatin, Heterochromatin, Histone, Histone acetylation (acetyl tag), Histone methylation, Nucleosome, Pioneer factor, Position-effect variegation, Remodeler, Site exposure. Updated — Activator, Enhancer.
 
 **v28 changes:** new — *eve* stripe 2, ZRS. Updated — Activator, Enhancer.
 
@@ -124,7 +126,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Activation barrier (activation energy, ΔG‡, E_a)** — The free-energy height of the transition state above the starting state: the hump a reaction must get over. Rate falls exponentially with it, k ∝ e^(−ΔG‡/RT): **~5.7 kJ/mol of barrier per factor of 10 in rate** at room temperature — the same exchange rate as ~6 kJ/mol per factor of 10 for equilibrium ratios, because both come from the Boltzmann factor. Forward and backward reactions cross the same peak; if the product sits lower, the backward climb is taller by |ΔG|. What sets the rate is the **absolute** height of the climb, not the fractional change in it. Enzymes lower it. [consensus] *(T0)*
 
-**Activator** — A regulatory transcription factor that increases how often transcription starts, mainly by helping RNA polymerase land and stay on the promoter. [consensus] Example: CRP on the *lac* genes. An activator can be bound while output stays low, if a repressor blocks the promoter. Which activators a cell contains largely decides which enhancers are filled, and so which genes are on, even though all cells share the same DNA. *(T0, T1)*
+**Activator** — A regulatory transcription factor that increases how often transcription starts, mainly by helping RNA polymerase land and stay on the promoter. [consensus] Example: CRP on the *lac* genes. An activator can be bound while output stays low, if a repressor blocks the promoter. Which activators a cell contains largely decides which enhancers are filled, and so which genes are on, even though all cells share the same DNA. Its spot must also be reachable: most activators cannot grip DNA wound on a nucleosome (see pioneer factor). *(T0, T1)*
 
 **Active site** — The pocket in a folded enzyme whose shape and chemistry fit a particular substrate; where catalysis happens. Its fit is tightest to the transition state, not the substrate (see transition-state binding). *(T0, T2)*
 
@@ -224,6 +226,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Chemotaxis (run and tumble)** — How bacteria such as *E. coli* move toward food: straight runs broken by random tumbles that pick a new direction; tumbling less often while concentration is rising (compared over ~1 s) biases the random walk up the gradient. Too small to sense a direction across its body, so it compares *over time*, not space. [consensus; Berg] Ball's free-energy-principle example (Ch. 9) describes it as following the steepest gradient, which is not how *E. coli* does it. Planned worked example for Theme 3 and the agency theme. *(T3, agency theme)*
 
+**Chromatin** — DNA together with the proteins that package it, mainly histones. How tightly it is packed affects which genes can be read. [consensus] *(T1, U3)*
+
 **Citric acid cycle (Krebs cycle, TCA cycle)** — Loop of eight enzymes in the mitochondrial matrix that strips electrons from acetyl groups. Acetyl (2 C) + oxaloacetate (4 C) → citrate (6 C); two carbons leave as CO₂; oxaloacetate is regenerated for the next turn, so it acts as a catalyst for the whole loop. **Per turn:** 3 NADH, 1 FADH₂, 1 ATP (as GTP), 2 CO₂; two turns per glucose. Uses no O₂ directly, yet stops without O₂: with the electron transport chain stopped, nothing turns NADH back into NAD⁺, NADH piles up, and the cycle runs out of NAD⁺ (kitchen picture: kitchen = cycle, clean plates = NAD⁺, dirty plates = NADH, dishwasher = electron transport chain). A non-equilibrium steady state with net flux around a loop (B1). Also a hub: intermediates are drawn off to build amino acids and must be refilled. [consensus] *(T0, B4)*
 
 **Coding strand** — The DNA strand *not* read during transcription. Its sequence matches the RNA's (with T in place of U), which is why gene sequences are conventionally written as the coding strand. [consensus] *(T0)*
@@ -322,7 +326,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Energy per gene** — Total ATP supply ÷ (number of genes × genome copies). Lane & Martin (2010): a big bacterium must copy its whole genome near every patch of membrane, so this stays flat; a eukaryote's mitochondria carry tiny local genomes while one nuclear genome serves the whole volume, giving (their estimate) 4–5 orders of magnitude more energy per gene. [research, Lane's position, disputed by Lynch & Marinov] *(T0, B6)*
 
-**Enhancer** — In eukaryotes, a DNA region bound by activators that can lie thousands of base pairs from the gene it controls; the DNA loops so the bound activators reach the promoter. [consensus] An enhancer is DNA; the activators on it are proteins. Several proteins combine on one enhancer (leaning toward AND); one gene can have separate enhancers for different tissues (leaning toward OR). How close it must come to the promoter, and for how long, is disputed (*Sox2*, Alexander et al. 2019, vs. a fly gene, Chen et al. 2018) [research]. Not the same as a *splicing* enhancer (see splicing enhancer / silencer). *(T0, T1)*
+**Enhancer** — In eukaryotes, a DNA region bound by activators that can lie thousands of base pairs from the gene it controls; the DNA loops so the bound activators reach the promoter. [consensus] An enhancer is DNA; the activators on it are proteins. Several proteins combine on one enhancer (leaning toward AND); one gene can have separate enhancers for different tissues (leaning toward OR). How close it must come to the promoter, and for how long, is disputed (*Sox2*, Alexander et al. 2019, vs. a fly gene, Chen et al. 2018) [research]. An intact enhancer can still be unusable if it is wound on nucleosomes. Not the same as a *splicing* enhancer (see splicing enhancer / silencer). *(T0, T1)*
 
 **Enthalpy (H)** — Basically energy: H = E + PV (internal energy plus pressure × volume). At constant pressure, the change ΔH is the heat a process gives off or takes in; ΔH < 0 means heat is released to the surroundings. In water the PV part is tiny, so ΔH ≈ the change in bond and interaction energy. One of the two terms in G = H − TS. [consensus] *(T0)*
 
@@ -402,6 +406,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Helicase** — Enzyme that unzips the DNA double helix ahead of copying, opening the replication fork. *(T0)*
 
+**Heterochromatin** — Tightly packed, mostly silent chromatin. One main kind is marked by methyl tags on histones; proteins bind the tags and pull nucleosomes together, and enzymes drawn to tagged nucleosomes tag their neighbors, so silencing spreads until something stops it. [consensus] *(T1, U3)*
+
 **Heterotypic / homotypic interactions** — Contacts between different molecules (e.g. NPM1 with rRNA) vs. between copies of the same molecule (NPM1 with NPM1). In the nucleolus heterotypic contacts dominate (Riback et al. 2020), which is why the dilute level of one component can drift with its total (see saturation concentration). [research] *(T2)*
 
 **Hexokinase** — Enzyme of glycolysis step 1: glucose + ATP → glucose-6-phosphate + ADP. One-way in the cell (ΔG ≈ −34 kJ/mol). Glucose-6-phosphate can't leave through GLUT, so hexokinase both traps glucose and keeps free glucose inside low (the C4 sink). [consensus] *(T0, B4)*
@@ -409,6 +415,12 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **High-energy bond (misnomer)** — Older textbook phrase (often drawn as ~P) for ATP's terminal phosphate bonds. Misleading: breaking any bond costs energy. ATP hydrolysis's negative ΔG belongs to the whole reaction (products better stabilized: less charge repulsion, resonance, solvation) and, in cells, mostly to ATP being held far from equilibrium. [consensus that the phrase misleads; it persists in many textbooks] *(T0)*
 
 **Hill function** — θ = [T]ⁿ/(Kⁿ + [T]ⁿ). Occupancy curve for cooperative binding; n (Hill coefficient) sets steepness. n = 1 is the ordinary single-site curve; larger n approaches an on/off switch. Seed of bistable switches in Theme 3. *(T0, T3)*
+
+**Histone** — One of the positively charged proteins that DNA winds around. Eight of them form the core ("spool") of a nucleosome; their charge attracts the negatively charged DNA. [consensus] *(T1, U3)*
+
+**Histone acetylation (acetyl tag)** — Attachment of a 2-carbon acetyl group, taken from acetyl-CoA, to a histone. It cancels one positive charge, loosening the grip on DNA, and it is recognized by proteins that help switch genes on. One set of enzymes adds the tags and another removes them. Goes with active genes. [consensus] The share of each route, and how often the tag is cause or consequence of activity, is debated [research]. *(T1, U3)*
+
+**Histone methylation** — Attachment of methyl groups to a histone. Does not change its charge; acts through proteins that bind the tag. The effect depends on the position: some positions go with silent, packed DNA, others with active genes. [consensus] *(T1, U3)*
 
 **hnRNP proteins** — RNA-binding proteins that typically bind splicing silencers and promote exon skipping. Compete with SR proteins; their balance differs by cell type. [consensus] *(T1)*
 
@@ -564,6 +576,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Nuclear pore complex** — A huge protein ring through both nuclear membranes (~30 kinds of protein, ~1,000 copies). Its channel is lined with disordered protein tails carrying many weakly sticky spots (stickers, as in condensates). Small molecules and proteins below a soft cutoff (~30–60 kDa) diffuse through; larger ones cross only when carried by an escort (transport receptor) that grabs the sticky spots. ~2,000–4,000 per human nucleus; ~1,000 escorted crossings per second per pore [consensus]. Whether the tails form a gel-like mesh or a waving brush is disputed [research]. *(T0, C5)*
 
+**Nucleosome** — About 147 base pairs of DNA wound a bit more than one and a half times around eight histone proteins; the basic packing unit of DNA in eukaryotes. Picture: a spool with its ribbon wound on. A binding site on a nucleosome is hard for most activators to reach. [consensus] *(T1, U3)*
+
 **Nucleotide** — Building block of DNA/RNA: a sugar, a phosphate, and one base (A, T/U, G, C). *(T0)*
 
 **Nucleus** — Membrane-bound compartment holding a eukaryote's DNA. ~5 µm across. Double membrane pierced by nuclear pore complexes. Separates transcription from translation, so RNA is finished (spliced) before ribosomes read it; in bacteria the two are coupled [consensus]. One hypothesis: the nucleus evolved because introns invaded early eukaryotic genes (Martin & Koonin 2006) [research]. *(T0, C5)*
@@ -604,11 +618,15 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Phosphoryl-transfer potential** — How readily a molecule gives up a phosphate group, measured by ΔG°′ of removing it (kJ/mol): phosphoenolpyruvate −62, 1,3-bisphosphoglycerate −49, creatine phosphate −43, **ATP −30**, glucose-6-phosphate −14, glycerol-3-phosphate −9. Phosphate flows downhill on this ladder. ATP's place in the middle is why it serves as currency: higher molecules from food breakdown load ADP, and ATP loads lower ones. [consensus] *(T0)*
 
+**Pioneer factor** — An activator that can bind its site while the DNA is on a nucleosome and help open it, so that others can follow. Example: FOXA1 (liver genes). [consensus] Whether pioneers are a distinct class or the strong end of one affinity scale is disputed; Hansen et al. 2022 found that the supposed non-pioneer HNF4A also bound and opened closed sites [research]. *(T1, U3)*
+
 **Plasma membrane** — The cell's outer membrane. In a eukaryote it is a small share of total membrane (~2% in a liver cell); the rest is internal compartments [consensus]. *(T0, C5)*
 
 **Poly-A tail** — A run of a couple hundred A's added to the 3′ end of pre-mRNA. Protects that end and helps export from the nucleus. [consensus] *(T0)*
 
 **Polysome** — One mRNA being translated by many ribosomes at once, spaced along it. *(T0)*
+
+**Position-effect variegation** — Patchy gene activity caused by where a gene sits, not by damage to it. In flies, a gene needed for red eyes moved next to heterochromatin is silenced in some cells and not others, giving a red and white patchwork. [consensus] *(T1, U3)*
 
 **Position weight matrix** — A table of base probabilities pᵢ(b) at each position of a sequence signal; used to score candidate sites and compute information content. *(T0, T3)*
 
@@ -645,6 +663,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Regulatory input function** — A gene's output as a function of its input signals or transcription factors. For *lac*, roughly lactose AND NOT glucose; the measured surface has in-between levels rather than a clean AND (Setty et al. 2003) [research-grade measurement]. *(T1, T3)*
 
 **Release factor** — Protein that recognizes a stop codon in the A site (no tRNA matches stop codons) and makes water cut the finished chain off the P-site tRNA. [consensus] *(T0)*
+
+**Remodeler (chromatin remodeler)** — A protein machine that spends ATP to slide, remove or swap nucleosomes, baring or covering binding sites. [consensus] *(T1, U3)*
 
 **Replication fork** — The Y-shaped region where the double helix is being unzipped and both strands copied. *(T0)*
 
@@ -705,6 +725,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Signal sequence** — A short stretch at the start of a protein that is read as it is made and steers its ribosome to the ER, so the chain is threaded inside (Blobel, Nobel 1999). Without it, the protein is made and stays in the cytoplasm [consensus]. Picture: the shipping label on an order. *(T0, C5)*
 
 **Single-molecule tracking** — Following individual fluorescently tagged molecules inside living cells with a fast camera. Freely diffusing molecules blur across the cell; DNA-bound ones appear as tighter spots, so time spent bound can be measured directly. Used by Elf, Li & Xie (2007) and Hammar et al. (2012) on the lac repressor. [established method] *(T0, T3)*
+
+**Site exposure (nucleosome breathing)** — Brief peeling of DNA from a nucleosome, which bares sites near the edge fairly often and sites near the middle very rarely. If a protein binds only while its site is bared (fraction of time p), occupancy is [A]/([A] + K_d/p): wrapping acts like a weaker grip. [consensus] for the effect; values of p vary with sequence. *(T1, U3)*
 
 **Sliding (1D) and sliding length ℓ** — A nonspecifically bound protein random-walking along DNA, checking sites as it goes; one part of facilitated diffusion. In one stint of length τ₁ it covers ℓ ≈ √(2D₁τ₁) bp (D₁ = 1D diffusion coefficient along DNA; ~4 × 10⁵ bp²/s for the lac repressor in vitro). Efficient over short stretches; hopeless over a whole genome because time grows as distance². Lac repressor in living E. coli: ℓ = 45 ± 10 bp, obstructed by other DNA-bound proteins (Hammar et al. 2012) [research]. *(T0, T3)*
 
