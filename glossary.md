@@ -1,8 +1,10 @@
 # How Life Works — Glossary
 
-Last updated: 2026-12-26 · v29 · Covers: Theme 1 units 1–3 (lac genes, two-signal control; enhancers; packed DNA); Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunks 1–2 (ATP coupling; pumps, motors, electron carriers), C4 (channels, selectivity, Nernst and resting voltage; carriers and secondary transport), B4 (redox, the respiration budget, glycolysis, fermentation; citric acid cycle, electron transport chain), units and prefixes, B5 (ATP synthase, proton-motive force, binding change), B6 (Lane's energy argument and its critics), C5 (compartments: nucleus and pores, ER, Golgi, vesicles, lysosomes; cytoskeleton: filaments, dynamic instability, motors, Péclet number).
+Last updated: 2026-12-27 · v30 · Covers: Theme 1 units 1–4 (lac genes, two-signal control; enhancers; packed DNA; non-coding RNA); Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunks 1–2 (ATP coupling; pumps, motors, electron carriers), C4 (channels, selectivity, Nernst and resting voltage; carriers and secondary transport), B4 (redox, the respiration budget, glycolysis, fermentation; citric acid cycle, electron transport chain), units and prefixes, B5 (ATP synthase, proton-motive force, binding change), B6 (Lane's energy argument and its critics), C5 (compartments: nucleus and pores, ER, Golgi, vesicles, lysosomes; cytoskeleton: filaments, dynamic instability, motors, Péclet number).
 
 Tags: **[consensus]** textbook view · **[research]** active, unsettled · **[Ball]** Ball's interpretive position · *(Tn)* theme where the term matters most
+
+**v30 changes:** new — Airn, ENCODE, Junk DNA, Long non-coding RNA (lncRNA), MicroRNA, Purifying selection (constraint), Ribosomal RNA (rRNA), Transcriptional noise, X-chromosome inactivation, Xist. Updated — Non-coding RNA.
 
 **v29 changes:** new — Chromatin, Heterochromatin, Histone, Histone acetylation (acetyl tag), Histone methylation, Nucleosome, Pioneer factor, Position-effect variegation, Remodeler, Site exposure. Updated — Activator, Enhancer.
 
@@ -135,6 +137,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Agency** — Ball's definition: the capacity to make goal-directed changes to oneself and one's environment; he argues it is a real, general property of living organisms [Ball]. Being held far from equilibrium is its physical precondition — an agent needs free energy on hand to spend [consensus that this is necessary]. Claude's assessment: it is only a necessary condition (a candle flame is also far from equilibrium), so what distinguishes an agent must be something extra, such as using information to steer where free energy goes; that has to rest on later biology (signaling networks, Theme 3). Whether "agency" is the right word for what organisms do is itself disputed. **Ch. 9 (pp. 334–376):** Ball adopts Potter & Mitchell's criteria — (1) thermodynamically distinct, with a boundary; (2) persists over time; (3) endogenous activity, not purely stimulus → response; (4) holistic integration; (5) acts for reasons, attending selectively to what matters for its goals, with history mattering. His Maxwell's-demon version: an agent has a goal, collects goal-relevant information, stores it, and acts on it. He holds that agency "fires up" at the cellular level, and that viruses acquire it only inside a cell [Ball]. Best formal candidate for the "something extra" so far: semantic information (Kolchinsky & Wolpert) [research]. *(T0, later agency theme)*
 
 **Aggregation (protein)** — Misfolded or partly-folded proteins sticking together via hydrophobic surface that correct folding would have buried. If the resulting assembly's shape can convert correctly-folded copies into the same sticky form, the misfold propagates (see amyloid, prion). The same hydrophobic chemistry that drives correct folding, finding the wrong partner — not a separate failure mode. [consensus mechanism] *(T2)*
+
+**Airn** — Long non-coding RNA whose job lies in being made: copying it runs across the promoter of a neighboring gene (*Igf2r*) and blocks that gene. The RNA's own letters hardly matter. Ball's example, p. 118. Shows why the constraint test can miss real jobs. *(T1)*
 
 **Allometric scaling** — Fitting a quantity to a power law of size, C = a·Vᵇ (straight line on log–log axes, slope b). In B6: cell energy use vs. cell volume. Lane's argument predicts a step at the bacteria-to-eukaryote boundary; Lynch & Marinov (2017) report one continuous line (growth ≈ 27·V^0.97, upkeep ≈ 0.39·V^0.88). [research] *(T0, B6)*
 
@@ -320,6 +324,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Elongation factors** — GTP-carrying proteins that run the elongation cycle: one escorts loaded tRNAs to the A site (EF-Tu in bacteria, eEF1A in eukaryotes); another drives translocation (EF-G / eEF2). EF-Tu is among the most abundant bacterial proteins (~10⁵ copies per cell). [consensus] *(T0)*
 
+**ENCODE** — International project (from 2003) mapping where human DNA is copied into RNA, bound by proteins or chemically tagged. In 2012 it called about 80% of the genome functional, counting any such biochemical sign [disputed]. Critics (Graur, Doolittle, Moran) replied that a sign of activity is not a job. Ball: "probably not 80 percent" (p. 125) [Ball]. *(T1)*
+
 **Endoplasmic reticulum (ER)** — A maze of flattened membrane sacs and tubes, continuous with the nuclear envelope; about half of all membrane in a liver cell. Proteins carrying a signal sequence are threaded into it as they're made; chaperones fold them and misfolded ones are held back and destroyed (quality control). "Rough" ER is studded with docked ribosomes; "smooth" ER makes lipids and stores Ca²⁺. Roughly a third of human proteins pass through it [consensus]. Picture: the packing room of a mail-order house. *(T0, C5)*
 
 **Endosymbiosis** — One cell living inside another. Mitochondria descend from engulfed bacteria. [consensus] *(T0)*
@@ -464,6 +470,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Isoform** — One of the alternative mRNA (or protein) versions made from the same gene. *(T1)*
 
+**Junk DNA** — DNA whose letters can change without affecting the organism. Not the same as non-coding DNA, which includes enhancers, promoters and RNA genes that matter. The junk share of the human genome is [research, disputed]; about 8% shows protection by selection (Rands et al. 2014). *(T1)*
+
 **Keratin** — The intermediate-filament protein of skin cells and of hair and nails. Mutations weakening skin keratin cause epidermolysis bullosa simplex: skin blisters from ordinary rubbing because cells tear [consensus]. *(T0, C5)*
 
 **Kinesin** — Two-headed motor protein that walks toward the plus end of microtubules, hand over hand (Yildiz et al. 2004), **8 nm per ATP**. Stall force ~6–7 pN; the ATP limit would be 91 pN·nm ÷ 8 nm ≈ 11 pN, so ~50% efficient at stall. ATP binding docks the "neck linker" onto the front head, swinging the rear head forward; the free head then finds its site partly by thermal (Brownian) search. How much is power stroke vs. rectified Brownian motion is argued [research]. Mechanism and numbers [consensus]. *(T0, C5)*
@@ -498,6 +506,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Lock and key** — Fischer's picture of enzyme specificity: rigid complementary shapes. Superseded in part by induced fit; Ball argues recognition is looser still [Ball]. Pauling's refinement: the best fit is to the transition state, not the substrate (see transition-state binding). *(T0, T2)*
 
+**Long non-coding RNA (lncRNA)** — Non-coding RNA longer than about 200 letters (e.g. Xist). About 36,000 human genes are listed. How many have a job is [research, disputed]: Ponting & Haerty (2022) judge most to be noise or minor; switching off 16,401 one at a time changed growth for 499 (Liu et al. 2017), a test that sees only growth. *(T1)*
+
 **Lysosomal storage disease** — Inherited disease in which one lysosomal enzyme is missing, so its target piles up inside lysosomes. Example: Tay–Sachs disease [consensus]. *(T0, C5)*
 
 **Lysosome** — Small membrane bag of digestive enzymes that breaks down worn-out proteins, old organelles and swallowed material. Proton pumps (ATP-paid) keep its inside at pH ~4.5–5 vs. ~7.2 in the cytoplasm (~300× more H⁺; ~15 kJ/mol per proton). Its enzymes work best in acid and poorly at pH 7.2, a safety lock if one bursts [consensus]. Picture: the recycling room. *(T0, C5)*
@@ -525,6 +535,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Michaelis constant (K_M)** — K_M = (k_off + k_cat)/k_on: the substrate concentration at which an enzyme runs at half its maximum speed (half the enzyme molecules busy). Plays the role K_d plays in single-site occupancy. ≈ K_d when k_cat ≪ k_off (substrate usually falls off before it is converted); larger than K_d otherwise. Low K_M → reaches half speed at a lower substrate concentration. [consensus] *(T0)*
 
 **Michaelis–Menten kinetics** — Standard model of enzyme speed. Scheme E + S ⇌ ES → E + P (rate constants k_on, k_off, k_cat). Setting d[ES]/dt ≈ 0 (see quasi-steady-state approximation) and using [E] = E_T − [ES] gives **v = V_max[S] / (K_M + [S])**, with V_max = k_cat × E_T (E_T = total enzyme). The factor [S]/(K_M + [S]) is A2's occupancy θ with K_M in place of K_d: the fraction of enzyme busy. So v = (fraction busy) × E_T × k_cat. **Saturation:** at [S] ≫ K_M every enzyme is busy and v ≈ V_max, limited by k_cat (doubling [S] barely helps); at [S] ≪ K_M, v ≈ (k_cat/K_M) E_T [S], proportional to [S]. Example with K_M = 10 µM: 3.3 µM → 25%, 10 µM → 50%, 30 µM → 75%, 100 µM → 91% of V_max. Caveat: assumes substrate far outnumbers enzyme, which sometimes fails in cells. [consensus] *(T0, T3)*
+
+**MicroRNA** — Non-coding RNA about 22 letters long, carried by a protein (Argonaute). It pairs with matching messenger RNAs, often through only ~7 letters, and the protein blocks them and hastens their destruction. Raises δ in m = α/δ. Usually a dimmer, not an off switch; one can act on hundreds of messengers [consensus]. First found in worms (*lin-4*, 1993; Nobel Prize 2024, Ambros and Ruvkun). *(T1)*
 
 **Microtubule** — Hollow tube ~25 nm across, its wall 13 strands of tubulin. Grows from the centrosome with plus ends toward the cell edge; tracks for kinesin (outward) and dynein (inward); forms the spindle that separates chromosomes in division. Very stiff: persistence length ~1–5 mm, so nearly straight across a cell. Shows dynamic instability. Drug targets (taxol, vinblastine) [consensus]. Picture: a tent's poles that double as rails. *(T0, C5)*
 
@@ -564,7 +576,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Nernst equation (Nernst potential)** — The voltage at which an ion has no net push across a membrane: set the ion ΔG to zero, RT ln(c_in/c_out) + zFΔψ = 0 ⟹ **Δψ_eq = (RT/zF) ln(c_out/c_in)**, 61.5 mV per factor of 10 for z = +1 at 37 °C. Animal cell: K⁺ ≈ −95 mV, Na⁺ ≈ +67 mV. Setting it up moves only ~1 in 10⁴–10⁵ of the ions, so concentrations barely change. [consensus] *(T0, C4)*
 
-**Non-coding RNA** — RNA that functions as RNA and is never translated: tRNA, ribosomal RNA, microRNAs, long non-coding RNAs. *(T1)*
+**Non-coding RNA** — RNA that functions as RNA and is never translated: transfer RNA, ribosomal RNA, microRNAs, long non-coding RNAs. The term is also used for any RNA that is not translated, whether or not it has a job. That some are essential is [consensus]; how many have a job is [research, disputed]. *(T1)*
 
 **Nonsense mutation** — A change that turns an amino-acid codon into a stop codon inside a gene. A release factor binds there and the truncated protein is released. [consensus] *(T0)*
 
@@ -648,6 +660,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Proton gradient (proton-motive force)** — Difference in proton concentration and voltage across a membrane, as one push per proton: **Δp = Δψ + 60 mV × ΔpH** (voltage block + concentration block, which add). Mitochondria ≈ 160 + 40 ≈ 200 mV across ~5 nm (millivolts, nanometers); the voltage is the larger part. Energy per proton = F × Δp ≈ 19 kJ/mol at 200 mV. Powers ATP synthase. [consensus] *(T0)*
 
+**Purifying selection (constraint)** — Natural selection weeding out harmful changes, so sequences that matter change less than expected. Share weeded out = 1 − K/K₀ (K changes seen, K₀ expected with no selection). About 8% of human DNA by one estimate (Rands et al. 2014) [research]. Can miss jobs that don't depend on exact letters (see Airn). *(T1)*
+
 **Pyruvate** — The 3-carbon end product of glycolysis (2 per glucose). With O₂ it enters the mitochondrion and becomes acetyl-CoA + CO₂ (loading 1 NADH each), feeding the citric acid cycle; without O₂ it takes NADH's electrons and becomes lactate or ethanol (see fermentation). [consensus] *(T0, B4)*
 
 **Quasi-steady-state approximation** — Setting a fast-changing intermediate's time derivative to zero (e.g. d[ES]/dt ≈ 0) because it adjusts much faster than the slow variables (here [S]) change, so it tracks them almost instantly (Briggs & Haldane 1925). A timescale separation: the fast variable is slaved to the slow ones, reducing the system's dimension. The step that turns the enzyme scheme into the Michaelis–Menten formula. [consensus] *(T0, T3)*
@@ -675,6 +689,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Response time** — Time for a molecule's concentration to get halfway to a new steady state after its production rate k changes. From dp/dt = k − (α_deg + α_dil)p: steady state p* = k/(α_deg + α_dil), response time t½ = ln 2/(α_deg + α_dil). Set by the *removal* rates, not by k. For a stable bacterial protein (α_deg ≈ 0), t½ ≈ one cell cycle (Alon, *An Introduction to Systems Biology*, ch. 2). [consensus] *(T0, T3)*
 
 **Reverse complement** — A DNA strand's partner sequence: read the strand backward and swap each base (A↔T, G↔C). Follows from antiparallel pairing. *(T0)*
+
+**Ribosomal RNA (rRNA)** — The folded RNA that forms the ribosome's core and joins amino acids into a chain; a ribozyme. The clearest case of an essential non-coding RNA. [consensus] *(T0, T1)*
 
 **Ribosome** — Large RNA–protein machine that translates mRNA into protein. ~25 nm across; ~10⁴–7×10⁴ per E. coli cell depending on growth rate. Small subunit holds the mRNA and monitors codon–anticodon pairing; large subunit forms peptide bonds and has the A, P and E sites. Its catalytic core is RNA (a ribozyme). Reads only the tRNA's anticodon, never the attached amino acid. *(T0)*
 
@@ -788,6 +804,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Transcription** — Making an RNA copy of a DNA sequence, by RNA polymerase, in the nucleus (in eukaryotes). Opens both strands, reads one — so there is no lagging-strand problem. *(T0)*
 
+**Transcriptional noise** — RNA made because copying started where nothing useful is encoded. The copy can match its DNA exactly and still have no job. That some RNA is noise is [consensus]; how much is [research, disputed]. *(T1)*
+
 **Transcription bubble** — The short region (~10–15 bp) of unwound DNA that travels with RNA polymerase; the DNA rewinds behind it. A bubble, not a fork: only one strand is being copied. *(T0)*
 
 **Transcription factor** — Protein that binds DNA and helps control whether a gene is transcribed. Two kinds: *general* (needed at every promoter to seat polymerase) and *regulatory* (recognize specific short sequences, ~6–12 bp; activators or repressors). A gene's output depends on how often its regulatory sites are occupied (see occupancy). Regulatory factors find their sites by facilitated diffusion. [consensus] Many have disordered regions and bind loosely, so "one factor, one site" is too tidy [Ball; developed further via intrinsically disordered protein, T2]. *(T0, T1)*
@@ -829,5 +847,9 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Warburg effect** — Many cancer cells (and some fast-growing normal cells) ferment glucose to lactate even when O₂ is available, despite the much lower ATP yield (Warburg, 1920s). Why is debated: leading ideas are a need for carbon building blocks and faster ATP production per unit time at lower yield. [research] *(T0)*
 
 **Wobble** — Loose pairing at the codon's third position (Crick 1966), so one tRNA can read several codons that differ only there. Fewer tRNAs than the 61 sense codons are needed. [consensus] *(T0)*
+
+**X-chromosome inactivation** — Silencing of one of the two X chromosomes in each cell of a female mammal. Chosen at random early in the embryo and kept by all descendants of that cell, which gives tortoiseshell cats their patches. Done by Xist. [consensus] *(T1)*
+
+**Xist** — Long non-coding RNA (~17,000 letters) made from one X chromosome. It coats the X that makes it and brings in proteins that silence nearly all its genes. Picture: a radio's own mute button. An X that lacks the Xist gene can't be silenced this way. [consensus] *(T1)*
 
 **ZRS (limb enhancer of *Sonic hedgehog*)** — Enhancer about a million base pairs from its gene. Single-letter changes can cause extra fingers; deleting it in mice severely shortens the limbs while the gene still works elsewhere (Sagai et al. 2005). [consensus] *(T1)*
