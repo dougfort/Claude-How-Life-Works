@@ -1,1 +1,4 @@
 *.pdf
+
+# Book page captures: keep out of the public repo
+rna-screen-caps/
