@@ -1,8 +1,10 @@
 # How Life Works — Glossary
 
-Last updated: 2026-12-27 · v30 · Covers: Theme 1 units 1–4 (lac genes, two-signal control; enhancers; packed DNA; non-coding RNA); Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunks 1–2 (ATP coupling; pumps, motors, electron carriers), C4 (channels, selectivity, Nernst and resting voltage; carriers and secondary transport), B4 (redox, the respiration budget, glycolysis, fermentation; citric acid cycle, electron transport chain), units and prefixes, B5 (ATP synthase, proton-motive force, binding change), B6 (Lane's energy argument and its critics), C5 (compartments: nucleus and pores, ER, Golgi, vesicles, lysosomes; cytoskeleton: filaments, dynamic instability, motors, Péclet number).
+Last updated: 2026-12-28 · v31 · Covers: Theme 1 units 1–5 (lac genes, two-signal control; enhancers; packed DNA; non-coding RNA; feedback and memory); Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunks 1–2 (ATP coupling; pumps, motors, electron carriers), C4 (channels, selectivity, Nernst and resting voltage; carriers and secondary transport), B4 (redox, the respiration budget, glycolysis, fermentation; citric acid cycle, electron transport chain), units and prefixes, B5 (ATP synthase, proton-motive force, binding change), B6 (Lane's energy argument and its critics), C5 (compartments: nucleus and pores, ER, Golgi, vesicles, lysosomes; cytoskeleton: filaments, dynamic instability, motors, Péclet number).
 
 Tags: **[consensus]** textbook view · **[research]** active, unsettled · **[Ball]** Ball's interpretive position · *(Tn)* theme where the term matters most
+
+**v31 changes:** new — Bistability, CpG site, DNA methylation, Epigenetic inheritance, Negative autoregulation, Positive autoregulation, Tipping point, Toggle switch. Updated — Hill function, Lac operon.
 
 **v30 changes:** new — Airn, ENCODE, Junk DNA, Long non-coding RNA (lncRNA), MicroRNA, Purifying selection (constraint), Ribosomal RNA (rRNA), Transcriptional noise, X-chromosome inactivation, Xist. Updated — Non-coding RNA.
 
@@ -190,6 +192,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Biomolecular condensate** — Membrane-less compartment of concentrated protein and/or RNA (nucleolus, stress granules, P granules) that behaves like a liquid droplet: round, fuses with others, drips and flows, and exchanges molecules with its surroundings within seconds (see FRAP). Liquid behavior shown for P granules in *C. elegans* embryos (Brangwynne et al. 2009). Usually built from many weak contacts between multivalent molecules (see valence, stickers and spacers). [consensus that liquid-like condensates exist; how many form by phase separation in cells is disputed — C3 part 2b] Ball's interpretation of condensates left out by Fog's choice. *(T0, T2)*
 
+**Bistability** — Having two stable levels under the same conditions, separated by a tipping point. History decides which one a cell is in, so a brief signal can be remembered. Math: dx/dt = 0 has two stable fixed points and an unstable one between them. [consensus] Picture: logs that stay cold or stay burning. *(T1, U5; T3)*
+
 **Born energy** — The energy cost of moving a charged ion from water into a low-dielectric medium such as a membrane's oily core: ΔG ≈ (q²/8πε₀a)(1/ε_core − 1/ε_water), with ε_water ≈ 80 and ε_core ≈ 2. For a small ion (a ≈ 0.2 nm) ≈ +170 kJ/mol, ~29 factors of 10: bare ions essentially never cross a bilayer, hence ion channels. [consensus] *(T0)*
 
 **Branch point** — A single A inside an intron, a few dozen letters before its 3′ end. In splicing step 1 it bonds to the intron's first letter, forming the lariat. [consensus] *(T0)*
@@ -260,6 +264,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Cryptic splice site** — A sequence that scores as well as a real splice site but normally isn't used. Expected in large numbers because splice-site signals carry too little information (see information content); mutations can activate them. [consensus] *(T0, T1)*
 
+**CpG site** — A cytosine followed by a guanine along one strand (the p is the phosphate between them). It reads the same on the other strand, so each strand has a cytosine that can carry a methyl group, which lets the mark be copied. [consensus] *(T1, U5)*
+
 **Cyanide** — Poison that blocks complex IV of the electron transport chain, so electrons can't reach O₂ and proton pumping stops. Sequence: ATP synthase keeps running briefly on the existing proton gradient (tank and tap), NADH piles up, the citric acid cycle stops for lack of NAD⁺, and ATP falls toward equilibrium (Q climbs to K). [consensus] *(T0, B4)*
 
 **Cytochrome c** — Small protein that carries electrons one at a time from complex III to complex IV, moving along the outer face of the mitochondrial inner membrane. Electron-pair height ≈ 110 kJ/mol above water (Claude's rough figure). Also a signal for cell suicide (apoptosis) when released from mitochondria. [consensus] *(T0, B4)*
@@ -306,6 +312,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **DNA ligase** — Enzyme that seals the gaps between Okazaki fragments, joining them into one continuous strand. *(T0)*
 
+**DNA methylation** — A methyl group (CH₃) bonded to a cytosine in DNA, in our cells mostly at CpG sites. The base sequence is unchanged. After DNA copying, the enzyme DNMT1 finds half-marked sites and marks the new strand; without it the marked share of strands falls as 1/2ⁿ over n divisions. Heavy marking at a promoter usually goes with a gene that is off [consensus]; whether it causes the silencing or locks it in varies [research]. Not the same as histone methylation. *(T1, U5)*
+
 **DNA polymerase** — Enzyme that builds a new DNA strand complementary to a template. Can only add to an existing 3′ end, so it needs a primer to start and builds only 5′ → 3′. Most also proofread. *(T0)*
 
 **Dynamic instability** — Single microtubules grow steadily, then suddenly collapse (catastrophe), and sometimes recover (rescue) (Mitchison & Kirschner 1984) [consensus]. Cause: subunits join carrying GTP, which is split to GDP after joining; a GTP cap at the tip holds the strained GDP lattice, and losing it triggers rapid shrinkage (several times faster than growth). Why the cap fails exactly when it does [research]. Picture: a tower built with glue that dries. Modeled by the two-state (Dogterom–Leibler) model; enables search and capture. *(T0, C5)*
@@ -339,6 +347,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Entropy (S)** — A count of arrangements: S = k_B ln W, where W is the number of microscopic arrangements consistent with what is observed (a floppy chain has more than a folded one; a free molecule more than a bound one). Each extra factor of e in W adds k_B. Heat q added to a bath at temperature T raises the bath's entropy by q/T (Clausius). The second law: total entropy (system + surroundings) never decreases. Not an energy, though TS has energy units. [consensus] *(T0)*
 
 **Enzyme** — A biological catalyst, usually a protein (sometimes RNA — see ribozyme). Rate enhancements ~10⁶ to ~10¹⁷. *(T0)*
+
+**Epigenetic inheritance** — Passing on a state of gene activity without a change in DNA sequence, for example through self-sustaining loops or copied methyl marks. From cell to daughter cell: [consensus]. Across generations: well established in plants; in humans [research, disputed], since most marks are wiped and rewritten in eggs, sperm and early embryos. *(T1, U5)*
 
 **Equilibrium** — The state where a reaction (or every reaction in a network) has no net tendency to change: ΔG = 0, Q = K, and detailed balance holds — every step runs forward and backward at equal rates. Not "nothing happening": molecules keep converting, with no net change. No work can be extracted. Contrast a steady state, where concentrations are constant only because flows in and out balance (see steady state). [consensus] *(T0)*
 
@@ -420,7 +430,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **High-energy bond (misnomer)** — Older textbook phrase (often drawn as ~P) for ATP's terminal phosphate bonds. Misleading: breaking any bond costs energy. ATP hydrolysis's negative ΔG belongs to the whole reaction (products better stabilized: less charge repulsion, resonance, solvation) and, in cells, mostly to ATP being held far from equilibrium. [consensus that the phrase misleads; it persists in many textbooks] *(T0)*
 
-**Hill function** — θ = [T]ⁿ/(Kⁿ + [T]ⁿ). Occupancy curve for cooperative binding; n (Hill coefficient) sets steepness. n = 1 is the ordinary single-site curve; larger n approaches an on/off switch. Seed of bistable switches in Theme 3. *(T0, T3)*
+**Hill function** — θ = [T]ⁿ/(Kⁿ + [T]ⁿ). Occupancy curve for cooperative binding; n (Hill coefficient) sets steepness. n = 1 is the ordinary single-site curve; larger n approaches an on/off switch. With a self-activating gene, n = 2 or more can give two stable levels (see Bistability). *(T0, T1, T3)*
 
 **Histone** — One of the positively charged proteins that DNA winds around. Eight of them form the core ("spool") of a nucleosome; their charge attracts the negatively charged DNA. [consensus] *(T1, U3)*
 
@@ -484,7 +494,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Kramers rate** — Barrier-crossing rate for a particle jostled by a viscous medium (Kramers, 1940): solvent friction lowers the prefactor, but the exponential e^(−ΔG‡/RT) is unchanged. The more realistic picture for reactions in water and inside proteins. [consensus] *(T0)*
 
-**Lac operon** — The block of *E. coli* genes for importing and splitting lactose (lacZ, lacY, lacA), transcribed together. High output only with lactose present and glucose absent: the lac repressor senses lactose, CRP senses glucose (Jacob & Monod 1961 for the repressor). [consensus] *(T0, T1)*
+**Lac operon** — The block of *E. coli* genes for importing and splitting lactose (lacZ, lacY, lacA), transcribed together. High output only with lactose present and glucose absent: the lac repressor senses lactose, CRP senses glucose (Jacob & Monod 1961 for the repressor). [consensus] Can also remember: the importer brings in inducer, which frees the genes to make more importer, so at middle doses of an undigestible look-alike "on" cells stay on and "off" cells stay off (Ozbudak 2004) [consensus]. *(T0, T1)*
 
 **Lac repressor** — The bacterial transcription factor (made by the *lacI* gene — capital letter I, for "inducibility") that shuts off the lactose-digesting genes of the *lac* operon (lacZ, lacY, lacA) when no lactose is present, by binding the operator (Jacob & Monod, ~1961). Classic repressor; only ~10 copies per E. coli cell (≈ 10 nM). Binds its site far more tightly than 1 nM, so the genes are off almost all the time [consensus]; rare single unbinding events let through bursts of expression (Choi et al. 2008) [research]. **Search:** binds its operator ~100× faster than plain 3D diffusion allows (k_on ≈ 10¹⁰ M⁻¹s⁻¹ in vitro, Riggs et al. 1970), via facilitated diffusion [consensus]. In living cells it spends ~90% of search time nonspecifically on DNA in stints under 5 ms (Elf, Li & Xie 2007), slides 45 ± 10 bp per landing, usually passes over the operator several times before binding, and one repressor takes ~3–5 min to find one operator (Hammar et al. 2012) [research-grade measurements, broadly accepted]. **Sensing:** the inducer fits a pocket away from the DNA-gripping part and changes the shape, raising K_d for the operator roughly a thousandfold. Broken pocket → genes stuck off; no repressor → genes can't shut off fully [consensus]. *(T0, T1, T3)*
 
@@ -572,6 +582,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **N-terminus / C-terminus** — The two ends of a protein chain: the free amino group (N) and the free carboxyl group (C). Proteins are built N → C while the mRNA is read 5′ → 3′. [consensus] *(T0)*
 
+**Negative autoregulation** — A protein turns down its own gene. Holds a steady level: dx/dt = β/(1 + x/K) − αx has one stable fixed point. [consensus] Picture: the float in a toilet tank. *(T1, U5; T3)*
+
 **Negative entropy (Schrödinger)** — Schrödinger's phrase in *What Is Life?* (1944): organisms stay ordered by "feeding on negative entropy." The modern, more precise version: they take in **free energy** (food, light) and export entropy to their surroundings as heat, which keeps them in a steady state far from equilibrium. [consensus on the modern version] *(T0)*
 
 **Nernst equation (Nernst potential)** — The voltage at which an ion has no net push across a membrane: set the ion ΔG to zero, RT ln(c_in/c_out) + zFΔψ = 0 ⟹ **Δψ_eq = (RT/zF) ln(c_out/c_in)**, 61.5 mV per factor of 10 for z = +1 at 37 °C. Animal cell: K⁺ ≈ −95 mV, Na⁺ ≈ +67 mV. Setting it up moves only ~1 in 10⁴–10⁵ of the ions, so concentrations barely change. [consensus] *(T0, C4)*
@@ -637,6 +649,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Poly-A tail** — A run of a couple hundred A's added to the 3′ end of pre-mRNA. Protects that end and helps export from the nucleus. [consensus] *(T0)*
 
 **Polysome** — One mRNA being translated by many ribosomes at once, spaced along it. *(T0)*
+
+**Positive autoregulation** — A protein turns up its own gene. If the response is steep enough, this gives bistability and memory. The molecules are destroyed and replaced; what lasts is the loop. [consensus] Picture: a campfire that no longer needs the match. *(T1, U5; T3)*
 
 **Position-effect variegation** — Patchy gene activity caused by where a gene sits, not by damage to it. In flies, a gene needed for red eyes moved next to heterochromatin is silenced in some cells and not others, giving a red and white patchwork. [consensus] *(T1, U3)*
 
@@ -801,6 +815,10 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Thermodynamic model (of gene regulation)** — Assumption that transcription rate is proportional to promoter/site occupancy computed at binding equilibrium. Widely used and often works, but real initiation has energy-consuming, non-equilibrium steps; where the model fails is studied actively. [research] Two-input *lac* form, for a weak promoter: output ∝ p · 1/(1 + r) · (1 + aω)/(1 + a), with p, r, a the weights of bound polymerase, repressor and CRP, and ω > 1 the Boltzmann factor for CRP touching polymerase. *(T0, T3)*
 
 **Thermodynamics of prediction** — Still, Sivak, Bell & Crooks (2012): a system driven by a changing signal dissipates at least k_BT × (I_mem − I_pred), where I_mem is what it remembers about the signal's past and I_pred is the part of that memory that predicts the signal's future. Keeping non-predictive memory costs dissipation. Ball's "balance memory against prediction" is a fair paraphrase. [research, well-cited] *(T3, agency theme)*
+
+**Tipping point (unstable fixed point)** — The level that separates two stable states: just above it the system climbs to one, just below it falls to the other. [consensus] *(T1, U5; T3)*
+
+**Toggle switch (genetic)** — Two genes whose proteins shut each other off. Two stable states, U high or V high; a signal that removes the winner long enough flips it, and it stays flipped. Built in *E. coli* by Gardner, Cantor and Collins (2000). [consensus] *(T1, U5; T3)*
 
 **Transcription** — Making an RNA copy of a DNA sequence, by RNA polymerase, in the nucleus (in eukaryotes). Opens both strands, reads one — so there is no lagging-strand problem. *(T0)*
 
