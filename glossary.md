@@ -628,8 +628,6 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Oxidation and reduction (redox)** — **Oxidation** = losing electrons; **reduction** = gaining them. Always paired: the electrons one molecule loses, another gains. In biology electrons usually travel with a proton, as a hydrogen atom, so oxidation often looks like removing hydrogens (done by **dehydrogenases**). Picture each electron at a **height**: it falls from a molecule that holds it loosely (C–H bonds in food, NADH) to one that holds it tightly (O₂), and the drop is the energy released, ΔG = −nFΔE (see redox potential). Pair heights, water = 0: NADH ≈ +220, FADH₂ ≈ +150 kJ/mol. Burning glucose = moving its electrons, a pair at a time, from carbon down to oxygen. [consensus] *(T0, B4)*
 
-**Polygenic trait** — A trait shaped by many variants, each with a small effect, such as height. Adding many small, nearly independent pushes (G = Σ aᵢxᵢ) gives a bell curve. Contrast a trait set by one position with a large effect, which can split people into separate groups. [consensus] *(T1, U6)*
-
 **Péclet number** — Ratio of diffusion time to directed-transport time over distance L: Pe = vL/D (up to a constant; with t ≈ L²/6D it is vL/6D). Pe > 1 → directed transport (motors) wins; crossover L* ≈ 6D/v [consensus physics]. Strongly cargo-dependent: small protein (D ~25 µm²/s) L* ~150 µm, diffusion fine; ~100 nm vesicle (D ~0.01 µm²/s or less, trapped by the actin mesh) L* ~0.06 µm, motors needed [vesicle D a rough research estimate]. *(T0, C5)*
 
 **Peptide bond** — The bond joining amino acids in a protein. On the ribosome, the chain on the P-site tRNA is transferred onto the amino acid of the A-site tRNA; catalyzed by ribosomal RNA. Its energy comes from the synthetase's earlier ATP spend, not from new ATP. Partial double-bond character makes it planar and non-rotating (see backbone). [consensus] *(T0, T2)*
@@ -655,6 +653,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Plasma membrane** — The cell's outer membrane. In a eukaryote it is a small share of total membrane (~2% in a liver cell); the rest is internal compartments [consensus]. *(T0, C5)*
 
 **Poly-A tail** — A run of a couple hundred A's added to the 3′ end of pre-mRNA. Protects that end and helps export from the nucleus. [consensus] *(T0)*
+
+**Polygenic trait** — A trait shaped by many variants, each with a small effect, such as height. Adding many small, nearly independent pushes (G = Σ aᵢxᵢ) gives a bell curve. Contrast a trait set by one position with a large effect, which can split people into separate groups. [consensus] *(T1, U6)*
 
 **Polysome** — One mRNA being translated by many ribosomes at once, spaced along it. *(T0)*
 
