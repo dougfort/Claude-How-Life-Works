@@ -60,6 +60,15 @@ Status: ☐ not started · ◐ in progress / partly covered · ☑ done · ⊘ s
 ### Theme 1 wrap-up
 - ☑ Review quiz. **Completed 2026-12-30.** One invented mouse pigment gene followed through eight questions: 6 of 8 ✓ on the first answer, all marked sure, two pictures used. Misses: acetyl tags (chose removing) → one-patch before/after → ✓, new case ✓ sure; heritability 0.9 read as ruling out a diet effect → fields in two steps ✓ ✓ sure → own words ✓. Joining question (three steps to order) c b a ✗ sure → "what does the enzyme touch?" ✓ → reverse case c a b ✓ sure. Earlier slips from U1, U2, U7 and the U4 "inaccurate copies" point all ✓ in new cases. Not tested: remodelers, pioneer factors, Xist, toggle, DNA methylation, core genes, Ball vs. Noble vs. Dawkins. Passed with correction.
 
+## Theme 2 units (proposed 2026-12-30)
+
+- ◐ U1. Proteins with no fixed shape. Started 2026-12-30.
+- ☐ U2. Shapeless proteins that attach: some fold on the partner, some stay loose.
+- ☐ U3. One protein, many partners: how weak, loose contacts can still be selective.
+- ☐ U4. Folded proteins that move: action at a distance (allostery); the dispute over motion in enzymes.
+- ☐ U5. Droplets again: do they control genes, and what happens when they harden.
+- ☐ U6. Is the cell a machine? Ball and his critics. (Ball's protein chapter is not captured yet.)
+
 ## Diagnostic results (2026-11-03 to 11-04)
 
 | # | Topic | Result |
