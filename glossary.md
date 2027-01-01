@@ -1,8 +1,10 @@
 # How Life Works — Glossary
 
-Last updated: 2026-12-31 · v35 · Covers: Theme 2 units 1–2 (proteins with no fixed shape; how they attach); Theme 1 units 1–7 (lac genes, two-signal control; enhancers; packed DNA; non-coding RNA; feedback and memory; from genes to traits; the genetic program debate); Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunks 1–2 (ATP coupling; pumps, motors, electron carriers), C4 (channels, selectivity, Nernst and resting voltage; carriers and secondary transport), B4 (redox, the respiration budget, glycolysis, fermentation; citric acid cycle, electron transport chain), units and prefixes, B5 (ATP synthase, proton-motive force, binding change), B6 (Lane's energy argument and its critics), C5 (compartments: nucleus and pores, ER, Golgi, vesicles, lysosomes; cytoskeleton: filaments, dynamic instability, motors, Péclet number).
+Last updated: 2027-01-01 · v36 · Covers: Theme 2 units 1–3 (proteins with no fixed shape; how they attach; one protein, many partners); Theme 1 units 1–7 (lac genes, two-signal control; enhancers; packed DNA; non-coding RNA; feedback and memory; from genes to traits; the genetic program debate); Theme 0 diagnostic, recall on membranes, A1 (DNA structure and copying), A2 (transcription), A3 (RNA processing), A4 (genetic code and translation), A5 (protein folding, chaperones, misfolding, disordered proteins), C1 (sizes, counts, timescales), C2 (diffusion, random walks, diffusion-limited rates, facilitated diffusion), B1 (free energy, equilibrium, steady states, life far from equilibrium), Ch. 9 overview (information thermodynamics, agency), B2 (barriers, rate laws, catalysts, transition-state binding, Michaelis–Menten), C3 chunks 1–2 (crowding: equilibria and motion), C3 chunk 3 parts 1–2b (condensates, phase separation, multivalency, condensates in cells), B3 chunks 1–2 (ATP coupling; pumps, motors, electron carriers), C4 (channels, selectivity, Nernst and resting voltage; carriers and secondary transport), B4 (redox, the respiration budget, glycolysis, fermentation; citric acid cycle, electron transport chain), units and prefixes, B5 (ATP synthase, proton-motive force, binding change), B6 (Lane's energy argument and its critics), C5 (compartments: nucleus and pores, ER, Golgi, vesicles, lysosomes; cytoskeleton: filaments, dynamic instability, motors, Péclet number).
 
 Tags: **[consensus]** textbook view · **[research]** active, unsettled · **[Ball]** Ball's interpretive position · *(Tn)* theme where the term matters most
+
+**v36 changes:** new — 14-3-3, CBP, Hub (protein), Negative selection (in binding), Selectivity (choosiness). Updated — Lock and key, p53.
 
 **v35 changes:** new — CREB, Fuzzy complex, p53, Prothymosin α. Updated — Coupled folding and binding, Salt screening.
 
@@ -124,6 +126,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **1,6-hexanediol** — An aliphatic alcohol that disrupts weak hydrophobic contacts; many condensates dissolve in it, so it is widely used as a test. Non-specific: it also disrupts other structures and can kill cells, so dissolving in hexanediol does not by itself show phase separation. [consensus on its limits] *(T2)*
 
+**14-3-3** — A folded hub protein (the name is a lab label) with a groove that holds hundreds of different proteins, mostly by shapeless stretches carrying a phosphate tag. The mirror image of p53's tail: one mold, many pipe cleaners [consensus]. *(T2)*
+
 **3′ end / 5′ end** — The two chemically different ends of a DNA or RNA strand, named after carbons in the sugar. The 5′ end has a free phosphate; the 3′ end has a free –OH. Every link in the backbone runs 3′-OH → 5′-phosphate, so a strand has a direction, like an arrow. New strands can grow only at the 3′ end ("synthesis runs 5′ → 3′"). [consensus] *(T0)*
 
 **5′ cap** — A modified G attached back-to-front to the 5′ end of pre-mRNA early in transcription. Protects the RNA's front end and helps the ribosome find it. [consensus] *(T0)*
@@ -215,6 +219,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Carboxysome** — A protein-shelled compartment inside some bacteria (e.g. cyanobacteria) that packs the carbon-fixing enzyme Rubisco with concentrated CO₂. No membrane: the wall is a protein shell. Shows that bacteria aren't entirely one room [consensus]. *(T0, C5)*
 
 **Catastrophe and rescue** — In dynamic instability: a **catastrophe** is the switch from growing to rapid shrinking, when a microtubule tip loses its GTP cap; a **rescue** is the switch back from shrinking to growing. Less free tubulin → thinner cap → more frequent catastrophes [consensus]. *(T0, C5)*
+
+**CBP** — A large human helper protein with several separate attachment sites. One oily groove holds CREB's stretch; a different pocket (a bromodomain) holds p53's tail when the tail carries an acetyl tag [consensus]. *(T2)*
 
 **Centrosome** — The hub beside the nucleus from which a cell's microtubules grow, with their minus ends anchored there and plus ends pointing toward the cell edge [consensus]. *(T0, C5)*
 
@@ -464,6 +470,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Hsp70** — A family of chaperones that bind exposed hydrophobic stretches on nascent or stressed chains to prevent aggregation; ATP-dependent release gives the chain another folding attempt. [consensus] *(T2)*
 
+**Hub (protein)** — A protein with far more partners than most. It can be shapeless with folded partners (p53's tail) or folded with shapeless partners (14-3-3), so many partners doesn't prove a protein is shapeless. Whether hubs as a group are more shapeless is unsettled; Kim et al. 2008 found it only for hubs using a single attachment site [research]. *(T2)*
+
 **Hydration shell** — The layer of water molecules that surrounds a dissolved ion, oriented toward its charge. Strongly stabilizes the ion. *(T0)*
 
 **Hydrophilic / hydrophobic** — "Water-loving" (polar or charged; interacts favorably with water) / "water-fearing" (nonpolar). About interaction, not chemical reaction. *(T0)*
@@ -536,7 +544,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Lipid bilayer** — Two sheets of phospholipids, tails inward, heads facing water on both sides. Self-assembles. Nearly impermeable to ions because they'd have to lose their hydration shell to enter the nonpolar core (see Born energy); ions cross through ion channels and pumps instead. *(T0)*
 
-**Lock and key** — Fischer's picture of enzyme specificity: rigid complementary shapes. Superseded in part by induced fit; Ball argues recognition is looser still [Ball]. Pauling's refinement: the best fit is to the transition state, not the substrate (see transition-state binding). *(T0, T2)*
+**Lock and key** — Fischer's picture of enzyme specificity: rigid complementary shapes. Superseded in part by induced fit; Ball argues recognition is looser still [Ball]. Pauling's refinement: the best fit is to the transition state, not the substrate (see transition-state binding). Not having a rigid fit doesn't mean being unselective: see selectivity. *(T0, T2)*
 
 **Long non-coding RNA (lncRNA)** — Non-coding RNA longer than about 200 letters (e.g. Xist). About 36,000 human genes are listed. How many have a job is [research, disputed]: Ponting & Haerty (2022) judge most to be noise or minor; switching off 16,401 one at a time changed growth for 499 (Liu et al. 2017), a test that sees only growth. *(T1)*
 
@@ -610,6 +618,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Negative entropy (Schrödinger)** — Schrödinger's phrase in *What Is Life?* (1944): organisms stay ordered by "feeding on negative entropy." The modern, more precise version: they take in **free energy** (food, light) and export entropy to their surroundings as heat, which keeps them in a steady state far from equilibrium. [consensus on the modern version] *(T0)*
 
+**Negative selection (in binding)** — Evolution weeding out versions of a protein that attach to wrong partners. It acts only on partners the protein actually meets: yeast Pbs2's stretch ignores the wrong yeast pockets but attaches to several from other species (Zarrinpar et al. 2003). Picture: a house key must not open the neighbors' doors. *(T2)*
+
 **Nernst equation (Nernst potential)** — The voltage at which an ion has no net push across a membrane: set the ion ΔG to zero, RT ln(c_in/c_out) + zFΔψ = 0 ⟹ **Δψ_eq = (RT/zF) ln(c_out/c_in)**, 61.5 mV per factor of 10 for z = +1 at 37 °C. Animal cell: K⁺ ≈ −95 mV, Na⁺ ≈ +67 mV. Setting it up moves only ~1 in 10⁴–10⁵ of the ions, so concentrations barely change. [consensus] *(T0, C4)*
 
 **Non-coding RNA** — RNA that functions as RNA and is never translated: transfer RNA, ribosomal RNA, microRNAs, long non-coding RNAs. The term is also used for any RNA that is not translated, whether or not it has a job. That some are essential is [consensus]; how many have a job is [research, disputed]. *(T1)*
@@ -648,7 +658,7 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 
 **Oxidation and reduction (redox)** — **Oxidation** = losing electrons; **reduction** = gaining them. Always paired: the electrons one molecule loses, another gains. In biology electrons usually travel with a proton, as a hydrogen atom, so oxidation often looks like removing hydrogens (done by **dehydrogenases**). Picture each electron at a **height**: it falls from a molecule that holds it loosely (C–H bonds in food, NADH) to one that holds it tightly (O₂), and the drop is the energy released, ΔG = −nFΔE (see redox potential). Pair heights, water = 0: NADH ≈ +220, FADH₂ ≈ +150 kJ/mol. Burning glucose = moving its electrons, a pair at a time, from carbon down to oxygen. [consensus] *(T0, B4)*
 
-**p53** — An activator that switches on genes which stop a cell dividing when its DNA is damaged; often altered in cancers. A shapeless stretch folds into a spiral on Mdm2, the protein that holds p53 back and gets it destroyed. Making the stretch more coiled when alone tightened that grip, and cells failed to stop dividing after damage (Borcherds et al. 2014). *(T2)*
+**p53** — An activator that switches on genes which stop a cell dividing when its DNA is damaged; often altered in cancers. A shapeless stretch folds into a spiral on Mdm2, the protein that holds p53 back and gets it destroyed. Making the stretch more coiled when alone tightened that grip, and cells failed to stop dividing after damage (Borcherds et al. 2014). Its shapeless tail takes a different shape on each partner: a spiral on S100B, a straight strand on a sirtuin, a bend on CBP. A hub. *(T2)*
 
 **Péclet number** — Ratio of diffusion time to directed-transport time over distance L: Pe = vL/D (up to a constant; with t ≈ L²/6D it is vL/6D). Pe > 1 → directed transport (motors) wins; crossover L* ≈ 6D/v [consensus physics]. Strongly cargo-dependent: small protein (D ~25 µm²/s) L* ~150 µm, diffusion fine; ~100 nm vesicle (D ~0.01 µm²/s or less, trapped by the actin mesh) L* ~0.06 µm, motors needed [vesicle D a rough research estimate]. *(T0, C5)*
 
@@ -765,6 +775,8 @@ Note: "m" alone is the meter; "m" in front of another unit is milli (mM = millim
 **Secondary active transport** — Moving a substance uphill using an existing ion gradient (usually Na⁺, in bacteria and plants often H⁺) instead of ATP directly: ATP → Na⁺/K⁺ pump → Na⁺ gradient → carrier → uphill substance. The Na⁺ gradient acts as a second currency, made with ATP and spent by many carriers. The carrier responds to the **gradient** that exists, not to the pump: block the pump and transport continues until the gradient runs down (minutes). Coupling rule: heights add, so n Na⁺ per molecule allow a ratio up to e^(n × 13.2/RT) ≈ 170ⁿ. [consensus] *(T0, C4)*
 
 **Secretory pathway** — The route ER → vesicle → Golgi → vesicle → plasma membrane (or lysosome) taken by secreted proteins, membrane proteins and lysosomal enzymes [consensus]. **Topology:** vesicle fusion joins inside to inside, so the interiors of the ER, Golgi and vesicles form one compartment connected to the cell's outside; cargo never touches the cytoplasm. The ER interior is topologically outside the cell. *(T0, C5)*
+
+**Selectivity (choosiness)** — How much better a protein holds the right partner than the wrong ones: grip on right / grip on wrong = e^((ΔG_wrong − ΔG_right)/k_BT). Separate from strength: weakening every grip equally leaves it unchanged. Picture: superglue is strong and not choosy; a fridge magnet is weak and choosy [consensus]. *(T2)*
 
 **Selectivity filter** — The narrowest part of an ion channel, which picks the ion. In K⁺ channels (MacKinnon; Doyle et al. 1998; Nobel 2003): a short tube lined with backbone carbonyl oxygens spaced like K⁺'s water shell. An entering ion must strip its water; the oxygens pay K⁺ back almost exactly (net ≈ 0), but can't close in on the smaller Na⁺ (net ≈ +25 kJ/mol, illustrative ladder) → ~10⁴ preference. Several K⁺ in the filter repel each other (knock-on), keeping throughput ~10⁸/s. [consensus] Open questions: the filter fluctuates by about the Na⁺/K⁺ size difference, so the number and charge of the coordinating oxygens may matter more than snug fit (Noskov & Roux 2004); water between K⁺ ions or direct K⁺–K⁺ contact (Köpfer et al. 2014) [research]. *(T0, C4)*
 
